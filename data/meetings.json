@@ -2082,38 +2082,6 @@
       "curated": false
     },
     {
-      "id": "ottawa-cffa4ed5-ff2e-4f",
-      "municipality": "City of Ottawa",
-      "municipalityId": "ottawa",
-      "body": "City Council",
-      "title": "City Council",
-      "date": "2026-12-09",
-      "time": "10:00 AM",
-      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=cffa4ed5-ff2e-4fc1-a6bc-c6ea82ee642e",
-        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=cffa4ed5-ff2e-4fc1-a6bc-c6ea82ee642e"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
       "id": "ottawa-64d6195b-4383-40",
       "municipality": "City of Ottawa",
       "municipalityId": "ottawa",
@@ -2142,6 +2110,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "unknown",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-cffa4ed5-ff2e-4f",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2026-12-09",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=cffa4ed5-ff2e-4fc1-a6bc-c6ea82ee642e",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=cffa4ed5-ff2e-4fc1-a6bc-c6ea82ee642e"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "escribe",
       "curated": false
     },
