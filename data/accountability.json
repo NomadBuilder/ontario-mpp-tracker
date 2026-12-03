@@ -1,7 +1,47 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-03",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-doug-ford-vows-taxpayers-won-t-pay-for-new-casin-2026-12-03",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Doug Ford vows taxpayers won’t pay for new casinos in Niagara Falls - CHCH",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNERjdkJUbEZOWTZnNGlOX2ZZTGlUaURDb2hadVk3bHNPeFg3TUZ3bXlQRFppMUoxQXN6Tl9XRkpmNDByZjQyZjlrZk5XRnptN1ZEWlF1Tkl6VFRhU245WWVJV0c5T3R5MmxKYi1wSzN5UnJJR2tmQkRrMGNsMzNLZ2t4Y0RLbmtmOXVPc3ZZMF9mUkd4WElRS2E4aUlkT3M?oc=5",
+      "source": "CHCH",
+      "date": "2026-12-03",
+      "type": "news",
+      "status": "reported"
+    },
+    {
+      "id": "auto-doug-ford-secret-spacex-settlement-to-be-investigated-by-o-2026-12-02",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Secret SpaceX settlement to be investigated by Ontario's auditor general - CBC",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlVuRkhnU2NNQjNNWHRkWmdUQ2NQbnJnYThXcXVxbEZ6ZENaVGQyVUtjU3oxVzFGVlRKckpuSUdXRFdHVXdRRTh4RFZvWnJmM0tZclByRGdNSXRpNHZyemZDOUliNklWWUV5eTVlSXNoQ2VCLUpTbU1paUF3bHJEbklkM1lTOUswRnJnZGtYbWh2Mkdi?oc=5",
+      "source": "CBC",
+      "date": "2026-12-02",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-stephanie-bowman-ontario-liberals-call-for-partisan-ad-ban-as-aud-2026-12-01",
+      "mppNames": [
+        "Stephanie Bowman",
+        "Doug Ford"
+      ],
+      "title": "Ontario Liberals call for partisan ad ban as auditor general releases report - CBC",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzIzNTYxeVZLQm1fT3ZtR2t3OExabFNnWURaRDRGR19nc3NpLWpwU2FTcWRBYkppeThuWmtSMTlWbnkwODU1VENDTG5POGVuOFNOUjhnalRTMl9FdzVOcjJ2Nm1MaTNmYTB3NHVYSnhvSHF2RTNmNmJoZUF4MUZaTkMyMDlxV0lnRHc?oc=5",
+      "source": "CBC",
+      "date": "2026-12-01",
+      "type": "investigation",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-ontario-s-alcohol-overhaul-is-costing-taxpayers--2026-11-26",
       "mppNames": [
@@ -1564,45 +1604,6 @@
       "source": "CTV News",
       "date": "2026-07-30",
       "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-stephen-crawford-oakville-mpp-among-those-named-in-hotel-expenses-2026-07-30",
-      "mppNames": [
-        "Stephen Crawford"
-      ],
-      "title": "Oakville MPP among those named in hotel expenses controversy - insidehalton.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbWVKamExUnRXMF9EcktJVVlQR1dmRWhWUjJ0RjlxVVhGU2hzLUc0djVtN3NtQ3l1aGhkQ3VaOHRwYk00SXZWQ1RSOE52VXd1R2JzT3g5Q0Q1NlM1SFM0bzlXU3lzWUVYNEJCSV9PUkpuOXBTcXR4cng5ZXdIMjh6NWVsWmMweWlTTXpFT2V6OGNjc3oxX3dEWEdHZ0hISnFQUWtPU0lkVWNTcHpzMVYtUnVxVzZPTkk?oc=5",
-      "source": "insidehalton.com",
-      "date": "2026-07-30",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-mike-harris-ndp-supports-first-nations-call-for-inquiry-into-2026-07-30",
-      "mppNames": [
-        "Mike Harris"
-      ],
-      "title": "NDP supports First Nations' call for inquiry into wildfire response - SNNewsWatch.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0RVTGVsWmYxUFdBLUVFWVI1eWJlSFVnb0Q1NERyUXRRYVZXRXB2YlVhaFpWYWxzR2dnR1BickJLb3E3Uy0wUUhuUmVVOWgwMGVzNGI4dzhnZDRkZVRqaVJWOUhMRW9vbWVJYjFNQ2VTaTZET1J6c0JBNDl3bjBDUFBfX1BhSDdVaGFtRGMyaVdIWHpaM2pCQzVRcEZwMnJQMW1DNUpkSjEyYmcxdmtGWWNFVnhSSXZ6M3pkQy1rSzJoUUY2LUZZSjF4ekZ5dHhM?oc=5",
-      "source": "SNNewsWatch.com",
-      "date": "2026-07-30",
-      "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-mike-harris-ontario-gives-update-on-wildfire-situation-and-r-2026-07-30",
-      "mppNames": [
-        "Mike Harris"
-      ],
-      "title": "Ontario gives update on wildfire situation and response - Canadian Underwriter",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNm1EZ3JOZmRRQ3Z3aXNlamxuaDROc3p5cXYyelREc1dlMlRaei03aE15TW5pWlVZTzZfQTBHazc1MDZfZjA1WkJITmc0aGZtTDZ4RExYdWpQVDJLQTVQNlpFZnlxc2Vjd2dJWU5Kd05wQ1p0dXg1Y2ZLeWY4MXBUVWxGN18wb2FjYlg3RmFJVmQzek9BZXB0NkxtSS1weXct?oc=5",
-      "source": "Canadian Underwriter",
-      "date": "2026-07-30",
-      "type": "news",
       "status": "reported"
     }
   ]

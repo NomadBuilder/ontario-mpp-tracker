@@ -137,15 +137,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Tyler_Allsopp.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/tyler-allsopp",
       "expenses": {
-        "total": 17481.79,
-        "travel": 7284.09,
+        "total": 18847.32,
+        "travel": 8608.88,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 10197.7,
-        "claimCount": 43,
-        "periodCount": 7,
+        "hospitality": 10238.44,
+        "claimCount": 47,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/tyler-allsopp",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -315,15 +315,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Deepak-Anand.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/deepak-anand",
       "expenses": {
-        "total": 96038.11,
-        "travel": 8270.36,
-        "accommodation": 3100.75,
-        "meals": 79.65,
-        "hospitality": 84587.35,
-        "claimCount": 129,
-        "periodCount": 9,
+        "total": 89095.42,
+        "travel": 7433.48,
+        "accommodation": 1574.79,
+        "meals": 116.45,
+        "hospitality": 79970.7,
+        "claimCount": 124,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/deepak-anand",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -493,15 +493,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/teresa_armstrong.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/teresa-j-armstrong",
       "expenses": {
-        "total": 67057.56,
-        "travel": 8755.55,
-        "accommodation": 1088.46,
-        "meals": 78.19,
-        "hospitality": 57135.36,
-        "claimCount": 128,
-        "periodCount": 9,
+        "total": 73635.49,
+        "travel": 8183.21,
+        "accommodation": 1032.06,
+        "meals": 107.95,
+        "hospitality": 64312.27,
+        "claimCount": 129,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/teresa-j-armstrong",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 170268.56,
@@ -671,15 +671,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/aris_babikian_.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/aris-babikian",
       "expenses": {
-        "total": 91390.92,
-        "travel": 2691.96,
+        "total": 109055.85,
+        "travel": 3243.72,
         "accommodation": 1037.3,
         "meals": 31.51,
-        "hospitality": 87630.15,
-        "claimCount": 107,
-        "periodCount": 9,
+        "hospitality": 104743.32,
+        "claimCount": 114,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/aris-babikian",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 188912.4,
@@ -849,15 +849,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/bob_bailey.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/robert-bailey",
       "expenses": {
-        "total": 34127.13,
-        "travel": 19904.08,
-        "accommodation": 1967.16,
-        "meals": 246.14,
-        "hospitality": 12009.75,
-        "claimCount": 79,
-        "periodCount": 9,
+        "total": 33073.93,
+        "travel": 19100.25,
+        "accommodation": 3568.02,
+        "meals": 294.21,
+        "hospitality": 10111.45,
+        "claimCount": 70,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/robert-bailey",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 189027.72,
@@ -1027,15 +1027,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/jessica_bell.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/jessica-bell",
       "expenses": {
-        "total": 29101.63,
-        "travel": 1098.4,
-        "accommodation": 829.34,
-        "meals": 23.88,
-        "hospitality": 27150.01,
-        "claimCount": 91,
-        "periodCount": 9,
+        "total": 29717.04,
+        "travel": 739.93,
+        "accommodation": 479.14,
+        "meals": 0.0,
+        "hospitality": 28497.97,
+        "claimCount": 79,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jessica-bell",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -1205,15 +1205,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/peter_bethlenfalvy.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/peter-bethlenfalvy",
       "expenses": {
-        "total": 4998.97,
+        "total": 4486.6,
         "travel": 0.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 4998.97,
-        "claimCount": 13,
-        "periodCount": 5,
+        "hospitality": 4486.6,
+        "claimCount": 10,
+        "periodCount": 3,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/peter-bethlenfalvy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -1383,15 +1383,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Stephen_Blais.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stephen-blais",
       "expenses": {
-        "total": 99608.28,
-        "travel": 78059.71,
+        "total": 89402.04,
+        "travel": 70359.47,
         "accommodation": 401.04,
-        "meals": 1131.3,
-        "hospitality": 20016.23,
-        "claimCount": 139,
-        "periodCount": 9,
+        "meals": 999.32,
+        "hospitality": 17642.21,
+        "claimCount": 122,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephen-blais",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 164050.12,
@@ -1561,15 +1561,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/will_bouma.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/will-bouma",
       "expenses": {
-        "total": 34985.31,
-        "travel": 4781.69,
-        "accommodation": 1424.43,
+        "total": 34306.99,
+        "travel": 4487.41,
+        "accommodation": 540.14,
         "meals": 0.0,
-        "hospitality": 28779.19,
-        "claimCount": 71,
-        "periodCount": 9,
+        "hospitality": 29279.44,
+        "claimCount": 69,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/will-bouma",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -1739,15 +1739,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Guy_Bourgouin.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/guy-bourgouin",
       "expenses": {
-        "total": 129477.01,
-        "travel": 89817.23,
-        "accommodation": 6762.4,
-        "meals": 2978.73,
-        "hospitality": 29918.65,
-        "claimCount": 225,
-        "periodCount": 9,
+        "total": 117339.04,
+        "travel": 78514.45,
+        "accommodation": 7752.56,
+        "meals": 2844.1,
+        "hospitality": 28227.93,
+        "claimCount": 191,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/guy-bourgouin",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162371.74,
@@ -1917,15 +1917,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Stephanie_Bowman_0.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stephanie-bowman",
       "expenses": {
-        "total": 74080.46,
-        "travel": 4752.43,
-        "accommodation": 3805.48,
+        "total": 64420.63,
+        "travel": 3973.31,
+        "accommodation": 1911.84,
         "meals": 230.6,
-        "hospitality": 65291.95,
-        "claimCount": 250,
-        "periodCount": 9,
+        "hospitality": 58304.88,
+        "claimCount": 210,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephanie-bowman",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 160290.07,
@@ -2095,15 +2095,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Bobbi_Ann_Brady.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/bobbi-ann-brady",
       "expenses": {
-        "total": 40389.61,
-        "travel": 28641.08,
-        "accommodation": 510.2,
+        "total": 34999.19,
+        "travel": 23947.74,
+        "accommodation": 0.0,
         "meals": 144.57,
-        "hospitality": 11093.76,
-        "claimCount": 73,
-        "periodCount": 9,
+        "hospitality": 10906.88,
+        "claimCount": 67,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/bobbi-ann-brady",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -2273,15 +2273,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Ric_Bresee.png",
       "profileUrl": "https://www.ola.org/en/members/all/ric-bresee",
       "expenses": {
-        "total": 26317.7,
-        "travel": 13970.61,
+        "total": 23267.24,
+        "travel": 12111.64,
         "accommodation": 1082.5,
         "meals": 0.0,
-        "hospitality": 11264.59,
-        "claimCount": 71,
-        "periodCount": 9,
+        "hospitality": 10073.1,
+        "claimCount": 64,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/ric-bresee",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -2451,15 +2451,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jeff_Burch.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/jeff-burch",
       "expenses": {
-        "total": 27684.89,
-        "travel": 10719.69,
-        "accommodation": 7140.75,
-        "meals": 521.96,
-        "hospitality": 9302.49,
-        "claimCount": 70,
-        "periodCount": 9,
+        "total": 23657.0,
+        "travel": 10099.29,
+        "accommodation": 4637.19,
+        "meals": 536.15,
+        "hospitality": 8384.37,
+        "claimCount": 65,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jeff-burch",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 169137.46,
@@ -2629,15 +2629,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/paul_calandra_v2.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/paul-calandra",
       "expenses": {
-        "total": 84304.16,
+        "total": 73290.81,
         "travel": 0.0,
-        "accommodation": 4660.74,
+        "accommodation": 3977.09,
         "meals": 0.0,
-        "hospitality": 79643.42,
-        "claimCount": 69,
-        "periodCount": 9,
+        "hospitality": 69313.72,
+        "claimCount": 61,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/paul-calandra",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -2815,7 +2815,7 @@
         "claimCount": 40,
         "periodCount": 4,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/rob-cerjanec",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 142141.99,
@@ -2985,15 +2985,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/raymond_cho.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/raymond-sung-joon-cho",
       "expenses": {
-        "total": 59773.05,
+        "total": 50005.91,
         "travel": 444.71,
         "accommodation": 1065.68,
         "meals": 0.0,
-        "hospitality": 58262.66,
-        "claimCount": 84,
-        "periodCount": 9,
+        "hospitality": 48495.52,
+        "claimCount": 81,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/raymond-sung-joon-cho",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 235333.73,
@@ -3163,15 +3163,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/stan_cho.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stan-cho",
       "expenses": {
-        "total": 39444.05,
+        "total": 21080.73,
         "travel": 0.0,
-        "accommodation": 15003.76,
+        "accommodation": -4280.43,
         "meals": 0.0,
-        "hospitality": 24440.29,
-        "claimCount": 54,
-        "periodCount": 9,
+        "hospitality": 25361.16,
+        "claimCount": 51,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stan-cho",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -3341,15 +3341,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Monica-Ciriellol.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/monica-ciriello",
       "expenses": {
-        "total": 12902.59,
-        "travel": 5440.35,
+        "total": 25537.4,
+        "travel": 6994.38,
         "accommodation": 463.3,
         "meals": 0.0,
-        "hospitality": 6998.94,
-        "claimCount": 95,
-        "periodCount": 6,
+        "hospitality": 18079.72,
+        "claimCount": 128,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/monica-ciriello",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -3519,15 +3519,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Aislinn_Clancy.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/aislinn-clancy",
       "expenses": {
-        "total": 35282.88,
-        "travel": 5534.22,
+        "total": 36932.9,
+        "travel": 6093.54,
         "accommodation": 761.09,
         "meals": 77.3,
-        "hospitality": 28910.27,
-        "claimCount": 123,
-        "periodCount": 9,
+        "hospitality": 30000.97,
+        "claimCount": 124,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/aislinn-clancy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -3697,15 +3697,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/steve_clark.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/steve-clark",
       "expenses": {
-        "total": 46163.31,
-        "travel": 26061.12,
+        "total": 45744.81,
+        "travel": 26237.43,
         "accommodation": 1420.37,
         "meals": 0.0,
-        "hospitality": 18681.82,
-        "claimCount": 75,
+        "hospitality": 18087.01,
+        "claimCount": 69,
         "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/steve-clark",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 177886.73,
@@ -3875,15 +3875,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/lorne_coe.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/lorne-coe",
       "expenses": {
-        "total": 39271.91,
-        "travel": 16544.94,
+        "total": 36465.53,
+        "travel": 13173.14,
         "accommodation": 304.38,
         "meals": 0.0,
-        "hospitality": 22422.59,
-        "claimCount": 87,
-        "periodCount": 9,
+        "hospitality": 22988.01,
+        "claimCount": 79,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lorne-coe",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 189027.72,
@@ -4053,15 +4053,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Lucille-Collard.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/lucille-collard",
       "expenses": {
-        "total": 119592.71,
-        "travel": 98360.96,
+        "total": 115560.88,
+        "travel": 95083.74,
         "accommodation": 641.96,
-        "meals": 44.23,
-        "hospitality": 20545.56,
-        "claimCount": 132,
-        "periodCount": 9,
+        "meals": 26.73,
+        "hospitality": 19808.45,
+        "claimCount": 119,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lucille-collard",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171307.18,
@@ -4231,15 +4231,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Michelle-Cooperl.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/michelle-cooper",
       "expenses": {
-        "total": 18252.15,
-        "travel": 1887.16,
+        "total": 29301.71,
+        "travel": 1916.74,
         "accommodation": 292.62,
         "meals": 0.0,
-        "hospitality": 16072.37,
-        "claimCount": 70,
-        "periodCount": 6,
+        "hospitality": 27092.35,
+        "claimCount": 89,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/michelle-cooper",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -4409,15 +4409,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/stephen_crawford.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stephen-crawford",
       "expenses": {
-        "total": 63129.06,
-        "travel": 2359.2,
-        "accommodation": 7690.0,
+        "total": 49676.99,
+        "travel": 1401.14,
+        "accommodation": -3544.06,
         "meals": 0.0,
-        "hospitality": 53079.86,
-        "claimCount": 74,
-        "periodCount": 9,
+        "hospitality": 51819.91,
+        "claimCount": 66,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephen-crawford",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 207700.79,
@@ -4587,15 +4587,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Rudy_Cuzzetto.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/rudy-cuzzetto",
       "expenses": {
-        "total": 114671.68,
-        "travel": 8809.22,
-        "accommodation": 3858.33,
-        "meals": 47.73,
-        "hospitality": 101956.4,
-        "claimCount": 210,
-        "periodCount": 9,
+        "total": 93264.35,
+        "travel": 7660.41,
+        "accommodation": 930.62,
+        "meals": 0.0,
+        "hospitality": 84673.32,
+        "claimCount": 185,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/rudy-cuzzetto",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -4765,15 +4765,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Darouze_George.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/george-darouze",
       "expenses": {
-        "total": 57048.65,
-        "travel": 33698.66,
+        "total": 72288.67,
+        "travel": 38636.1,
         "accommodation": 304.38,
-        "meals": 366.44,
-        "hospitality": 22679.17,
-        "claimCount": 119,
-        "periodCount": 6,
+        "meals": 397.63,
+        "hospitality": 32950.56,
+        "claimCount": 155,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/george-darouze",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -4943,15 +4943,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Billy-Denault.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/billy-denault",
       "expenses": {
-        "total": 15241.74,
-        "travel": 11074.92,
+        "total": 17179.98,
+        "travel": 12892.82,
         "accommodation": 280.87,
         "meals": 0.0,
-        "hospitality": 3885.95,
-        "claimCount": 29,
-        "periodCount": 5,
+        "hospitality": 4006.29,
+        "claimCount": 34,
+        "periodCount": 6,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/billy-denault",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -5121,15 +5121,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jess_Dixon.png",
       "profileUrl": "https://www.ola.org/en/members/all/jess-dixon",
       "expenses": {
-        "total": 67701.22,
-        "travel": 10857.18,
+        "total": 70158.85,
+        "travel": 11664.81,
         "accommodation": 3135.82,
         "meals": 18.07,
-        "hospitality": 53690.15,
-        "claimCount": 89,
-        "periodCount": 9,
+        "hospitality": 55340.15,
+        "claimCount": 94,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jess-dixon",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -5299,15 +5299,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Andrew_Dowie.png",
       "profileUrl": "https://www.ola.org/en/members/all/andrew-dowie",
       "expenses": {
-        "total": 60151.44,
-        "travel": 22005.59,
+        "total": 59637.96,
+        "travel": 21589.73,
         "accommodation": 1453.91,
-        "meals": 391.43,
-        "hospitality": 36300.51,
-        "claimCount": 99,
-        "periodCount": 9,
+        "meals": 470.23,
+        "hospitality": 36124.09,
+        "claimCount": 92,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/andrew-dowie",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -5477,15 +5477,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Doug_Downey.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/doug-downey",
       "expenses": {
-        "total": 16331.75,
-        "travel": 6464.3,
+        "total": 13064.35,
+        "travel": 4083.91,
         "accommodation": 579.61,
         "meals": 0.0,
-        "hospitality": 9287.84,
-        "claimCount": 71,
-        "periodCount": 9,
+        "hospitality": 8400.83,
+        "claimCount": 57,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/doug-downey",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -5655,15 +5655,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jill Dunlop.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/jill-dunlop",
       "expenses": {
-        "total": 30302.8,
+        "total": 24462.81,
         "travel": 407.28,
         "accommodation": 512.52,
         "meals": 0.0,
-        "hospitality": 29383.0,
-        "claimCount": 81,
-        "periodCount": 9,
+        "hospitality": 23543.01,
+        "claimCount": 69,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jill-dunlop",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -5833,15 +5833,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Lee-Fairclough.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/lee-fairclough",
       "expenses": {
-        "total": 12467.12,
+        "total": 17200.2,
         "travel": 3805.73,
         "accommodation": 2682.26,
         "meals": 0.0,
-        "hospitality": 5979.13,
-        "claimCount": 31,
-        "periodCount": 6,
+        "hospitality": 10712.21,
+        "claimCount": 39,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lee-fairclough",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 142141.99,
@@ -6011,15 +6011,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/victor_fedeli.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/victor-fedeli",
       "expenses": {
-        "total": 28479.69,
-        "travel": 15484.65,
-        "accommodation": 850.85,
+        "total": 23544.9,
+        "travel": 10669.06,
+        "accommodation": 231.65,
         "meals": 0.0,
-        "hospitality": 12144.19,
-        "claimCount": 44,
-        "periodCount": 9,
+        "hospitality": 12644.19,
+        "claimCount": 36,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/victor-fedeli",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -6189,15 +6189,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Catherine_Fife.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/catherine-fife",
       "expenses": {
-        "total": 35818.71,
-        "travel": 11742.81,
+        "total": 31139.92,
+        "travel": 9909.02,
         "accommodation": 4035.9,
         "meals": 534.67,
-        "hospitality": 19505.33,
-        "claimCount": 77,
-        "periodCount": 9,
+        "hospitality": 16660.33,
+        "claimCount": 70,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/catherine-fife",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162371.74,
@@ -6367,15 +6367,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Mohamed-Firin_1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/mohamed-firin",
       "expenses": {
-        "total": 24809.08,
+        "total": 21689.98,
         "travel": 3948.88,
-        "accommodation": 4353.45,
+        "accommodation": 1178.34,
         "meals": 0.0,
-        "hospitality": 16506.75,
-        "claimCount": 68,
-        "periodCount": 5,
+        "hospitality": 16562.76,
+        "claimCount": 72,
+        "periodCount": 6,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/mohamed-firin",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -6545,15 +6545,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Rob_Flack.png",
       "profileUrl": "https://www.ola.org/en/members/all/rob-flack",
       "expenses": {
-        "total": 14092.83,
-        "travel": 614.33,
+        "total": 14274.61,
+        "travel": 416.58,
         "accommodation": 574.0,
         "meals": 0.0,
-        "hospitality": 12904.5,
-        "claimCount": 56,
-        "periodCount": 9,
+        "hospitality": 13284.03,
+        "claimCount": 54,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/rob-flack",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -6891,15 +6891,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/john_fraser.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/john-fraser",
       "expenses": {
-        "total": 83338.78,
-        "travel": 64809.17,
+        "total": 80112.95,
+        "travel": 60406.96,
         "accommodation": 824.66,
         "meals": 85.77,
-        "hospitality": 17619.18,
-        "claimCount": 114,
-        "periodCount": 9,
+        "hospitality": 18795.56,
+        "claimCount": 113,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/john-fraser",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 193644.18,
@@ -7069,15 +7069,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jennifer_French.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/jennifer-k-french",
       "expenses": {
-        "total": 11102.97,
-        "travel": 3710.28,
-        "accommodation": 3019.07,
-        "meals": 125.66,
-        "hospitality": 4247.96,
-        "claimCount": 36,
-        "periodCount": 9,
+        "total": 7767.73,
+        "travel": 2314.71,
+        "accommodation": 1571.18,
+        "meals": 0.0,
+        "hospitality": 3881.84,
+        "claimCount": 28,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jennifer-k-french",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 167312.23,
@@ -7247,15 +7247,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/wayne_gates_0.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/wayne-gates",
       "expenses": {
-        "total": 24873.98,
-        "travel": 8669.55,
+        "total": 25264.87,
+        "travel": 7802.4,
         "accommodation": 2564.39,
         "meals": 87.74,
-        "hospitality": 13552.3,
+        "hospitality": 14810.34,
         "claimCount": 46,
-        "periodCount": 9,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/wayne-gates",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 176960.56,
@@ -7425,15 +7425,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Alexa-Gilmour.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/alexa-gilmour",
       "expenses": {
-        "total": 11290.81,
-        "travel": 2779.01,
+        "total": 12858.25,
+        "travel": 3376.91,
         "accommodation": 1331.04,
         "meals": 21.12,
-        "hospitality": 7159.64,
-        "claimCount": 41,
-        "periodCount": 6,
+        "hospitality": 8129.18,
+        "claimCount": 45,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/alexa-gilmour",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 131612.95,
@@ -7603,15 +7603,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Chris_Glover.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/chris-glover",
       "expenses": {
-        "total": 66374.42,
-        "travel": 2079.99,
-        "accommodation": 3900.57,
+        "total": 65205.95,
+        "travel": 1753.46,
+        "accommodation": 2774.01,
         "meals": 0.0,
-        "hospitality": 60393.86,
-        "claimCount": 95,
-        "periodCount": 9,
+        "hospitality": 60678.48,
+        "claimCount": 90,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/chris-glover",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -7781,15 +7781,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/lisa_gretzky.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/lisa-gretzky",
       "expenses": {
-        "total": 48855.02,
-        "travel": 24933.24,
-        "accommodation": 1520.88,
-        "meals": 136.19,
-        "hospitality": 22264.71,
-        "claimCount": 66,
-        "periodCount": 9,
+        "total": 47296.72,
+        "travel": 20996.71,
+        "accommodation": 479.14,
+        "meals": 67.26,
+        "hospitality": 25753.61,
+        "claimCount": 61,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lisa-gretzky",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -7959,15 +7959,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Hardeep_Grewal.png",
       "profileUrl": "https://www.ola.org/en/members/all/hardeep-singh-grewal",
       "expenses": {
-        "total": 104533.76,
-        "travel": 5892.8,
-        "accommodation": 22759.0,
+        "total": 59963.38,
+        "travel": 3776.57,
+        "accommodation": -11895.89,
         "meals": 0.0,
-        "hospitality": 75881.96,
-        "claimCount": 96,
-        "periodCount": 9,
+        "hospitality": 68082.7,
+        "claimCount": 77,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/hardeep-singh-grewal",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -8137,15 +8137,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Silvia-Gualtieri.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/silvia-gualtieri",
       "expenses": {
-        "total": 40037.08,
-        "travel": 6578.91,
-        "accommodation": 5100.88,
+        "total": 44531.93,
+        "travel": 7415.7,
+        "accommodation": 1923.57,
         "meals": 182.27,
-        "hospitality": 28175.02,
-        "claimCount": 117,
-        "periodCount": 6,
+        "hospitality": 35010.39,
+        "claimCount": 125,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/silvia-gualtieri",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162925.04,
@@ -8315,15 +8315,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/France_Gelinas.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/france-glinas",
       "expenses": {
-        "total": 48260.42,
-        "travel": 40667.3,
-        "accommodation": 1086.98,
-        "meals": 261.14,
-        "hospitality": 6245.0,
-        "claimCount": 107,
-        "periodCount": 9,
+        "total": 42671.78,
+        "travel": 35298.7,
+        "accommodation": 736.78,
+        "meals": 224.25,
+        "hospitality": 6412.05,
+        "claimCount": 97,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/france-gelinas",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162371.74,
@@ -8493,15 +8493,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Hamid-Zee.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/zee-hamid",
       "expenses": {
-        "total": 116202.76,
-        "travel": 12474.28,
+        "total": 132305.95,
+        "travel": 11343.19,
         "accommodation": 1664.82,
         "meals": 33.23,
-        "hospitality": 102030.43,
-        "claimCount": 195,
-        "periodCount": 9,
+        "hospitality": 119264.71,
+        "claimCount": 218,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/zee-hamid",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 177886.71,
@@ -8671,15 +8671,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/ernie_hardeman.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/ernie-hardeman",
       "expenses": {
-        "total": 41629.17,
-        "travel": 16271.19,
+        "total": 40087.97,
+        "travel": 14337.58,
         "accommodation": 2265.38,
         "meals": 47.32,
-        "hospitality": 23045.28,
-        "claimCount": 93,
-        "periodCount": 9,
+        "hospitality": 23437.69,
+        "claimCount": 86,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/ernie-hardeman",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 188531.71,
@@ -8849,15 +8849,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/mike-harris.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/mike-harris",
       "expenses": {
-        "total": 17075.32,
-        "travel": 665.38,
+        "total": 19516.55,
+        "travel": 532.91,
         "accommodation": 574.0,
         "meals": 0.0,
-        "hospitality": 15835.94,
-        "claimCount": 49,
-        "periodCount": 9,
+        "hospitality": 18409.64,
+        "claimCount": 47,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/mike-harris",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -9027,15 +9027,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Andrea_Hazell_2.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/andrea-hazell",
       "expenses": {
-        "total": 81786.67,
-        "travel": 6736.68,
-        "accommodation": 3513.23,
-        "meals": 292.01,
-        "hospitality": 71244.75,
-        "claimCount": 155,
-        "periodCount": 9,
+        "total": 85020.28,
+        "travel": 6664.21,
+        "accommodation": 1643.31,
+        "meals": 145.38,
+        "hospitality": 76567.38,
+        "claimCount": 158,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/andrea-hazell",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 164689.86,
@@ -9205,15 +9205,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Kevin_Holland.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/kevin-holland",
       "expenses": {
-        "total": 66018.51,
-        "travel": 54494.57,
-        "accommodation": 3044.86,
+        "total": 51130.66,
+        "travel": 42505.63,
+        "accommodation": 463.3,
         "meals": 284.75,
-        "hospitality": 8194.33,
-        "claimCount": 75,
-        "periodCount": 9,
+        "hospitality": 7876.98,
+        "claimCount": 57,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/kevin-holland",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -9383,15 +9383,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Ted-Hsu.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/ted-hsu",
       "expenses": {
-        "total": 37836.07,
-        "travel": 20519.19,
+        "total": 43479.52,
+        "travel": 21422.22,
         "accommodation": 1876.7,
         "meals": 62.34,
-        "hospitality": 15377.84,
-        "claimCount": 83,
-        "periodCount": 9,
+        "hospitality": 20118.26,
+        "claimCount": 79,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/ted-hsu",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 160873.24,
@@ -9561,15 +9561,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Sylvia_Jones.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/sylvia-jones",
       "expenses": {
-        "total": 5534.83,
+        "total": 5882.29,
         "travel": 947.26,
         "accommodation": 799.52,
         "meals": 0.0,
-        "hospitality": 3788.05,
-        "claimCount": 19,
-        "periodCount": 7,
+        "hospitality": 4135.51,
+        "claimCount": 21,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/sylvia-jones",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -9739,15 +9739,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Trevor_Jones.png",
       "profileUrl": "https://www.ola.org/en/members/all/trevor-jones",
       "expenses": {
-        "total": 22061.43,
-        "travel": 14878.95,
-        "accommodation": 1037.3,
+        "total": 14883.31,
+        "travel": 8507.14,
+        "accommodation": 898.35,
         "meals": 0.0,
-        "hospitality": 6145.18,
-        "claimCount": 102,
-        "periodCount": 9,
+        "hospitality": 5477.82,
+        "claimCount": 68,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/trevor-jones",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 207700.79,
@@ -9917,15 +9917,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/John_Jordan.png",
       "profileUrl": "https://www.ola.org/en/members/all/john-jordan",
       "expenses": {
-        "total": 27543.3,
-        "travel": 19254.81,
-        "accommodation": 1082.5,
+        "total": 21852.0,
+        "travel": 16452.21,
+        "accommodation": 463.3,
         "meals": 0.0,
-        "hospitality": 7205.99,
-        "claimCount": 86,
-        "periodCount": 9,
+        "hospitality": 4936.49,
+        "claimCount": 72,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/john-jordan",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -10095,15 +10095,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Logan_Kanapathi.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/logan-kanapathi",
       "expenses": {
-        "total": 82240.68,
+        "total": 87848.23,
         "travel": 6435.7,
-        "accommodation": 1400.3,
+        "accommodation": 1056.55,
         "meals": 89.74,
-        "hospitality": 74314.94,
-        "claimCount": 142,
-        "periodCount": 9,
+        "hospitality": 80266.24,
+        "claimCount": 136,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/logan-kanapathi",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171655.87,
@@ -10273,15 +10273,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/terence_kernaghan.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/terence-kernaghan",
       "expenses": {
-        "total": 82155.86,
-        "travel": 40558.3,
-        "accommodation": 1505.19,
-        "meals": 271.67,
-        "hospitality": 39820.7,
-        "claimCount": 171,
-        "periodCount": 9,
+        "total": 72511.4,
+        "travel": 36219.51,
+        "accommodation": 479.14,
+        "meals": 84.79,
+        "hospitality": 35727.96,
+        "claimCount": 155,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/terence-kernaghan",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 163875.64,
@@ -10451,15 +10451,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Michael_Kerzner.png",
       "profileUrl": "https://www.ola.org/en/members/all/michael-s-kerzner",
       "expenses": {
-        "total": 30042.28,
+        "total": 23298.86,
         "travel": 0.0,
-        "accommodation": 1591.3,
+        "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 28450.98,
-        "claimCount": 70,
-        "periodCount": 9,
+        "hospitality": 23298.86,
+        "claimCount": 62,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/michael-s-kerzner",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -10629,15 +10629,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/andrea-khanjin.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/andrea-khanjin",
       "expenses": {
-        "total": 15293.9,
+        "total": 9883.68,
         "travel": 1782.9,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 13511.0,
-        "claimCount": 44,
-        "periodCount": 9,
+        "hospitality": 8100.78,
+        "claimCount": 35,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/andrea-khanjin",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -10807,15 +10807,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Natalia_Kusendova-Bashta_0.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/natalia-kusendova-bashta",
       "expenses": {
-        "total": 40696.13,
-        "travel": 2468.6,
-        "accommodation": 1366.08,
+        "total": 31788.14,
+        "travel": 868.33,
+        "accommodation": -693.48,
         "meals": 0.0,
-        "hospitality": 36861.45,
-        "claimCount": 80,
-        "periodCount": 9,
+        "hospitality": 31613.29,
+        "claimCount": 55,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/natalia-kusendova-bashta",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -10985,15 +10985,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Anthony_Leardi.png",
       "profileUrl": "https://www.ola.org/en/members/all/anthony-leardi",
       "expenses": {
-        "total": 67523.02,
-        "travel": 44323.46,
-        "accommodation": 2126.02,
-        "meals": 732.72,
-        "hospitality": 20340.82,
-        "claimCount": 132,
-        "periodCount": 9,
+        "total": 51272.62,
+        "travel": 32519.45,
+        "accommodation": 1037.3,
+        "meals": 411.54,
+        "hospitality": 17304.33,
+        "claimCount": 108,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/anthony-leardi",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -11163,15 +11163,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Stephen_Lecce.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stephen-lecce",
       "expenses": {
-        "total": 50781.51,
+        "total": 70298.25,
         "travel": 0.0,
-        "accommodation": 1074.77,
+        "accommodation": 935.82,
         "meals": 0.0,
-        "hospitality": 49706.74,
-        "claimCount": 93,
-        "periodCount": 9,
+        "hospitality": 69362.43,
+        "claimCount": 101,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephen-lecce",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -11341,15 +11341,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Lennox_Robin.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/robin-lennox",
       "expenses": {
-        "total": 9168.56,
-        "travel": 1374.86,
+        "total": 10978.54,
+        "travel": 1684.87,
         "accommodation": 479.14,
         "meals": 0.0,
-        "hospitality": 7314.56,
-        "claimCount": 28,
-        "periodCount": 6,
+        "hospitality": 8814.53,
+        "claimCount": 34,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/robin-lennox",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 131612.95,
@@ -11519,15 +11519,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Neil_Lumsden.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/neil-lumsden",
       "expenses": {
-        "total": 51236.39,
+        "total": 35396.8,
         "travel": 0.0,
-        "accommodation": 1082.5,
+        "accommodation": 463.3,
         "meals": 0.0,
-        "hospitality": 50153.89,
-        "claimCount": 105,
-        "periodCount": 9,
+        "hospitality": 34933.5,
+        "claimCount": 78,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/neil-lumsden",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 235333.73,
@@ -11697,15 +11697,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Sol_Mamakwa_v1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/sol-mamakwa",
       "expenses": {
-        "total": 155762.7,
-        "travel": 134584.9,
+        "total": 152572.01,
+        "travel": 134091.52,
         "accommodation": 9746.53,
         "meals": 1240.24,
-        "hospitality": 10191.03,
-        "claimCount": 220,
-        "periodCount": 9,
+        "hospitality": 7493.72,
+        "claimCount": 215,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/sol-mamakwa",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162371.74,
@@ -11875,15 +11875,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Todd_McCarthy.png",
       "profileUrl": "https://www.ola.org/en/members/all/todd-j-mccarthy",
       "expenses": {
-        "total": 24426.38,
+        "total": 22240.57,
         "travel": 0.0,
-        "accommodation": 574.0,
+        "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 23852.38,
-        "claimCount": 50,
-        "periodCount": 9,
+        "hospitality": 22240.57,
+        "claimCount": 48,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/todd-j-mccarthy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -12053,15 +12053,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Karen_McCrimmon2.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/karen-mccrimmon",
       "expenses": {
-        "total": 47347.03,
-        "travel": 39839.7,
+        "total": 40488.31,
+        "travel": 33188.88,
         "accommodation": 401.04,
         "meals": 0.0,
-        "hospitality": 7106.29,
-        "claimCount": 98,
-        "periodCount": 8,
+        "hospitality": 6898.39,
+        "claimCount": 84,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/karen-mccrimmon",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 160873.24,
@@ -12231,15 +12231,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Graham McGregor_edited.png",
       "profileUrl": "https://www.ola.org/en/members/all/graham-mcgregor",
       "expenses": {
-        "total": 38071.77,
+        "total": 35052.98,
         "travel": 0.0,
-        "accommodation": 1074.42,
+        "accommodation": -1011.54,
         "meals": 0.0,
-        "hospitality": 36997.35,
-        "claimCount": 94,
-        "periodCount": 9,
+        "hospitality": 36064.52,
+        "claimCount": 72,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/graham-mcgregor",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 207700.79,
@@ -12409,15 +12409,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Catherine-McKenney.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/catherine-mckenney",
       "expenses": {
-        "total": 40915.1,
-        "travel": 31093.04,
+        "total": 50827.85,
+        "travel": 37332.42,
         "accommodation": 526.14,
         "meals": 0.0,
-        "hospitality": 9295.92,
-        "claimCount": 66,
-        "periodCount": 6,
+        "hospitality": 12969.29,
+        "claimCount": 77,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/catherine-mckenney",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 131612.95,
@@ -12587,15 +12587,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Mary_Margaret_McMahon.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/mary-margaret-mcmahon",
       "expenses": {
-        "total": 28779.45,
-        "travel": 1898.71,
-        "accommodation": 4058.5,
-        "meals": 336.72,
-        "hospitality": 22485.52,
-        "claimCount": 79,
-        "periodCount": 9,
+        "total": 31313.62,
+        "travel": 1181.59,
+        "accommodation": 1795.86,
+        "meals": 238.54,
+        "hospitality": 28097.63,
+        "claimCount": 78,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/mary-margaret-mcmahon",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 168770.06,
@@ -12765,15 +12765,15 @@
       "photo": null,
       "profileUrl": "https://www.ola.org/en/members/all/caroline-mulroney",
       "expenses": {
-        "total": 75919.57,
+        "total": 60789.7,
         "travel": 0.0,
         "accommodation": 231.65,
         "meals": 0.0,
-        "hospitality": 75687.92,
-        "claimCount": 88,
-        "periodCount": 9,
+        "hospitality": 60558.05,
+        "claimCount": 75,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/caroline-mulroney",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -12943,15 +12943,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Dawn_Gallagher_Murphy.png",
       "profileUrl": "https://www.ola.org/en/members/all/dawn-gallagher-murphy",
       "expenses": {
-        "total": 50591.11,
-        "travel": 5378.66,
+        "total": 57905.48,
+        "travel": 5400.32,
         "accommodation": 1214.29,
         "meals": 0.0,
-        "hospitality": 43998.16,
-        "claimCount": 128,
-        "periodCount": 9,
+        "hospitality": 51290.87,
+        "claimCount": 126,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/dawn-gallagher-murphy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -13121,15 +13121,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Sam_Oosterhoff.png",
       "profileUrl": "https://www.ola.org/en/members/all/sam-oosterhoff",
       "expenses": {
-        "total": 49704.2,
-        "travel": 25609.94,
-        "accommodation": 2209.09,
-        "meals": 315.79,
-        "hospitality": 21569.38,
-        "claimCount": 90,
-        "periodCount": 9,
+        "total": 44224.98,
+        "travel": 22323.94,
+        "accommodation": 1605.99,
+        "meals": 222.95,
+        "hospitality": 20072.1,
+        "claimCount": 81,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/sam-oosterhoff",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -13299,15 +13299,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Billy_Pang.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/billy-pang",
       "expenses": {
-        "total": 62644.56,
-        "travel": 8730.1,
+        "total": 60121.72,
+        "travel": 7527.97,
         "accommodation": 1142.57,
         "meals": 0.0,
-        "hospitality": 52771.89,
-        "claimCount": 137,
-        "periodCount": 9,
+        "hospitality": 51451.18,
+        "claimCount": 131,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/billy-pang",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -13477,15 +13477,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/michael-parsa.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/michael-parsa",
       "expenses": {
-        "total": 36137.1,
+        "total": 29170.06,
         "travel": 0.0,
-        "accommodation": 2086.0,
+        "accommodation": 463.3,
         "meals": 0.0,
-        "hospitality": 34051.1,
-        "claimCount": 46,
-        "periodCount": 9,
+        "hospitality": 28706.76,
+        "claimCount": 41,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/michael-parsa",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -13655,15 +13655,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Chandra_Pasma.png",
       "profileUrl": "https://www.ola.org/en/members/all/chandra-pasma",
       "expenses": {
-        "total": 76413.01,
-        "travel": 44691.15,
-        "accommodation": 1657.55,
-        "meals": 277.9,
-        "hospitality": 29786.41,
-        "claimCount": 97,
-        "periodCount": 9,
+        "total": 63757.65,
+        "travel": 38912.38,
+        "accommodation": 1132.25,
+        "meals": 189.11,
+        "hospitality": 23523.91,
+        "claimCount": 94,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/chandra-pasma",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 162385.55,
@@ -13833,15 +13833,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/david_piccini.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/david-piccini",
       "expenses": {
-        "total": 37323.23,
-        "travel": 3239.54,
+        "total": 36704.85,
+        "travel": 2879.81,
         "accommodation": 287.0,
         "meals": 0.0,
-        "hospitality": 33796.69,
-        "claimCount": 74,
-        "periodCount": 9,
+        "hospitality": 33538.04,
+        "claimCount": 69,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/david-piccini",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -14011,15 +14011,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Natalie_Pierre.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/natalie-pierre",
       "expenses": {
-        "total": 22967.42,
-        "travel": 3269.1,
+        "total": 22302.57,
+        "travel": 3335.58,
         "accommodation": 1082.5,
         "meals": 0.0,
-        "hospitality": 18615.82,
-        "claimCount": 90,
-        "periodCount": 9,
+        "hospitality": 17884.49,
+        "claimCount": 84,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/natalie-pierre",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -14189,15 +14189,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Steve-Pinsonneault.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/steve-pinsonneault",
       "expenses": {
-        "total": 27880.44,
-        "travel": 20284.53,
+        "total": 24599.49,
+        "travel": 17403.89,
         "accommodation": 2781.38,
         "meals": 104.3,
-        "hospitality": 4710.23,
-        "claimCount": 74,
-        "periodCount": 9,
+        "hospitality": 4309.92,
+        "claimCount": 65,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/steve-pinsonneault",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -14367,15 +14367,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/George_Pirie.png",
       "profileUrl": "https://www.ola.org/en/members/all/george-pirie",
       "expenses": {
-        "total": 31675.78,
-        "travel": 28251.51,
+        "total": 28371.81,
+        "travel": 24958.11,
         "accommodation": 1365.0,
         "meals": 0.0,
-        "hospitality": 2059.27,
-        "claimCount": 44,
-        "periodCount": 8,
+        "hospitality": 2048.7,
+        "claimCount": 38,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/george-pirie",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 235333.74,
@@ -14545,15 +14545,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Nolan_Quinn_original.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/nolan-quinn",
       "expenses": {
-        "total": 49137.39,
-        "travel": 36776.37,
+        "total": 52605.68,
+        "travel": 42012.71,
         "accommodation": 2707.85,
         "meals": 0.0,
-        "hospitality": 9653.17,
-        "claimCount": 69,
-        "periodCount": 9,
+        "hospitality": 7885.12,
+        "claimCount": 71,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/nolan-quinn",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -14723,15 +14723,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Joseph_Racinsky_0.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/joseph-racinsky",
       "expenses": {
-        "total": 16928.03,
+        "total": 19146.55,
         "travel": 8321.34,
         "accommodation": 1220.85,
         "meals": 0.0,
-        "hospitality": 7385.84,
-        "claimCount": 40,
-        "periodCount": 6,
+        "hospitality": 9604.36,
+        "claimCount": 45,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/joseph-racinsky",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -14901,15 +14901,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Matt_Rae.png",
       "profileUrl": "https://www.ola.org/en/members/all/matthew-rae",
       "expenses": {
-        "total": 27396.49,
-        "travel": 22019.98,
+        "total": 25081.46,
+        "travel": 19816.41,
         "accommodation": 1363.37,
-        "meals": 983.6,
-        "hospitality": 3029.54,
-        "claimCount": 85,
-        "periodCount": 9,
+        "meals": 738.03,
+        "hospitality": 3163.65,
+        "claimCount": 74,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/matthew-rae",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 176458.98,
@@ -15079,15 +15079,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Tom_Rakocevic.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/tom-rakocevic",
       "expenses": {
-        "total": 36994.03,
-        "travel": 2689.18,
+        "total": 35046.64,
+        "travel": 2700.89,
         "accommodation": 829.35,
         "meals": 0.0,
-        "hospitality": 33475.5,
+        "hospitality": 31516.4,
         "claimCount": 82,
-        "periodCount": 9,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/tom-rakocevic",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171392.43,
@@ -15257,15 +15257,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Greg Rickford.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/greg-rickford",
       "expenses": {
-        "total": 159870.07,
-        "travel": 144688.54,
-        "accommodation": 5582.08,
-        "meals": 406.82,
-        "hospitality": 9192.63,
-        "claimCount": 257,
-        "periodCount": 9,
+        "total": 142490.42,
+        "travel": 129815.16,
+        "accommodation": 5285.75,
+        "meals": 409.01,
+        "hospitality": 6980.5,
+        "claimCount": 232,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/greg-rickford",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.76,
@@ -15435,15 +15435,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Brian_Riddell.png",
       "profileUrl": "https://www.ola.org/en/members/all/brian-riddell",
       "expenses": {
-        "total": 29414.41,
-        "travel": 7691.71,
-        "accommodation": 3687.87,
+        "total": 33953.84,
+        "travel": 6327.65,
+        "accommodation": 3991.84,
         "meals": 0.0,
-        "hospitality": 18034.83,
-        "claimCount": 108,
-        "periodCount": 9,
+        "hospitality": 23634.35,
+        "claimCount": 101,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/brian-riddell",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 189027.72,
@@ -15613,15 +15613,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Bill-Rosenbergl.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/bill-rosenberg",
       "expenses": {
-        "total": 34716.04,
-        "travel": 26350.9,
+        "total": 39479.62,
+        "travel": 28538.65,
         "accommodation": 2783.28,
-        "meals": 238.14,
-        "hospitality": 5343.72,
-        "claimCount": 59,
-        "periodCount": 6,
+        "meals": 247.51,
+        "hospitality": 7910.18,
+        "claimCount": 71,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/bill-rosenberg",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -15791,15 +15791,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/sheref_sabawy.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/sheref-sabawy",
       "expenses": {
-        "total": 96507.66,
-        "travel": 5275.26,
-        "accommodation": 536.03,
+        "total": 104172.89,
+        "travel": 5203.5,
+        "accommodation": 198.67,
         "meals": 0.0,
-        "hospitality": 90696.37,
-        "claimCount": 67,
-        "periodCount": 9,
+        "hospitality": 98770.72,
+        "claimCount": 61,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/sheref-sabawy",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -15969,15 +15969,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/amarjot_sandhu.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/amarjot-sandhu",
       "expenses": {
-        "total": 55618.03,
-        "travel": 10686.84,
-        "accommodation": 4785.87,
+        "total": 54719.12,
+        "travel": 9988.18,
+        "accommodation": 3201.31,
         "meals": 0.0,
-        "hospitality": 40145.32,
-        "claimCount": 125,
-        "periodCount": 9,
+        "hospitality": 41529.63,
+        "claimCount": 129,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/amarjot-sandhu",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -16147,15 +16147,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/prabmeet_sarkaria.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/prabmeet-singh-sarkaria",
       "expenses": {
-        "total": 11700.83,
+        "total": 10881.58,
         "travel": 0.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 11700.83,
-        "claimCount": 16,
+        "hospitality": 10881.58,
+        "claimCount": 14,
         "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/prabmeet-singh-sarkaria",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -16325,15 +16325,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Stephane_Sarrazin.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stphane-sarrazin",
       "expenses": {
-        "total": 62929.0,
-        "travel": 53715.58,
-        "accommodation": 1255.89,
+        "total": 54429.17,
+        "travel": 47733.08,
+        "accommodation": 1105.1,
         "meals": 0.0,
-        "hospitality": 7957.53,
-        "claimCount": 109,
-        "periodCount": 9,
+        "hospitality": 5590.99,
+        "claimCount": 95,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephane-sarrazin",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -16503,15 +16503,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/peggy_sattler.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/peggy-sattler",
       "expenses": {
-        "total": 55824.58,
-        "travel": 20167.89,
-        "accommodation": 1960.51,
-        "meals": 225.47,
-        "hospitality": 33470.71,
-        "claimCount": 103,
-        "periodCount": 9,
+        "total": 52320.83,
+        "travel": 17638.22,
+        "accommodation": 1031.47,
+        "meals": 185.25,
+        "hospitality": 33465.89,
+        "claimCount": 94,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/peggy-sattler",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171392.43,
@@ -16681,15 +16681,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Brian_Saunderson.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/brian-saunderson",
       "expenses": {
-        "total": 18607.66,
-        "travel": 12062.75,
+        "total": 16461.49,
+        "travel": 10245.14,
         "accommodation": 231.65,
         "meals": 0.0,
-        "hospitality": 6313.26,
-        "claimCount": 67,
-        "periodCount": 9,
+        "hospitality": 5984.7,
+        "claimCount": 57,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/brian-saunderson",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -16859,15 +16859,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/mike_schreiner_v1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/mike-schreiner",
       "expenses": {
-        "total": 26849.33,
-        "travel": 10002.82,
-        "accommodation": 3277.25,
+        "total": 28427.09,
+        "travel": 9956.06,
+        "accommodation": 3937.22,
         "meals": 507.93,
-        "hospitality": 13061.33,
-        "claimCount": 111,
-        "periodCount": 9,
+        "hospitality": 14025.88,
+        "claimCount": 109,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/mike-schreiner",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -17037,15 +17037,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Chris-Scott.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/chris-scott",
       "expenses": {
-        "total": 53551.41,
-        "travel": 50840.95,
+        "total": 57092.17,
+        "travel": 54381.71,
         "accommodation": 0.0,
         "meals": 0.0,
         "hospitality": 2710.46,
-        "claimCount": 58,
-        "periodCount": 6,
+        "claimCount": 60,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/chris-scott",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 141988.4,
@@ -17215,15 +17215,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/laurie_scott.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/laurie-scott",
       "expenses": {
-        "total": 41719.19,
-        "travel": 15839.59,
-        "accommodation": 1837.75,
-        "meals": 248.08,
-        "hospitality": 23793.77,
-        "claimCount": 78,
-        "periodCount": 9,
+        "total": 32078.6,
+        "travel": 12909.72,
+        "accommodation": 864.82,
+        "meals": 42.83,
+        "hospitality": 18261.23,
+        "claimCount": 65,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/laurie-scott",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171392.43,
@@ -17393,15 +17393,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Adil_Shamji.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/adil-shamji",
       "expenses": {
-        "total": 34722.6,
-        "travel": 2108.31,
-        "accommodation": 2837.26,
+        "total": 41120.67,
+        "travel": 2848.51,
+        "accommodation": 1790.46,
         "meals": 85.22,
-        "hospitality": 29691.81,
-        "claimCount": 74,
-        "periodCount": 9,
+        "hospitality": 36396.48,
+        "claimCount": 81,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/adil-shamji",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 165626.47,
@@ -17571,15 +17571,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Sandy_Shaw.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/sandy-shaw",
       "expenses": {
-        "total": 28063.46,
-        "travel": 4211.8,
+        "total": 25569.5,
+        "travel": 4296.5,
         "accommodation": 1167.57,
         "meals": 0.0,
-        "hospitality": 22684.09,
-        "claimCount": 135,
-        "periodCount": 9,
+        "hospitality": 20105.43,
+        "claimCount": 127,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/sandy-shaw",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 153332.79,
@@ -17749,15 +17749,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/donna_skelly.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/donna-skelly",
       "expenses": {
-        "total": 16694.17,
-        "travel": 5547.45,
+        "total": 14998.63,
+        "travel": 5293.16,
         "accommodation": 619.2,
-        "meals": -11.87,
-        "hospitality": 10539.39,
-        "claimCount": 55,
-        "periodCount": 9,
+        "meals": 0.0,
+        "hospitality": 9086.27,
+        "claimCount": 56,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/donna-skelly",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 191017.1,
@@ -17927,15 +17927,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/dave_smith.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/dave-smith",
       "expenses": {
-        "total": 30472.16,
-        "travel": 17340.79,
-        "accommodation": 2153.35,
+        "total": 21732.43,
+        "travel": 13166.59,
+        "accommodation": 1850.45,
         "meals": 0.0,
-        "hospitality": 10978.02,
-        "claimCount": 84,
-        "periodCount": 9,
+        "hospitality": 6715.39,
+        "claimCount": 76,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/dave-smith",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -18105,15 +18105,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/David-Smith-V1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/david-smith",
       "expenses": {
-        "total": 71517.59,
-        "travel": 9752.99,
-        "accommodation": 10451.32,
+        "total": 76028.93,
+        "travel": 8643.31,
+        "accommodation": 3884.31,
         "meals": 175.62,
-        "hospitality": 51137.66,
-        "claimCount": 194,
-        "periodCount": 9,
+        "hospitality": 63325.69,
+        "claimCount": 192,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/david-smith",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -18283,15 +18283,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Graydon_Smith.png",
       "profileUrl": "https://www.ola.org/en/members/all/graydon-smith",
       "expenses": {
-        "total": 47152.85,
-        "travel": 5677.05,
+        "total": 26912.16,
+        "travel": 2856.2,
         "accommodation": 999.56,
         "meals": 0.0,
-        "hospitality": 40476.24,
-        "claimCount": 113,
-        "periodCount": 9,
+        "hospitality": 23056.4,
+        "claimCount": 87,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/graydon-smith",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 185449.1,
@@ -18461,15 +18461,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Laura_Smith.png",
       "profileUrl": "https://www.ola.org/en/members/all/laura-smith",
       "expenses": {
-        "total": 86787.92,
-        "travel": 7316.57,
-        "accommodation": 1082.5,
+        "total": 70402.2,
+        "travel": 6964.46,
+        "accommodation": 88.33,
         "meals": 0.0,
-        "hospitality": 78388.85,
-        "claimCount": 169,
-        "periodCount": 9,
+        "hospitality": 63349.41,
+        "claimCount": 153,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/laura-smith",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 171843.38,
@@ -18639,15 +18639,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Stephanie-Smyth.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/stephanie-smyth",
       "expenses": {
-        "total": 15501.89,
-        "travel": 1028.14,
-        "accommodation": 1643.31,
-        "meals": 34.66,
-        "hospitality": 12795.78,
-        "claimCount": 45,
-        "periodCount": 6,
+        "total": 17833.46,
+        "travel": 1663.58,
+        "accommodation": 2490.15,
+        "meals": 64.55,
+        "hospitality": 13615.18,
+        "claimCount": 56,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/stephanie-smyth",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 141558.82,
@@ -18817,15 +18817,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jennie_Stevens.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/jennifer-jennie-stevens",
       "expenses": {
-        "total": 44731.9,
-        "travel": 8811.68,
-        "accommodation": 647.3,
+        "total": 37685.94,
+        "travel": 8844.98,
+        "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 35272.92,
-        "claimCount": 94,
-        "periodCount": 9,
+        "hospitality": 28840.96,
+        "claimCount": 78,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jennifer-jennie-stevens",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -18995,15 +18995,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Marit Stiles.png",
       "profileUrl": "https://www.ola.org/en/members/all/marit-stiles",
       "expenses": {
-        "total": 11435.99,
+        "total": 10684.44,
         "travel": 327.09,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 11108.9,
-        "claimCount": 26,
-        "periodCount": 9,
+        "hospitality": 10357.35,
+        "claimCount": 22,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/marit-stiles",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 233334.05,
@@ -19173,15 +19173,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/kinga_surma.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/kinga-surma",
       "expenses": {
-        "total": 17782.48,
-        "travel": 724.66,
-        "accommodation": 967.03,
+        "total": 18849.31,
+        "travel": 61.2,
+        "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 16090.79,
-        "claimCount": 23,
-        "periodCount": 6,
+        "hospitality": 18788.11,
+        "claimCount": 21,
+        "periodCount": 5,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/kinga-surma",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -19351,15 +19351,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Peter_Tabuns_v2.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/peter-tabuns",
       "expenses": {
-        "total": 4901.98,
-        "travel": 1557.0,
+        "total": 3741.03,
+        "travel": 1159.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 3344.98,
-        "claimCount": 39,
-        "periodCount": 9,
+        "hospitality": 2582.03,
+        "claimCount": 28,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/peter-tabuns",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 165378.62,
@@ -19529,15 +19529,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/nina_tangri.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/nina-tangri",
       "expenses": {
-        "total": 73114.29,
-        "travel": 998.39,
-        "accommodation": 17045.43,
+        "total": 26677.24,
+        "travel": 937.17,
+        "accommodation": -9489.17,
         "meals": 0.0,
-        "hospitality": 55070.47,
-        "claimCount": 109,
-        "periodCount": 9,
+        "hospitality": 35229.24,
+        "claimCount": 90,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/nina-tangri",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -19707,15 +19707,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/vijay_thanigasalam_v1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/vijay-thanigasalam",
       "expenses": {
-        "total": 61394.32,
+        "total": 63424.64,
         "travel": 0.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 61394.32,
-        "claimCount": 133,
-        "periodCount": 9,
+        "hospitality": 63424.64,
+        "claimCount": 125,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/vijay-thanigasalam",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -19885,15 +19885,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/lisa_thompson.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/lisa-m-thompson",
       "expenses": {
-        "total": 6056.46,
+        "total": 5674.52,
         "travel": 0.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 6056.46,
-        "claimCount": 17,
-        "periodCount": 7,
+        "hospitality": 5674.52,
+        "claimCount": 15,
+        "periodCount": 6,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lisa-m-thompson",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 213939.75,
@@ -20063,15 +20063,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/michael_tibollo.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/michael-a-tibollo",
       "expenses": {
-        "total": 57005.98,
+        "total": 55096.71,
         "travel": 0.0,
         "accommodation": 0.0,
         "meals": 0.0,
-        "hospitality": 57005.98,
-        "claimCount": 66,
-        "periodCount": 9,
+        "hospitality": 55096.71,
+        "claimCount": 59,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/michael-a-tibollo",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -20241,15 +20241,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/effie_triantafilopoulos.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/effie-j-triantafilopoulos",
       "expenses": {
-        "total": 49832.72,
-        "travel": 6361.33,
-        "accommodation": 1348.05,
+        "total": 55122.94,
+        "travel": 5985.49,
+        "accommodation": 728.85,
         "meals": 47.46,
-        "hospitality": 42075.88,
+        "hospitality": 48361.14,
         "claimCount": 126,
-        "periodCount": 9,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/effie-j-triantafilopoulos",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 189645.79,
@@ -20419,15 +20419,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jonathan-Tsao.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/jonathan-tsao",
       "expenses": {
-        "total": 24976.65,
+        "total": 29303.36,
         "travel": 1588.64,
         "accommodation": 1359.73,
         "meals": 72.01,
-        "hospitality": 21956.27,
-        "claimCount": 53,
-        "periodCount": 6,
+        "hospitality": 26282.98,
+        "claimCount": 60,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jonathan-tsao",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 142141.99,
@@ -20597,15 +20597,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/john_vanthof.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/john-vanthof",
       "expenses": {
-        "total": 41684.35,
-        "travel": 29416.37,
-        "accommodation": 5495.95,
-        "meals": 234.42,
-        "hospitality": 6537.61,
-        "claimCount": 62,
-        "periodCount": 9,
+        "total": 37018.19,
+        "travel": 26098.6,
+        "accommodation": 4448.26,
+        "meals": 332.42,
+        "hospitality": 6138.91,
+        "claimCount": 57,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/john-vanthof",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 177857.15,
@@ -20775,15 +20775,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Lise_Vaugeois.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/lise-vaugeois",
       "expenses": {
-        "total": 39136.32,
-        "travel": 29747.96,
+        "total": 39195.34,
+        "travel": 29303.75,
         "accommodation": 2649.89,
         "meals": 33.9,
-        "hospitality": 6704.57,
-        "claimCount": 132,
+        "hospitality": 7207.8,
+        "claimCount": 137,
         "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/lise-vaugeois",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -20953,15 +20953,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Paul-Vickers.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/paul-vickers",
       "expenses": {
-        "total": 11717.2,
-        "travel": 6327.27,
+        "total": 13422.54,
+        "travel": 8032.61,
         "accommodation": 1663.31,
         "meals": 112.1,
         "hospitality": 3614.52,
-        "claimCount": 35,
-        "periodCount": 6,
+        "claimCount": 39,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/paul-vickers",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 148113.66,
@@ -21131,15 +21131,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/daisy-wai.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/daisy-wai",
       "expenses": {
-        "total": 57507.67,
+        "total": 61535.18,
         "travel": 8756.32,
         "accommodation": 2381.4,
-        "meals": 69.73,
-        "hospitality": 46300.22,
+        "meals": 159.84,
+        "hospitality": 50237.62,
         "claimCount": 127,
-        "periodCount": 9,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/daisy-wai",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 189027.72,
@@ -21309,15 +21309,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Tyler-Watt_1.jpg",
       "profileUrl": "https://www.ola.org/en/members/all/tyler-watt",
       "expenses": {
-        "total": 84231.09,
-        "travel": 75912.14,
+        "total": 99709.61,
+        "travel": 86268.04,
         "accommodation": 401.04,
         "meals": 307.1,
-        "hospitality": 7610.81,
-        "claimCount": 66,
-        "periodCount": 6,
+        "hospitality": 12733.43,
+        "claimCount": 79,
+        "periodCount": 7,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/tyler-watt",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 142141.99,
@@ -21487,15 +21487,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Jamie-West.jpeg",
       "profileUrl": "https://www.ola.org/en/members/all/jamie-west",
       "expenses": {
-        "total": 57776.33,
-        "travel": 47199.22,
+        "total": 56703.25,
+        "travel": 46047.49,
         "accommodation": 1858.19,
-        "meals": 363.19,
-        "hospitality": 8355.73,
-        "claimCount": 114,
-        "periodCount": 9,
+        "meals": 388.31,
+        "hospitality": 8409.26,
+        "claimCount": 105,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/jamie-west",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 163875.64,
@@ -21665,15 +21665,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Charmaine_Williams.png",
       "profileUrl": "https://www.ola.org/en/members/all/charmaine-a-williams",
       "expenses": {
-        "total": 41234.27,
+        "total": 18531.54,
         "travel": 470.04,
-        "accommodation": 14580.26,
+        "accommodation": -3073.63,
         "meals": 41.77,
-        "hospitality": 26142.2,
-        "claimCount": 135,
-        "periodCount": 9,
+        "hospitality": 21093.36,
+        "claimCount": 141,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/charmaine-a-williams",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 179210.13,
@@ -21843,15 +21843,15 @@
       "photo": "https://www.ola.org/sites/default/files/member/profile-photo/Kristyn_Wong_Tam.png",
       "profileUrl": "https://www.ola.org/en/members/all/kristyn-wong-tam",
       "expenses": {
-        "total": 27850.16,
-        "travel": 1664.74,
-        "accommodation": 2198.25,
+        "total": 26857.54,
+        "travel": 706.98,
+        "accommodation": 751.63,
         "meals": 61.02,
-        "hospitality": 23926.15,
-        "claimCount": 64,
-        "periodCount": 9,
+        "hospitality": 25337.91,
+        "claimCount": 55,
+        "periodCount": 8,
         "sourceUrl": "https://www.ola.org/en/members/expense-disclosure/kristyn-wong-tam",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-03"
       },
       "sunshine": {
         "salary": 150344.2,
@@ -22006,7 +22006,7 @@
     }
   ],
   "sunshine": {
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "year": 2025,
     "priorYear": 2024,
     "source": "https://www.ontario.ca/page/public-sector-salary-disclosure",
