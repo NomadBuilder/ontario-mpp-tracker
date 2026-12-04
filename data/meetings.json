@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -16,7 +16,7 @@
       "name": "City of Mississauga",
       "type": "escribe",
       "ok": true,
-      "meetings": 32,
+      "meetings": 30,
       "calendarUrl": "https://pub-mississauga.escribemeetings.com",
       "note": ""
     },
@@ -61,7 +61,7 @@
       "name": "City of Richmond Hill",
       "type": "escribe",
       "ok": true,
-      "meetings": 5,
+      "meetings": 4,
       "calendarUrl": "https://pub-richmondhill.escribemeetings.com",
       "note": ""
     },
@@ -70,7 +70,7 @@
       "name": "Town of Milton",
       "type": "escribe",
       "ok": true,
-      "meetings": 4,
+      "meetings": 3,
       "calendarUrl": "https://pub-milton.escribemeetings.com",
       "note": ""
     },
@@ -133,7 +133,7 @@
       "name": "Township of King",
       "type": "escribe",
       "ok": true,
-      "meetings": 3,
+      "meetings": 10,
       "calendarUrl": "https://pub-king.escribemeetings.com",
       "note": ""
     },
@@ -160,7 +160,7 @@
       "name": "City of Cambridge",
       "type": "escribe",
       "ok": true,
-      "meetings": 9,
+      "meetings": 13,
       "calendarUrl": "https://pub-cambridge.escribemeetings.com",
       "note": ""
     },
@@ -196,7 +196,7 @@
       "name": "City of Brantford",
       "type": "escribe",
       "ok": true,
-      "meetings": 24,
+      "meetings": 23,
       "calendarUrl": "https://pub-brantford.escribemeetings.com",
       "note": ""
     },
@@ -232,7 +232,7 @@
       "name": "York Region",
       "type": "escribe",
       "ok": true,
-      "meetings": 1,
+      "meetings": 0,
       "calendarUrl": "https://yorkpublishing.escribemeetings.com/",
       "note": "Official agendas also at york.ca/york-region/council-and-committee/agendas-minutes-and-reports"
     },
@@ -343,230 +343,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "brantford-cd61b8a6-1b13-44",
-      "municipality": "City of Brantford",
-      "municipalityId": "brantford",
-      "body": "Council Orientation Workshop",
-      "title": "Council Orientation Workshop",
-      "date": "2026-12-03",
-      "time": "5:30 PM",
-      "location": "Brantford City Hall, 58 Dalhousie Street",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=cd61b8a6-1b13-44a7-a23a-28f61a26fbf3",
-        "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=cd61b8a6-1b13-44a7-a23a-28f61a26fbf3"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "cambridge-1d22b5eb-0c98-4e",
-      "municipality": "City of Cambridge",
-      "municipalityId": "cambridge",
-      "body": "Special Council Meeting",
-      "title": "Special Council Meeting",
-      "date": "2026-12-03",
-      "time": "8:00 AM",
-      "location": "Virtual Meeting",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=1d22b5eb-0c98-4ec9-919a-9a8b7b722937",
-        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=1d22b5eb-0c98-4ec9-919a-9a8b7b722937"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "mississauga-10da054e-46d9-45",
-      "municipality": "City of Mississauga",
-      "municipalityId": "mississauga",
-      "body": "Committee of Adjustment",
-      "title": "Committee of Adjustment",
-      "date": "2026-12-03",
-      "time": "1:00 PM",
-      "location": "Council Chambers, Civic Centre, 2nd Floor",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=10da054e-46d9-45e8-ad73-2ebe9f098acc",
-        "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=10da054e-46d9-45e8-ad73-2ebe9f098acc"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "unknown",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "richmondhill-0f5cb388-c53c-48",
-      "municipality": "City of Richmond Hill",
-      "municipalityId": "richmondhill",
-      "body": "Committee of Adjustment",
-      "title": "Committee of Adjustment",
-      "date": "2026-12-03",
-      "time": "7:00 PM",
-      "location": "Council Chambers",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-richmondhill.escribemeetings.com/Meeting.aspx?Id=0f5cb388-c53c-487a-862d-cdf11c93029b",
-        "agenda": "https://pub-richmondhill.escribemeetings.com/Meeting.aspx?Id=0f5cb388-c53c-487a-862d-cdf11c93029b"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "unknown",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "milton-73d8ae9e-0e9a-48",
-      "municipality": "Town of Milton",
-      "municipalityId": "milton",
-      "body": "Council Workshop",
-      "title": "Council Workshop",
-      "date": "2026-12-03",
-      "time": "2:30 PM",
-      "location": "Hugh Foster Hall",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=73d8ae9e-0e9a-48f2-8225-bc2147f863c4",
-        "agenda": "https://pub-milton.escribemeetings.com/Meeting.aspx?Id=73d8ae9e-0e9a-48f2-8225-bc2147f863c4"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "king-82baea35-4873-40",
-      "municipality": "Township of King",
-      "municipalityId": "king",
-      "body": "Special Council Meeting",
-      "title": "Special Council Meeting",
-      "date": "2026-12-03",
-      "time": "8:30 AM",
-      "location": "Eaton Hall and Conference Centre",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=82baea35-4873-409e-8a00-e9cf6031b127",
-        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=82baea35-4873-409e-8a00-e9cf6031b127"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "york-region-57e455f5-e8eb-4b",
-      "municipality": "York Region",
-      "municipalityId": "york-region",
-      "body": "Regional Council",
-      "title": "Regional Council",
-      "date": "2026-12-03",
-      "time": "9:00 AM",
-      "location": "Electronic and In-Person Meeting",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://yorkpublishing.escribemeetings.com/Meeting.aspx?Id=57e455f5-e8eb-4b09-a9d9-3f80db8cdaa9",
-        "agenda": "https://yorkpublishing.escribemeetings.com/Meeting.aspx?Id=57e455f5-e8eb-4b09-a9d9-3f80db8cdaa9"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "hamilton-2a930338-4ff3-4f",
@@ -1035,7 +811,7 @@
       "location": "Council Chambers",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
@@ -1052,7 +828,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -1067,7 +843,7 @@
       "location": "Council Chambers, Brantford City Hall",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
@@ -1084,7 +860,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -1387,13 +1163,13 @@
       "location": "Hybrid Meeting - Virtual Option & In-Person in Council Chambers – 4th Floor – City Hall",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
-        "deputations": null,
+        "deputations": true,
         "registerBy": null,
-        "notes": ""
+        "notes": "May include a closed session — public items only."
       },
       "links": {
         "meeting": "https://pub-brampton.escribemeetings.com/Meeting.aspx?Id=83379f06-75c3-4948-abf0-09d5a1e5e6c7",
@@ -1404,7 +1180,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -1419,7 +1195,7 @@
       "location": "Council Chambers, Brantford City Hall",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
@@ -1436,7 +1212,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -1515,13 +1291,13 @@
       "location": "Council Chambers, Civic Centre, 2nd Floor",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
+        "deputations": true,
+        "registerBy": "calling 90",
+        "notes": "May include a closed session — public items only."
       },
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=4e6368eb-29a3-43b6-bc8f-f4e151d3f0e4",
@@ -1532,7 +1308,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -2252,13 +2028,13 @@
       "location": "Council Chamber",
       "status": "upcoming",
       "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
       "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
       "participate": {
         "attend": true,
-        "deputations": null,
+        "deputations": true,
         "registerBy": null,
-        "notes": ""
+        "notes": "May include a closed session — public items only."
       },
       "links": {
         "meeting": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=064b3a08-e35d-4c09-ad45-1f0ad4934cf9",
@@ -2269,7 +2045,7 @@
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "not_posted",
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -2978,6 +2754,38 @@
       "curated": false
     },
     {
+      "id": "king-2d7a347a-930a-48",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-01-11",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=2d7a347a-930a-4886-8a5c-df5dec4e0a11",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=2d7a347a-930a-4886-8a5c-df5dec4e0a11"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "brampton-ca82b508-47d4-42",
       "municipality": "City of Brampton",
       "municipalityId": "brampton",
@@ -3031,6 +2839,38 @@
       "links": {
         "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=42f9634f-4b82-408c-bda8-28347ae6a65a",
         "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=42f9634f-4b82-408c-bda8-28347ae6a65a"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "cambridge-d0cbbfb8-1409-44",
+      "municipality": "City of Cambridge",
+      "municipalityId": "cambridge",
+      "body": "Planning and Development Council",
+      "title": "Planning and Development Council",
+      "date": "2027-01-13",
+      "time": "6:30 PM",
+      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=d0cbbfb8-1409-44e2-854d-29b3f2343a4e",
+        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=d0cbbfb8-1409-44e2-854d-29b3f2343a4e"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -3255,6 +3095,38 @@
       "links": {
         "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=46109ef6-e11e-41e4-92cb-f1c6cd82527c",
         "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=46109ef6-e11e-41e4-92cb-f1c6cd82527c"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "cambridge-8e92a97a-e952-4e",
+      "municipality": "City of Cambridge",
+      "municipalityId": "cambridge",
+      "body": "Council Workshop",
+      "title": "Council Workshop",
+      "date": "2027-01-18",
+      "time": "6:00 PM",
+      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=8e92a97a-e952-4e72-b31d-e0d91556e468",
+        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=8e92a97a-e952-4e72-b31d-e0d91556e468"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -3714,6 +3586,38 @@
       "curated": false
     },
     {
+      "id": "cambridge-50b02d66-3ab9-49",
+      "municipality": "City of Cambridge",
+      "municipalityId": "cambridge",
+      "body": "Council Workshop",
+      "title": "Council Workshop",
+      "date": "2027-01-21",
+      "time": "6:00 PM",
+      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=50b02d66-3ab9-49f7-ae36-eae96da76e83",
+        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=50b02d66-3ab9-49f7-ae36-eae96da76e83"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "mississauga-d047cecd-12a4-4a",
       "municipality": "City of Mississauga",
       "municipalityId": "mississauga",
@@ -3778,6 +3682,38 @@
       "curated": false
     },
     {
+      "id": "king-07751015-7f1c-4a",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-01-25",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=07751015-7f1c-4a9a-965b-9fd2fc5c5bf3",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=07751015-7f1c-4a9a-965b-9fd2fc5c5bf3"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "brantford-b3d8bb2c-1555-46",
       "municipality": "City of Brantford",
       "municipalityId": "brantford",
@@ -3799,6 +3735,38 @@
       "links": {
         "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=b3d8bb2c-1555-468e-a65d-42fb31afb3cf",
         "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=b3d8bb2c-1555-468e-a65d-42fb31afb3cf"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "cambridge-fa2461ee-33a7-47",
+      "municipality": "City of Cambridge",
+      "municipalityId": "cambridge",
+      "body": "Special Council - Strategic Plan Meeting",
+      "title": "Special Council - Strategic Plan Meeting",
+      "date": "2027-01-26",
+      "time": "6:30 PM",
+      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=fa2461ee-33a7-4799-83b0-10b8e595d8e4",
+        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=fa2461ee-33a7-4799-83b0-10b8e595d8e4"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -4002,6 +3970,38 @@
       "curated": false
     },
     {
+      "id": "cambridge-721f46b9-4180-42",
+      "municipality": "City of Cambridge",
+      "municipalityId": "cambridge",
+      "body": "Budget Council Meeting",
+      "title": "Budget Council Meeting",
+      "date": "2027-01-28",
+      "time": "6:30 PM",
+      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=721f46b9-4180-4251-99b2-dadb98502b10",
+        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=721f46b9-4180-4251-99b2-dadb98502b10"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "peel-region-5dcc937d-45fa-44",
       "municipality": "Region of Peel",
       "municipalityId": "peel-region",
@@ -4151,6 +4151,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=edddc810-e336-4917-82a5-331c0941b952",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=edddc810-e336-4917-82a5-331c0941b952"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "king-d0b3a551-4371-4a",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Public Planning Meeting",
+      "title": "Council Public Planning Meeting",
+      "date": "2027-02-01",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=d0b3a551-4371-4a39-8a01-de93a715c3d5",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=d0b3a551-4371-4a39-8a01-de93a715c3d5"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -4471,6 +4503,38 @@
       "links": {
         "meeting": "https://pub-peelregion.escribemeetings.com/Meeting.aspx?Id=6a18a46f-d981-43a2-b0fe-2940e49b3ce6",
         "agenda": "https://pub-peelregion.escribemeetings.com/Meeting.aspx?Id=6a18a46f-d981-43a2-b0fe-2940e49b3ce6"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "king-6a6444cf-0647-46",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-02-08",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=6a6444cf-0647-4683-91d8-c98d461a5f55",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=6a6444cf-0647-4683-91d8-c98d461a5f55"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -4898,6 +4962,38 @@
       "curated": false
     },
     {
+      "id": "king-6c693822-60c4-4a",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-02-22",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=6c693822-60c4-4a77-8893-bd1147a1f00c",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=6c693822-60c4-4a77-8893-bd1147a1f00c"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "brantford-da76a63f-a181-48",
       "municipality": "City of Brantford",
       "municipalityId": "brantford",
@@ -5175,6 +5271,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=09aa73d8-6a54-463b-be53-3b5c3d9505ef",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=09aa73d8-6a54-463b-be53-3b5c3d9505ef"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "king-c8957d69-921a-49",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Public Planning Meeting",
+      "title": "Council Public Planning Meeting",
+      "date": "2027-03-01",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=c8957d69-921a-49c5-b653-5b3fed8725c8",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=c8957d69-921a-49c5-b653-5b3fed8725c8"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -5570,6 +5698,38 @@
       "curated": false
     },
     {
+      "id": "king-cb446f14-7d53-40",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-03-08",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=cb446f14-7d53-40b3-b31d-10ed74e95f4c",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=cb446f14-7d53-40b3-b31d-10ed74e95f4c"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "brantford-c6e88ddc-5bce-46",
       "municipality": "City of Brantford",
       "municipalityId": "brantford",
@@ -5847,6 +6007,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=48884983-7a87-4547-9144-17192ff82e92",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=48884983-7a87-4547-9144-17192ff82e92"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "king-23f85fef-4139-4e",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-03-22",
+      "time": "6:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=23f85fef-4139-4e5f-bf6b-878e8d9919e5",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=23f85fef-4139-4e5f-bf6b-878e8d9919e5"
       },
       "keywordsMatched": [],
       "snippets": [],
