@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-chandra-pasma-i-don-t-allow-my-kids-to-drink-water-at-school-w-2026-12-04",
+      "mppNames": [
+        "Chandra Pasma"
+      ],
+      "title": "“I Don’t Allow My Kids to Drink Water at School”: Why Chandra Pasma Pushed a Lead Bill - - Investigative Journalism Bureau",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVJMSjhnYS1DT0k5c2hZclFuWDhDUW9qOC11SE8yRDBrdnhyMEk4RlhoQmVvRV9XNG4yRnhsS1BRQldjdktvai14NGc5a0xkNFlUWWR4dUNQelBWRVdzWEd4OElpTHpqMnNCTXdTMko2Q20tdFFiLVN1d01PWkN4RXIwdUVBUQ?oc=5",
+      "source": "- Investigative Journalism Bureau",
+      "date": "2026-12-04",
+      "type": "investigation",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-doug-ford-vows-taxpayers-won-t-pay-for-new-casin-2026-12-03",
       "mppNames": [
@@ -11,6 +24,19 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNERjdkJUbEZOWTZnNGlOX2ZZTGlUaURDb2hadVk3bHNPeFg3TUZ3bXlQRFppMUoxQXN6Tl9XRkpmNDByZjQyZjlrZk5XRnptN1ZEWlF1Tkl6VFRhU245WWVJV0c5T3R5MmxKYi1wSzN5UnJJR2tmQkRrMGNsMzNLZ2t4Y0RLbmtmOXVPc3ZZMF9mUkd4WElRS2E4aUlkT3M?oc=5",
       "source": "CHCH",
+      "date": "2026-12-03",
+      "type": "news",
+      "status": "reported"
+    },
+    {
+      "id": "auto-doug-ford-ford-government-seeks-to-rewrite-law-that-helped-2026-12-03",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Ford government seeks to rewrite law that helped expose Greenbelt scandal - CBC",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWEc4RUhGcWFXWmFEazdZMWdWdmtrbXpueFdtSzNZdllmZnBNRFc2ak05UzItdDlvSmtXM05CeDBUczV5REkxSjZZa3NFN1laWHpOME9VWDB2S2Q4N3BfaktoY0ZkcE1VQXV4dC1kUmhoUnFhMFBwREJ6SU04a0lId0xHdWxsVUt6OEY5SktR?oc=5",
+      "source": "CBC",
       "date": "2026-12-03",
       "type": "news",
       "status": "reported"
@@ -1578,32 +1604,6 @@
       "source": "cbc.ca",
       "date": "2026-07-30",
       "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-sylvia-jones-dufferin-caledon-mpp-sylvia-jones-logged-4-248-i-2026-07-30",
-      "mppNames": [
-        "Sylvia Jones"
-      ],
-      "title": "Dufferin-Caledon MPP Sylvia Jones logged $4,248 in annual expenses — Here’s where the money went - caledonenterprise.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN1J1TVVLOXJ3bkY0NjkzUWlOcmpaUTU1WFRzMl9ya3lTbjU3YlJzaGJtc2t6cTk0c0Y1X3hzRGJnOEFacnA3NFBqMmdkYl94TDBJVE8zSlhHMlFuV3d5c0FXalpaQ3RyRmpvZFdaWGYwZmZvM3ZLczh1cTY1SFdIdHFsYnRpRVpyUTdUendQSklvZEJpeC1XQXJxYTc5aUw2VENxTG80b21vN29FcW1hc05pRU80M1A0dGdQd2MybHZ2UQ?oc=5",
-      "source": "caledonenterprise.com",
-      "date": "2026-07-30",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-jill-dunlop-first-nations-leaders-demand-public-inquiry-into-2026-07-22",
-      "mppNames": [
-        "Jill Dunlop"
-      ],
-      "title": "First Nations leaders demand public inquiry into Ontario wildfire response - CTV News",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0ZSMXJLUWRMYlAxdV8zZjZveGlQOWhKZWNrYVRUOFREZ3RVLTdNQzk2VW5XdU00aWtNcXFUY1dKZVBIVXg3Y0NyRUNEejNsV2x0TFU3RHRWQ3hCS1IwX2xvVFFPbHJMZXdvVFFlWDNDWUxyT0swSlluWTdOeHI4TDlVTWdlUnNUb3JCYnJsUHJEZVF5cFlrQVZxMFpIUklNMFdrQ21PRG9IZ2l5QWJuQ0gxWnE1THVUNS15RHZmNVc?oc=5",
-      "source": "CTV News",
-      "date": "2026-07-30",
-      "type": "investigation",
       "status": "reported"
     }
   ]
