@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -133,7 +133,7 @@
       "name": "Township of King",
       "type": "escribe",
       "ok": true,
-      "meetings": 10,
+      "meetings": 11,
       "calendarUrl": "https://pub-king.escribemeetings.com",
       "note": ""
     },
@@ -151,7 +151,7 @@
       "name": "City of Kitchener",
       "type": "escribe",
       "ok": true,
-      "meetings": 11,
+      "meetings": 13,
       "calendarUrl": "https://pub-kitchener.escribemeetings.com",
       "note": ""
     },
@@ -7176,6 +7176,102 @@
       "curated": false
     },
     {
+      "id": "kitchener-f801b409-61f7-4e",
+      "municipality": "City of Kitchener",
+      "municipalityId": "kitchener",
+      "body": "Community and Infrastructure Services Committee",
+      "title": "Community and Infrastructure Services Committee",
+      "date": "2027-04-05",
+      "time": "12:00 AM",
+      "location": "Council Chambers - Hybrid",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-kitchener.escribemeetings.com/Meeting.aspx?Id=f801b409-61f7-4ee2-98ae-4d55255cfd5b",
+        "agenda": "https://pub-kitchener.escribemeetings.com/Meeting.aspx?Id=f801b409-61f7-4ee2-98ae-4d55255cfd5b"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "kitchener-b9fdd386-b542-49",
+      "municipality": "City of Kitchener",
+      "municipalityId": "kitchener",
+      "body": "Planning and Strategic Initiatives Committee",
+      "title": "Planning and Strategic Initiatives Committee",
+      "date": "2027-04-05",
+      "time": "12:00 AM",
+      "location": "Council Chambers - Hybrid",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-kitchener.escribemeetings.com/Meeting.aspx?Id=b9fdd386-b542-49fc-bb12-922788c4cec0",
+        "agenda": "https://pub-kitchener.escribemeetings.com/Meeting.aspx?Id=b9fdd386-b542-49fc-bb12-922788c4cec0"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "king-bcf0cb96-1bb2-47",
+      "municipality": "Township of King",
+      "municipalityId": "king",
+      "body": "Council Public Planning Meeting",
+      "title": "Council Public Planning Meeting",
+      "date": "2027-04-05",
+      "time": "6:00 PM",
+      "location": "2585 King Road, King City, ON'>Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=bcf0cb96-1bb2-47a6-a9dc-26427b60fb10",
+        "agenda": "https://pub-king.escribemeetings.com/Meeting.aspx?Id=bcf0cb96-1bb2-47a6-a9dc-26427b60fb10"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "richmondhill-b6e394a4-e8b1-47",
       "municipality": "City of Richmond Hill",
       "municipalityId": "richmondhill",
@@ -7290,8 +7386,7 @@
       "origin": "From Richmond Hill’s July 8 motion and news coverage. Official York agendas live on the Region’s meeting portal.",
       "links": {
         "meeting": "https://yorkpublishing.escribemeetings.com/",
-        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports",
-        "source": "https://www.yorkregion.com/news/york-region-data-centres-may-soon-use-water-for-100k-people/article_378ba5b0-ba69-5cfa-87ce-85d5ea580eee.html"
+        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports"
       },
       "keywordsMatched": [
         "data centre"
