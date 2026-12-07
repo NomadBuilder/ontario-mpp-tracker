@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-opinion-doug-ford-claims-he-respects-taxpayers-t-2026-12-05",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Opinion | Doug Ford claims he respects taxpayers. These three examples show Ontarians are actually paying the price - Toronto Star",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcjNKS3ViWlpFWDdENDVRV2hfUUFsTlFIOHlfVmtQYWhtX0NlazBjQkZmMVNKdEc0VFZ4OE9rY1o1cElSNlM1bENoeHRfRHQ1NzlCU1RrOHVybHVvakJJbnhWLTRRUXF6aElvTV9GQ3VzWi1QV0ZZSzJTQlZfUnVTaU1WZUJKdjBCcF9uWU1aSkh3S3lIRElnRS1Jei1lQ3hnc2hkUjNQM19aUlAwaDQ2UWJuVUFqZUQ2M0Q4VEJidzhMbUlUUVo5Z01saWN2V3ZoenJpMnZmNlpnWmpza1hoeHpuaTFKSmdWOTNDTm5xTzB2R1E0bHpkQ0FQSzY5NjdobFVIdzlXemVDM1lhYmhCT0JHdnk5S285MkNHLWt2czlyYUZncnc?oc=5",
+      "source": "Toronto Star",
+      "date": "2026-12-05",
+      "type": "news",
+      "status": "reported"
+    },
     {
       "id": "auto-chandra-pasma-i-don-t-allow-my-kids-to-drink-water-at-school-w-2026-12-04",
       "mppNames": [
@@ -1220,6 +1233,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-kevin-holland-province-responds-to-criticism-over-wsib-job-cut-2026-09-01",
+      "mppNames": [
+        "Kevin Holland"
+      ],
+      "title": "Province responds to criticism over WSIB job cuts in northern Ontario - Your Thunder Bay",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGZaU2kyZlMxN2xkRnNXWHQtLWNGR3lVV0ppalJZTmFQSkdnV0M0X2dWTW9VaTFEbkVFQVFOa3NnMDAta29PYlhIOHpwbmpramRCZklWRVQxb1hZdFVXaTZtWGlXWHFwMExnU3NoeUxDZ0hqblM1YkNBSDc3Y3ZOOVVXNlJibmhYV1AzNS1ZUldCSHl6aEYyTERNN3g?oc=5",
+      "source": "Your Thunder Bay",
+      "date": "2026-09-01",
+      "type": "news",
+      "status": "reported"
+    },
+    {
       "id": "auto-sam-oosterhoff-trump-faces-criticism-in-us-canada-after-naming--2026-08-31",
       "mppNames": [
         "Sam Oosterhoff"
@@ -1577,32 +1603,6 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcFlrNl9ZY2FsQTdhejdxc0RuX0FLLWFSVWZDeUFoRkc4YTJMNWZvNllZdGlCVjNjWFZNbGtDdWhNcmo5WV91OHRTbHI3bVJQcmVoeFR3VUxmbTFIUzFnV09RVllqWXJiQmUzZXlsUGNhQzRCZWtFUkJmaTdDVEpSVy1TQXZjTUg5YkxlZldLQThKeXZOY0hVWWFWVjJ1cVFZc0VTMWNhaTUxWVlTM1diNlI5MHVkZ05mMVZMbWJkNVFBa3RtcGNxLXNB?oc=5",
       "source": "TorontoToday.ca",
       "date": "2026-07-31",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-the-ontario-wildfires-and-doug-ford-s-record-on--2026-07-29",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "The Ontario wildfires and Doug Ford’s record on climate change - canadiandimension.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUU1jN241ckZBX2hQNzN5eHpRU1dVNXFUUE5fZVJMN1N6X1YwNi13bjFic21UNUZJMUVyRjcxQnNZSzFRTlFZM0FubnR6dndkeFRVak9QaS1yckR1TjNxZWEyZVhZN2JYQ0dVbUhyQlc0eXFuUHU0LU5STWZfYzBFV21UTEVsa1JfNWVWSW1BNU4zWndDcmJBZ19CVFVoaXltR0RudEhFN3Q?oc=5",
-      "source": "canadiandimension.com",
-      "date": "2026-07-30",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-stephen-lecce-former-nanticoke-ont-coal-fired-plant-site-to-be-2026-07-30",
-      "mppNames": [
-        "Stephen Lecce"
-      ],
-      "title": "Former Nanticoke, Ont., coal-fired plant site to be explored for nuclear power potential - cbc.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNTMtUy1IMEtlUDJnbUxTQ3RPRXAxUDB3WmJPQ0lVSWRodzZuUmg2eTlyRXh3SllfUUpDNnRnclFPcDNSaUE2Rko2QmdMc1pZVzJHa1lmR25sYXI3a3V6Qi1lRGI3WngzQjN5RzZJWXp4dThpYjV1djZyd2dLTXI3R0JWT2NuSTRmVE5zX3JNTGUtcktPaWdkVA?oc=5",
-      "source": "cbc.ca",
-      "date": "2026-07-30",
       "type": "news",
       "status": "reported"
     }
