@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-auditor-general-finds-ford-government-violated-e-2026-12-07",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Auditor general finds Ford government violated environmental laws - The Narwhal",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xeHUya3ZibjJYLXBueGM3WXo1MnBJYnluVG9oTFJvNmtmV2RaUEdPdzRKNzRNc2ZfeWp1SURoejlad3Q1Q1I3RlEzUFBXREUxMUJrdHl0aEdJVWRrZDhoYjh2UWhoZm8zQmg1ZUd3bnplTjdWRHdBZV9n?oc=5",
+      "source": "The Narwhal",
+      "date": "2026-12-07",
+      "type": "investigation",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-opinion-doug-ford-claims-he-respects-taxpayers-t-2026-12-05",
       "mppNames": [
@@ -24,6 +37,19 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVJMSjhnYS1DT0k5c2hZclFuWDhDUW9qOC11SE8yRDBrdnhyMEk4RlhoQmVvRV9XNG4yRnhsS1BRQldjdktvai14NGc5a0xkNFlUWWR4dUNQelBWRVdzWEd4OElpTHpqMnNCTXdTMko2Q20tdFFiLVN1d01PWkN4RXIwdUVBUQ?oc=5",
       "source": "- Investigative Journalism Bureau",
+      "date": "2026-12-04",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-doug-ford-doug-ford-added-a-subway-stop-costing-up-to-919m-2026-12-04",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Doug Ford added a subway stop costing up to $919M that Metrolinx said had 'no business case,' Ontario auditor finds - Yahoo! Finance Canada",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ1RPOEk2Qk9rSGVrTTBpQVYwb1NrVkpxODlZaXQ2LUV1cEt5Nlp3Nm12c1ZudXQxTVpYRlN5Z29MMHpCelhJMDJVYTY2Q2UzWEdQS3ZlcnBHczJQRjdxS0NIWFV5WmVBalFkVGwwT0ROMF9WZ1M4NVJfd1I4aHpjZlN3?oc=5",
+      "source": "Yahoo! Finance Canada",
       "date": "2026-12-04",
       "type": "investigation",
       "status": "reported"
@@ -76,6 +102,19 @@
       "title": "Ontario Liberals call for partisan ad ban as auditor general releases report - CBC",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzIzNTYxeVZLQm1fT3ZtR2t3OExabFNnWURaRDRGR19nc3NpLWpwU2FTcWRBYkppeThuWmtSMTlWbnkwODU1VENDTG5POGVuOFNOUjhnalRTMl9FdzVOcjJ2Nm1MaTNmYTB3NHVYSnhvSHF2RTNmNmJoZUF4MUZaTkMyMDlxV0lnRHc?oc=5",
+      "source": "CBC",
+      "date": "2026-12-01",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-sylvia-jones-routine-childhood-immunization-rates-down-from-p-2026-12-01",
+      "mppNames": [
+        "Sylvia Jones"
+      ],
+      "title": "Routine childhood immunization rates down from pre-pandemic levels in Ontario, auditor general reports - CBC",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUJGOEM4MXB2eWxZdlk4LVgyQm1lWUVCYVlaNlgweVhTdnY3b0xPcmh5QVg1VjB3Uzl5OVRUYnYwY0gxS2drSEw3YWR1TDk4NVc3akdjTkR3cHRnN0hXTklIa2FYWXJvdFZTVlEzT1Q2d2ZadDBfTzc2ajcwN2FQYzZ1WjRYLW9obEJiak9GMW52cnFLRmZIX2diWjloaldvOVprMHUxWQ?oc=5",
       "source": "CBC",
       "date": "2026-12-01",
       "type": "investigation",
@@ -1565,45 +1604,6 @@
       "source": "nowtoronto.com",
       "date": "2026-08-03",
       "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-ford-thanks-mexico-as-trump-threatens-tariffs-ov-2026-08-01",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Ford thanks Mexico as Trump threatens tariffs over wildfire smoke - nowtoronto.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV25zc2NaUHQxcTQ0VEJmeEFiWVVWU0tJMkgyNnUyTjJNdS1VcEtOXzZDQURISTg2LWlDR1FLbXVDajczSDZJTExLMExIR2FTV1BKZXZtRHdKeHZoaEJ0aVA0MlQ3UVJLcnRSR0ZwWnpYZzhGMl9sa3p0YkNrZkVITXF3ZThlUTZad2c5UTRDWTBPWUpG?oc=5",
-      "source": "nowtoronto.com",
-      "date": "2026-08-01",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-zee-hamid-milton-mpp-defends-toronto-accommodation-expense-2026-07-31",
-      "mppNames": [
-        "Zee Hamid"
-      ],
-      "title": "Milton MPP defends Toronto accommodation expenses amidst mixed reactions on Facebook - MiltonToday.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3ktaVdmNl9jQUJpOUdDRnRaQzAyV1N0SjBteDVscFA1RmFMTjM4YUwzWnlvcUY5clh0VmpjWjNwRGN5Ni1obkx6cE41eGI1TzFrZ21mSGVQaGhQSHZxSDBqVlRVYXJMaVFaeFE3WUJJZEdQaWpHYnhEbzczN0xhT1ZqOFNRZXVkcndNTWJDdk5aQUtoemItdEtkcWJFWkxrOUFVNDRWUjFkZkxwcEpkMi1yTVpRRG5aQlZmeFhneEVZMG83ZzU0Vno4NA?oc=5",
-      "source": "MiltonToday.ca",
-      "date": "2026-07-31",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-mike-harris-more-than-80-wildfires-extinguished-in-ontario-i-2026-07-30",
-      "mppNames": [
-        "Mike Harris"
-      ],
-      "title": "More than 80 wildfires extinguished in Ontario in past two weeks: minister - TorontoToday.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcFlrNl9ZY2FsQTdhejdxc0RuX0FLLWFSVWZDeUFoRkc4YTJMNWZvNllZdGlCVjNjWFZNbGtDdWhNcmo5WV91OHRTbHI3bVJQcmVoeFR3VUxmbTFIUzFnV09RVllqWXJiQmUzZXlsUGNhQzRCZWtFUkJmaTdDVEpSVy1TQXZjTUg5YkxlZldLQThKeXZOY0hVWWFWVjJ1cVFZc0VTMWNhaTUxWVlTM1diNlI5MHVkZ05mMVZMbWJkNVFBa3RtcGNxLXNB?oc=5",
-      "source": "TorontoToday.ca",
-      "date": "2026-07-31",
-      "type": "news",
       "status": "reported"
     }
   ]
