@@ -331,6 +331,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-zee-hamid-construction-begins-on-350-million-plan-to-turn--2026-11-12",
+      "mppNames": [
+        "Zee Hamid"
+      ],
+      "title": "Construction begins on $350-million plan to turn Niagara Falls power station into a hotel - The Niagara Independent",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR210MEJHRXVpN3RwelBiV3F5NzFqc3ZoZGVZbFhMXzV2Si1OalVVRmotNjIwRTVmTnBtMFFXM2tESEExMkNPYWNzMHp4ZzgzYWNibjFTVkxvbVk3UFZ2UWZzVXhoTnltWXBua0VpQ1VQYmw4NkJtSndMNy1tZmZWb0tPbFBzQk5UZEJQSld4aGY2eTFPaWExZm0yYnJMUkdCMGZHYWJjTFdEaFptM2JaUVZGWmpoSFV4Yl9V?oc=5",
+      "source": "The Niagara Independent",
+      "date": "2026-11-12",
+      "type": "expenses",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-martin-regg-cohn-why-doug-ford-s-osap-scandal-go-2026-11-11",
       "mppNames": [
         "Doug Ford"
@@ -1591,19 +1604,6 @@
       "source": "Canada's National Observer",
       "date": "2026-08-04",
       "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-s-minister-resigns-over-16k-hotel-expe-2026-07-17",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Doug Ford's minister resigns over $16K hotel expense scandal - nowtoronto.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVAwVnhRQ0dITUZrOFZzcll4OUplcXdpaXNHRElyeWdJWDUyN2NaVEZXTmtJajliSk1KMGhnZElaOWF5ZlR5VC14VFdDbWtPNm1pdl9ocWN6Y3FTb2tHY3NCWkpFLUtvdE5YdzlHUXY0TzJUSURpWjhnNFlTUndmTEZnVjBJZ3lPdVUw?oc=5",
-      "source": "nowtoronto.com",
-      "date": "2026-08-03",
-      "type": "expenses",
       "status": "reported"
     }
   ]
