@@ -1,7 +1,33 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-ford-threatens-to-send-in-auditors-to-straighten-2026-12-09",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Ford threatens to send in auditors to straighten out Toronto's budget - CityNews Toronto",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ1NoanNoM0FKZllBVlFCYzdiYTRVMGhUODRLbjhNbDhuTjlDdW5yWTcxMGJzblhXX0ZkMk9PNVNheWpxV3g4MHVsZWhtV2VscTBqTUVjaXE4YzVQQ3lZbXRsaldrTHpJVzZ0RXZLV2FZNFV4X3pwTEdBcXpCLVpOaENn?oc=5",
+      "source": "CityNews Toronto",
+      "date": "2026-12-09",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-doug-ford-doug-ford-threatens-to-send-auditors-to-toronto--2026-12-09",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Doug Ford threatens to send auditors to Toronto as Olivia Chow demands the province pay its bills - Toronto Star",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQalBiUUhiMXBpVUFmdGVncjJQemhBM2F5dXk1UDZoaG84WEd2STN4ODNENnR5TVc3ckZYMW9fNWg5LTJuaWVReEVEdW1QYjY3WWhwakJnbFJ6aFN6dEhjR1lzQS1DLXFUWjgxY2s0aWNnQUxpWmswaFZqUHhpc01OUzJHamx0ZkJKVzJoWHd2OTQ5U25NOWx4MnNuVmdOcmJvVlUtLTFEYVVfV3E4NGFnc2ZVMVd3WHBndVB2ekVsbVRqSzRPQWUtclRoRjJuZTQ1TzZQbDhLYWJWMlpRUTVBMC02bVd0RkNHM1N0NnJHd3dOeUdOS29VbkxLbkt6SF9weV8tcm9rLUZsQVRITFRuc1ZCODZTNnpjT1k4?oc=5",
+      "source": "Toronto Star",
+      "date": "2026-12-09",
+      "type": "investigation",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-auditor-general-finds-ford-government-violated-e-2026-12-07",
       "mppNames": [
@@ -1578,32 +1604,6 @@
       "source": "Toronto Star",
       "date": "2026-08-05",
       "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-peter-bethlenfalvy-ontario-launches-reviews-of-key-agencies-to-supp-2026-08-05",
-      "mppNames": [
-        "Peter Bethlenfalvy"
-      ],
-      "title": "Ontario Launches Reviews of Key Agencies to Support Long-Term Sustainability and Protect Taxpayers - Ontario Newsroom",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcjNLb1BRZ1lTdkF0RHlGc1Y1bnhyLUNXR01KbVE0WFNoM1NEanhwWlVXQTZ0NUFPTWZ4bENJX0hhZkVfSy1BeHY0Z1NISkkzdC0yMGp0dmJxLVBXaU5Ram5TZ2gyUUp2MTk0blJnRFBxVmgxZXE3YkptUjBuQ3lIV2dsc3BRdXN4bGtYNDRlVUNKaW9kalh5ZGxENjRTbjBZampobEdFbGR5bFZvTnJwZnNOUTVFSURBYlZ0NXNkbDRMMUgzYTl1bGRjeG4tWFJFbnNRN0poYWc?oc=5",
-      "source": "Ontario Newsroom",
-      "date": "2026-08-05",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-not-an-inquiry-but-an-audit-ontario-to-review-it-2026-08-04",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Not an inquiry, but an audit: Ontario to review its wildfire response - Canada's National Observer",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2pwNmw1NHllUVl1UldqVmhrdVN1UzVNblRHcnp4M2huVUxYdlFqRXBsQ01FV2RhNkdndkZHdkpabmQ2SnpmOWdfTTJ3WVZMTExDdDZIaFFlSWFVX21XaUxlZW5GbEJWNno3a0U3dzNhUXdOZWFXYzRmdC1xNWpIWWJsWkpxd1I0VGdPUTd3dUdMZlRabWJkMGVzX2s?oc=5",
-      "source": "Canada's National Observer",
-      "date": "2026-08-04",
-      "type": "investigation",
       "status": "reported"
     }
   ]
