@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-goldstein-canadian-taxpayers-mugged-on-stellanti-2026-12-12",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "GOLDSTEIN: Canadian taxpayers mugged on Stellantis deal - Toronto Sun",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEVJdWZ2YWg1NnBuTXpqUGZfX0FZR0l6NGVhZ0M0Z0pHVXZPbFQzbXBVdi05eDJ5cnZ1eTk1cUJIVmpzTFBGQkZtMGtMUnJVN0RTZTJRaWppSlBSWGRlNlktUFFmcVNyaUZ0ck16VktURlBlMExqV3o2WDlmWU91TmEzWm5pQVNoVU1QYXgxWnVoQWtHUTJUZGpQc1h4R0djNmc?oc=5",
+      "source": "Toronto Sun",
+      "date": "2026-12-12",
+      "type": "news",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-ford-threatens-to-send-in-auditors-to-straighten-2026-12-09",
       "mppNames": [
@@ -1589,19 +1602,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVg3blg5X1l4Y19JLWU5U0FsOFpkRDUza1l2Zk14TmNEVTRTbkxwbk0zNHNQMWdmb01BZzA2Vm5RRldSYWRoQkVMRlJvdTk2cko2VnU3VGxzaDhZTlFXS251dC1fTkxSRGpPaElWSW5BUFRLSHdBX21pdVBycjB4SzVnWUFfbV9DaGlfc2F0akJmMk1rV3J3UWY2SWlCdnQzb0ZwQUpWNzFFOHNQZEVZdDlKazA5cWo0bmRRMlktVktZQQ?oc=5",
       "source": "globalnews.ca",
-      "date": "2026-08-05",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-doug-ford-s-popularity-dips-in-wake-of-expenses--2026-08-04",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Doug Ford’s popularity dips in wake of expenses scandal, poll suggests - Toronto Star",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOS0dYMW5mdEQtdURhWTJLRERYT2JvYWdLYlFMT2U1c1FkUjhJSmJaT09BVi1hTUNIelVJWTVJQUhwNjlOcVZZQlZzZkVpaS1kbWs3ZkdnUDhtWGFWUWZjaXJOTmtFM3Awa1o1Xzl2MEJ5dGRMTUg4ajJOT3hnM3JKOHZCaUd3N3c1QWZqSHB5eTVJSlBsWjRHM0htYTl0MXJ5aGttWVNOWXpCamR5UzVLWHZCLUpYRjVJWDRhNmdNRkZrWURQaDJkZ1V2ZTNQOXNJTy1wUDN0TnpERG9hYTZNcE1WTUdYeFdsZVJNVWJqUGhab0tP?oc=5",
-      "source": "Toronto Star",
       "date": "2026-08-05",
       "type": "expenses",
       "status": "reported"
