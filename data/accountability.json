@@ -3,6 +3,19 @@
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
     {
+      "id": "auto-doug-ford-opp-hands-rcmp-probe-of-group-the-ford-governmen-2026-12-16",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "OPP hands RCMP probe of group the Ford government paid millions to - Northern Ontario Business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONG40cGRXU3hwRzE3dllQQ0d1WDFIX2h1aWFhTTJfMkhSQXBEeXM0RldEejBmck5QeHhCbjFwOXBGY043YTI5OERES1dEVzQ4R1hTc3hVek5ick0wQ0Zpal9KalRoOFczM0s4dDJUc3dBaDJtZFhWeGhTMkxwOUJyLXhtNkdHTzh6dllxNTVOOTAzTWdiUnlONlk0eGRBMTZNMU1qM200Zy1EUUI1dTl2ZVY1UWpUVDhyZU4wSGhZcHhpVE1jeThz?oc=5",
+      "source": "Northern Ontario Business",
+      "date": "2026-12-16",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-goldstein-canadian-taxpayers-mugged-on-stellanti-2026-12-12",
       "mppNames": [
         "Doug Ford"
@@ -929,6 +942,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-graham-mcgregor-paul-godfrey-removed-from-order-of-ontario-counc-2026-10-09",
+      "mppNames": [
+        "Graham McGregor"
+      ],
+      "title": "Paul Godfrey Removed From Order of Ontario Council After Allegations Involving Ford’s Office - Bramptonist",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlktZDB3M1VjSzJRMnNmSnZFbGREVFU1Nmg2RHZfWllRc0VtR2RON2pyd2dZUzQ4bF9kbjNtQTZqRF8wZkJ1TWNPd3ByMjZSSVFkclBDaDBsU3NJRGhvSy1IMWc4UXFySUl6MWJsU0pKQ3lrZHRhaFdMSHlQWTlwMDRob3o4RmstUFZoblI2eENVdGpWTERhQVdoR2tUUkdXZ2pvcUVQRFZPUUlTQUJZdUJHQXFEbWJkQ1pyaQ?oc=5",
+      "source": "Bramptonist",
+      "date": "2026-10-09",
+      "type": "news",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-three-years-later-rcmp-says-investigation-into-d-2026-10-08",
       "mppNames": [
         "Doug Ford"
@@ -1578,33 +1604,6 @@
       "source": "rebelnews.com",
       "date": "2026-08-07",
       "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-graham-mcgregor-brampton-north-pc-mpp-graham-mcgregor-billed-tax-2026-07-29",
-      "mppNames": [
-        "Graham McGregor"
-      ],
-      "title": "Brampton North PC MPP Graham McGregor billed taxpayers $1,391 for two Toronto hotel stays - rebelnews.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWozU0JmclRZM0hRbWZab3pNaDdOcGdIbE5XZmdXdlVDMmRqS1lXa011WE5McFBOMXZBMmFoMjljVXpmcmtwOG5VaHZqN21RY3o1M2MzdVZFY1RZbGxjanpadTFnRzZqUjhyU3BGeFlhSWx1T1dvRFNTeGFoVUtsU2xYQm5tYXRXcktBV1c5dUlRSHVjTnlKRGhjTXYzaUhtM0JuNUNaWlljYVJFemZ6UmNqMA?oc=5",
-      "source": "rebelnews.com",
-      "date": "2026-08-07",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-peter-bethlenfalvy-ontario-pcs-launch-review-of-public-agencies-ami-2026-08-05",
-      "mppNames": [
-        "Peter Bethlenfalvy",
-        "Doug Ford"
-      ],
-      "title": "Ontario PCs launch review of public agencies amid spending controversy - cbc.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlVOSnJTZFByME9RQVZwRGFjUS1OT3Y1YnZFV3NRaGNZVkdMMzduOFJLMndLWkw0eWUwQ081czVnLXBmUnJLd0ZfYVVMaTlPLUt4VU9Dd3ZHQ3piSWlnVEVpRWsyazRQblQ4NkZqbUt3cGRGbnpPcGF3bVUwMmRfLWNqaHMzYUo2YmpGZkF0NnZDTjRa?oc=5",
-      "source": "cbc.ca",
-      "date": "2026-08-05",
-      "type": "news",
       "status": "reported"
     }
   ]
