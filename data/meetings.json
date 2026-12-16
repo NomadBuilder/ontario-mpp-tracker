@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -16,7 +16,7 @@
       "name": "City of Mississauga",
       "type": "escribe",
       "ok": true,
-      "meetings": 31,
+      "meetings": 32,
       "calendarUrl": "https://pub-mississauga.escribemeetings.com",
       "note": ""
     },
@@ -34,7 +34,7 @@
       "name": "City of Hamilton",
       "type": "escribe",
       "ok": true,
-      "meetings": 12,
+      "meetings": 17,
       "calendarUrl": "https://pub-hamilton.escribemeetings.com",
       "note": ""
     },
@@ -52,7 +52,7 @@
       "name": "City of Markham",
       "type": "escribe",
       "ok": true,
-      "meetings": 8,
+      "meetings": 7,
       "calendarUrl": "https://pub-markham.escribemeetings.com",
       "note": ""
     },
@@ -79,7 +79,7 @@
       "name": "Town of Caledon",
       "type": "escribe",
       "ok": true,
-      "meetings": 5,
+      "meetings": 4,
       "calendarUrl": "https://pub-caledon.escribemeetings.com",
       "note": ""
     },
@@ -142,7 +142,7 @@
       "name": "City of London",
       "type": "escribe",
       "ok": true,
-      "meetings": 1,
+      "meetings": 0,
       "calendarUrl": "https://pub-london.escribemeetings.com",
       "note": ""
     },
@@ -160,7 +160,7 @@
       "name": "City of Cambridge",
       "type": "escribe",
       "ok": true,
-      "meetings": 21,
+      "meetings": 20,
       "calendarUrl": "https://pub-cambridge.escribemeetings.com",
       "note": ""
     },
@@ -196,7 +196,7 @@
       "name": "City of Brantford",
       "type": "escribe",
       "ok": true,
-      "meetings": 23,
+      "meetings": 21,
       "calendarUrl": "https://pub-brantford.escribemeetings.com",
       "note": ""
     },
@@ -259,7 +259,7 @@
       "name": "Halton Region",
       "type": "halton",
       "ok": true,
-      "meetings": 5,
+      "meetings": 6,
       "calendarUrl": "https://www.halton.ca/the-region/regional-council-and-committees/calendars-and-schedules",
       "note": ""
     },
@@ -343,239 +343,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "brantford-7a08cf68-5085-4c",
-      "municipality": "City of Brantford",
-      "municipalityId": "brantford",
-      "body": "City Council",
-      "title": "City Council",
-      "date": "2026-12-15",
-      "time": "6:00 PM",
-      "location": "Council Chambers, Brantford City Hall",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=7a08cf68-5085-4cec-aba6-5967a216afa6",
-        "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=7a08cf68-5085-4cec-aba6-5967a216afa6"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "brantford-effe8260-4456-47",
-      "municipality": "City of Brantford",
-      "municipalityId": "brantford",
-      "body": "Council Orientation Workshop",
-      "title": "Council Orientation Workshop",
-      "date": "2026-12-15",
-      "time": "4:00 PM",
-      "location": "Council Chambers, Brantford City Hall",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=effe8260-4456-472e-b0ca-7c8d05d03160",
-        "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=effe8260-4456-472e-b0ca-7c8d05d03160"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "cambridge-70ad03d4-8f94-45",
-      "municipality": "City of Cambridge",
-      "municipalityId": "cambridge",
-      "body": "Council Meeting",
-      "title": "Council Meeting",
-      "date": "2026-12-15",
-      "time": "6:30 PM",
-      "location": "Council Chambers, Historic City Hall, 46 Dickson Street, 3rd Floor",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=70ad03d4-8f94-451e-beb2-d756fa2b1104",
-        "agenda": "https://pub-cambridge.escribemeetings.com/Meeting.aspx?Id=70ad03d4-8f94-451e-beb2-d756fa2b1104"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "london-8a3e8a77-1e1e-4c",
-      "municipality": "City of London",
-      "municipalityId": "london",
-      "body": "Council",
-      "title": "Council",
-      "date": "2026-12-15",
-      "time": "1:00 PM",
-      "location": "Council Chambers - Please check the City website for additional meeting detail information.",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=8a3e8a77-1e1e-4c68-a9f6-ba5709965ec8",
-        "agenda": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=8a3e8a77-1e1e-4c68-a9f6-ba5709965ec8"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "markham-9fc3471a-06be-4e",
-      "municipality": "City of Markham",
-      "municipalityId": "markham",
-      "body": "Council Meeting",
-      "title": "Council Meeting",
-      "date": "2026-12-15",
-      "time": "1:00 PM",
-      "location": "Live streamed",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=9fc3471a-06be-4ec1-a4ef-578e1dc08116",
-        "agenda": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=9fc3471a-06be-4ec1-a4ef-578e1dc08116"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "vaughan-5f578b86-1c7a-4b",
-      "municipality": "City of Vaughan",
-      "municipalityId": "vaughan",
-      "body": "Council",
-      "title": "Council",
-      "date": "2026-12-15",
-      "time": "1:00 PM",
-      "location": "Council Chamber",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "BACKGROUND: DATA CENTRES 1.",
-      "why": "Data-centre proposals often hide in zoning, site plan, or 'employment land' items — show up before the vote if you want deputations on the record.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=5f578b86-1c7a-4b72-ab3b-995c046a9a58",
-        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=5f578b86-1c7a-4b72-ab3b-995c046a9a58"
-      },
-      "keywordsMatched": [
-        "data centres",
-        "data centre"
-      ],
-      "snippets": [
-        "BACKGROUND: DATA CENTRES 1.",
-        "t Transfer Policy-Proposed Amendment.pdf 7. BACKGROUND: DATA CENTRES 1. BACKGROUND - A.I. DATA CENTRES.pdf 2. Attachment 1 - Municipal Responses to Data Centre Development in Ontario 2026.pdf 3. Communication_C03_CW (1)_2026_1124.pdf 4. Commu",
-        "Attachment 1 - Municipal Responses to Data Centre Development in Ontario 2026."
-      ],
-      "relevant": true,
-      "matchKind": "exact",
-      "topics": {
-        "datacentre": "exact"
-      },
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "caledon-7f3bf014-b292-46",
-      "municipality": "Town of Caledon",
-      "municipalityId": "caledon",
-      "body": "General Committee Meeting",
-      "title": "General Committee Meeting",
-      "date": "2026-12-15",
-      "time": "2:30 PM",
-      "location": "Hybrid / Council Chamber",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-caledon.escribemeetings.com/Meeting.aspx?Id=7f3bf014-b292-46d0-b443-5315d11c6112",
-        "agenda": "https://pub-caledon.escribemeetings.com/Meeting.aspx?Id=7f3bf014-b292-46d0-b443-5315d11c6112"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "hamilton-b27404b5-1f0b-43",
@@ -727,6 +494,38 @@
       "links": {
         "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/REGULAR_MEETING_OF_REGIONAL_COUNCIL_10-26_4655_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4655",
         "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/REGULAR_MEETING_OF_REGIONAL_COUNCIL_10-26_4655_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4655"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "halton",
+      "curated": false
+    },
+    {
+      "id": "halton-region-4669",
+      "municipality": "Halton Region",
+      "municipalityId": "halton-region",
+      "body": "Additional Items - Council Meeting No. 10-26",
+      "title": "Additional Items - Council Meeting No. 10-26",
+      "date": "2026-12-16",
+      "time": "9:30 AM",
+      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/Additional_Items_-_Council_Meeting_No._10-26_4669_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4669",
+        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/Additional_Items_-_Council_Meeting_No._10-26_4669_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4669"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -951,6 +750,38 @@
       "links": {
         "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=6c2cd50d-03e2-4d57-aba6-96e06fabd17a",
         "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=6c2cd50d-03e2-4d57-aba6-96e06fabd17a"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "hamilton-ccc40042-77d4-44",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Public Works Committee",
+      "title": "Public Works Committee",
+      "date": "2027-01-11",
+      "time": "1:30 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=ccc40042-77d4-447e-a63b-5e649f4a5b11",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=ccc40042-77d4-447e-a63b-5e649f4a5b11"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -2882,6 +2713,38 @@
       "curated": false
     },
     {
+      "id": "hamilton-616d0f93-ec8c-4b",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Public Works Committee",
+      "title": "Public Works Committee",
+      "date": "2027-02-01",
+      "time": "1:30 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=616d0f93-ec8c-4b0b-83d6-ecba8073f939",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=616d0f93-ec8c-4b0b-83d6-ecba8073f939"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "kitchener-330d8a27-43f2-40",
       "municipality": "City of Kitchener",
       "municipalityId": "kitchener",
@@ -4386,6 +4249,38 @@
       "curated": false
     },
     {
+      "id": "hamilton-bcb64ec5-72f9-47",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Public Works Committee",
+      "title": "Public Works Committee",
+      "date": "2027-02-22",
+      "time": "1:30 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=bcb64ec5-72f9-4760-86d2-7a877883765a",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=bcb64ec5-72f9-4760-86d2-7a877883765a"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "stratford-8a7b040a-2d60-4d",
       "municipality": "City of Stratford",
       "municipalityId": "stratford",
@@ -5762,6 +5657,38 @@
       "curated": false
     },
     {
+      "id": "hamilton-39c94429-8361-40",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Public Works Committee",
+      "title": "Public Works Committee",
+      "date": "2027-03-22",
+      "time": "1:30 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=39c94429-8361-40b6-bf00-62273d4468ac",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=39c94429-8361-40b6-bf00-62273d4468ac"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "mississauga-48884983-7a87-45",
       "municipality": "City of Mississauga",
       "municipalityId": "mississauga",
@@ -6626,6 +6553,38 @@
       "curated": false
     },
     {
+      "id": "hamilton-fff58ced-723a-45",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Public Works Committee",
+      "title": "Public Works Committee",
+      "date": "2027-04-12",
+      "time": "1:30 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=fff58ced-723a-4593-8785-9d87fb1c7440",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=fff58ced-723a-4593-8785-9d87fb1c7440"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "mississauga-94ac26d0-18fc-40",
       "municipality": "City of Mississauga",
       "municipalityId": "mississauga",
@@ -6825,7 +6784,7 @@
       "title": "General Committee",
       "date": "2027-04-14",
       "time": "9:30 AM",
-      "location": "300 City Centre Drive, Mississauga, Ontario, L5B 3C1",
+      "location": "Council Chambers, Civic Centre, 2nd Floor",
       "status": "upcoming",
       "cancelled": false,
       "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
@@ -6857,7 +6816,7 @@
       "title": "Committee of Adjustment",
       "date": "2027-04-14",
       "time": "7:00 PM",
-      "location": "'>Virtual Meeting",
+      "location": "Virtual Meeting",
       "status": "upcoming",
       "cancelled": false,
       "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
@@ -6871,6 +6830,38 @@
       "links": {
         "meeting": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=bf38910f-b2c5-4159-88bf-eef07c58b673",
         "agenda": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=bf38910f-b2c5-4159-88bf-eef07c58b673"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "unknown",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "mississauga-c0b60b64-e2a2-41",
+      "municipality": "City of Mississauga",
+      "municipalityId": "mississauga",
+      "body": "Committee of Adjustment",
+      "title": "Committee of Adjustment",
+      "date": "2027-04-15",
+      "time": "1:00 PM",
+      "location": "300 City Centre Drive, Mississauga, Ontario, L5B 3C1",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=c0b60b64-e2a2-4106-9f28-68edf380d340",
+        "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=c0b60b64-e2a2-4106-9f28-68edf380d340"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -6964,8 +6955,7 @@
       "origin": "From June 24, 2026 City Council coverage. Official agenda is on Hamilton’s eScribe portal.",
       "links": {
         "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463",
-        "source": "https://www.thespec.com/news/council/data-centres-ai-moratorium-hamilton/article_96c11a59-1352-5560-a13d-7e3b63a6b02f.html"
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463"
       },
       "keywordsMatched": [
         "data centre",
@@ -6996,8 +6986,7 @@
       "origin": "From Richmond Hill’s July 8 motion and news coverage. Official York agendas live on the Region’s meeting portal.",
       "links": {
         "meeting": "https://yorkpublishing.escribemeetings.com/",
-        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports",
-        "source": "https://www.yorkregion.com/news/york-region-data-centres-may-soon-use-water-for-100k-people/article_378ba5b0-ba69-5cfa-87ce-85d5ea580eee.html"
+        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports"
       },
       "keywordsMatched": [
         "data centre"
@@ -7238,6 +7227,47 @@
       "snippets": [
         "Correspondence from the Association of Municipalities of Ontario Respecting Bill 148, Data Centres, AG Report, and More.",
         "pdf Correspondence from the Association of Municipalities of Ontario Respecting Bill 148, Data Centres, AG Report, and More 3."
+      ],
+      "relevant": true,
+      "matchKind": "exact",
+      "topics": {
+        "datacentre": "exact"
+      },
+      "agendaStatus": "posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "vaughan-5f578b86-1c7a-4b",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Council",
+      "title": "Council",
+      "date": "2026-12-15",
+      "time": "1:00 PM",
+      "location": "Council Chamber",
+      "status": "past",
+      "cancelled": false,
+      "issue": "BACKGROUND: DATA CENTRES 1.",
+      "why": "Data-centre proposals often hide in zoning, site plan, or 'employment land' items — show up before the vote if you want deputations on the record.",
+      "participate": {
+        "attend": true,
+        "deputations": true,
+        "registerBy": null,
+        "notes": "May include a closed session — public items only."
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=5f578b86-1c7a-4b72-ab3b-995c046a9a58",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=5f578b86-1c7a-4b72-ab3b-995c046a9a58"
+      },
+      "keywordsMatched": [
+        "data centres",
+        "data centre"
+      ],
+      "snippets": [
+        "BACKGROUND: DATA CENTRES 1.",
+        "t Transfer Policy-Proposed Amendment.pdf 7. BACKGROUND: DATA CENTRES 1. BACKGROUND - A.I. DATA CENTRES.pdf 2. Attachment 1 - Municipal Responses to Data Centre Development in Ontario 2026.pdf 3. Communication_C03_CW (1)_2026_1124.pdf 4. Commu",
+        "Attachment 1 - Municipal Responses to Data Centre Development in Ontario 2026."
       ],
       "relevant": true,
       "matchKind": "exact",

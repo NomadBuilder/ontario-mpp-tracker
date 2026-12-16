@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
     {
@@ -248,6 +248,19 @@
       "source": "Barrie 360",
       "date": "2026-11-19",
       "type": "news",
+      "status": "reported"
+    },
+    {
+      "id": "auto-michael-parsa-audit-undercuts-ford-s-taj-mahal-claims-about-ch-2026-11-18",
+      "mppNames": [
+        "Michael Parsa"
+      ],
+      "title": "Audit undercuts Ford's 'Taj-Mahal' claims about Children's Aid costs - InnisfilToday.ca",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUFwSk5GbW1aYW1EaVYzbmEzSmVWS1djLWtiR2o1NWdtOTFuOHh3TVRwS0FJdFJFcDZzeFZWU05FZWs5LWF5eE40QkhJREMwVzhtT3dsRGVDbTVBV1dhM054Rk54WXF0dXdNcG9Zdmk2N01reTNrUmhFTTc2VWYxakJ2V0piTXdqaHdzN3RQb29BWUN0Yk5CR3hjSlJwWHRKVW5oSmFHYVFueDJ3Mk1rNFZ2bw?oc=5",
+      "source": "InnisfilToday.ca",
+      "date": "2026-11-18",
+      "type": "investigation",
       "status": "reported"
     },
     {
@@ -583,7 +596,8 @@
     {
       "id": "auto-david-piccini-mpp-piccini-facing-new-call-for-investigation-ov-2026-10-30",
       "mppNames": [
-        "David Piccini"
+        "David Piccini",
+        "Laurie Scott"
       ],
       "title": "MPP Piccini facing new call for investigation over past dealings with banned lobbyist - Northumberland News",
       "summary": "",
@@ -784,7 +798,8 @@
       "id": "auto-stan-cho-stan-cho-rebounds-from-hotel-expense-controversy-2026-10-22",
       "mppNames": [
         "Stan Cho",
-        "Doug Ford"
+        "Doug Ford",
+        "Paul Calandra"
       ],
       "title": "Stan Cho rebounds from hotel expense controversy with new Ministry of Education role - Toronto Life",
       "summary": "",
@@ -1590,20 +1605,6 @@
       "source": "cbc.ca",
       "date": "2026-08-05",
       "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-ford-government-to-review-metrolinx-lcbo-and-oth-2026-08-05",
-      "mppNames": [
-        "Doug Ford",
-        "Peter Bethlenfalvy"
-      ],
-      "title": "Ford government to review Metrolinx, LCBO and other agencies amid hotel expenses scandal - globalnews.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVg3blg5X1l4Y19JLWU5U0FsOFpkRDUza1l2Zk14TmNEVTRTbkxwbk0zNHNQMWdmb01BZzA2Vm5RRldSYWRoQkVMRlJvdTk2cko2VnU3VGxzaDhZTlFXS251dC1fTkxSRGpPaElWSW5BUFRLSHdBX21pdVBycjB4SzVnWUFfbV9DaGlfc2F0akJmMk1rV3J3UWY2SWlCdnQzb0ZwQUpWNzFFOHNQZEVZdDlKazA5cWo0bmRRMlktVktZQQ?oc=5",
-      "source": "globalnews.ca",
-      "date": "2026-08-05",
-      "type": "expenses",
       "status": "reported"
     }
   ]
