@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
     {
@@ -133,6 +133,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-greg-rickford-integrity-commissioner-finds-insufficient-ground-2026-12-03",
+      "mppNames": [
+        "Greg Rickford"
+      ],
+      "title": "Integrity commissioner finds 'insufficient grounds' for investigation into minister's surveillance pricing vote - The Trillium",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbTZUdHpVOURSWWsyaGRscVFRY1l6Sm84RUg5ZlpJOUtWazdWZFBzQnlvRjAyYkRya2ZXejJCMkd3VFl5QUtoaUpsMnAzeFRITDhMWUxOQTFZZ1owcTZZN3lEenhTVTdWZEZIODhOZEhyODJOWnNkNHRTVWlsa0hTUHhhdkFmVzBiWmhOOXFCR1ZBeFoxUXV3a0hIaGZ1THpyMEhhREwyZnMtQWI4UVg0M1doNzlCUmtVRWxXX1dFemxsLWdZRjNONTZxS0w5TjBSWGVib3lHR185NUdDTVFScjRTX2ZQUDNoLW9ZbzQ4NmNKeWxBY3VKLVV3?oc=5",
+      "source": "The Trillium",
+      "date": "2026-12-03",
+      "type": "integrity",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-secret-spacex-settlement-to-be-investigated-by-o-2026-12-02",
       "mppNames": [
         "Doug Ford"
@@ -168,6 +181,19 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUJGOEM4MXB2eWxZdlk4LVgyQm1lWUVCYVlaNlgweVhTdnY3b0xPcmh5QVg1VjB3Uzl5OVRUYnYwY0gxS2drSEw3YWR1TDk4NVc3akdjTkR3cHRnN0hXTklIa2FYWXJvdFZTVlEzT1Q2d2ZadDBfTzc2ajcwN2FQYzZ1WjRYLW9obEJiak9GMW52cnFLRmZIX2diWjloaldvOVprMHUxWQ?oc=5",
       "source": "CBC",
+      "date": "2026-12-01",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-nolan-quinn-ontario-auditor-general-has-no-plans-right-now-t-2026-12-01",
+      "mppNames": [
+        "Nolan Quinn"
+      ],
+      "title": "Ontario auditor general has no plans right now to conduct OSAP audit - RED FM Canada",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQXplSktCNlpuWXVveHdKSWpZUW9uenl0bFpIVTZpTGZzQVUwdGtfelpFekVMNTN0MWlKbTZFcjdsZXpfMWxxTld0NFdyMTFLME5UUnhwbmc2OTcxM0NmcUVyTE9VQnlid2ppSjdLVTdyUHZPUEpFeUNzY0owaEdBMmtkWldFdlQySWJPbmxMd0JSbTdERWw0VGxzTUl4a1phLXRuRXpFeXFoOFFubWw4U1VWdw?oc=5",
+      "source": "RED FM Canada",
       "date": "2026-12-01",
       "type": "investigation",
       "status": "reported"
@@ -318,6 +344,20 @@
       "status": "reported"
     },
     {
+      "id": "auto-doug-ford-ford-government-audit-finds-kids-needs-not-bonus-2026-11-16",
+      "mppNames": [
+        "Doug Ford",
+        "Michael Parsa"
+      ],
+      "title": "Ford government audit finds kids’ needs, not bonuses and ‘Taj Mahal’ offices, driving up Children's Aid Societies’ costs - The Trillium",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaVFVVDVnbGJjblRsUG9lTjBXRW5SalZxOVMtSm94ZzNPRmhhdWwzcTJpc0kzWEJLS3pHUEF6NFZzWkhwcmlIZy1NQjRhOHlUR0pCRUhRSEF1ZkM0NmZUNUdJeGNkMjNMVGk5QjVKTG1CdkhwWVFxZWVXOWJLV1ZsbUZWODhVWUJ3VFdZMVJoaXk5UC1vbjJhSzdtY0czVjVPbDhCM3E1Sm5GR2otNVpkOUVfa19KYnBWdlNCYzBtVUxuTEx6ZW1FN1RPNktzSnVfWjZ3WmpWQkNzekY2QjZyenBsOXFXUUdDLWFtSmVMTmhrZFlaZXZ0dGU2UE83b2tDLThscjAzQUVPODMxbU9R?oc=5",
+      "source": "The Trillium",
+      "date": "2026-11-16",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-doug-ford-defends-niagara-casino-plan-against-cr-2026-11-16",
       "mppNames": [
         "Doug Ford"
@@ -328,19 +368,6 @@
       "source": "Toronto Star",
       "date": "2026-11-16",
       "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-ford-government-audit-finds-kids-needs-not-bonus-2026-11-16",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Ford government audit finds kids’ needs, not bonuses and ‘Taj Mahal’ offices, driving up Children's Aid Societies’ costs - The Trillium",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaVFVVDVnbGJjblRsUG9lTjBXRW5SalZxOVMtSm94ZzNPRmhhdWwzcTJpc0kzWEJLS3pHUEF6NFZzWkhwcmlIZy1NQjRhOHlUR0pCRUhRSEF1ZkM0NmZUNUdJeGNkMjNMVGk5QjVKTG1CdkhwWVFxZWVXOWJLV1ZsbUZWODhVWUJ3VFdZMVJoaXk5UC1vbjJhSzdtY0czVjVPbDhCM3E1Sm5GR2otNVpkOUVfa19KYnBWdlNCYzBtVUxuTEx6ZW1FN1RPNktzSnVfWjZ3WmpWQkNzekY2QjZyenBsOXFXUUdDLWFtSmVMTmhrZFlaZXZ0dGU2UE83b2tDLThscjAzQUVPODMxbU9R?oc=5",
-      "source": "The Trillium",
-      "date": "2026-11-16",
-      "type": "investigation",
       "status": "reported"
     },
     {
@@ -1575,35 +1602,6 @@
       "source": "Kenora Miner & News",
       "date": "2026-08-08",
       "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-mohamed-firin-toronto-area-pc-mpps-have-billed-taxpayers-over--2026-07-14",
-      "mppNames": [
-        "Mohamed Firin",
-        "David Smith",
-        "Nina Tangri",
-        "Silvia Gualtieri"
-      ],
-      "title": "Toronto-area PC MPPs have billed taxpayers over $100K for Toronto overnight stays - The Trillium",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZm5oVWNBTVI4ckNnUXJSWUxoY3pzQnlrZFN2VUJZeVRQYmdUYVdvSWNQN1o4MjN2Q1pYZmw0OFFrSXpZTmlHeEl1N1pSVm1oa0prUmdndFhEeGRtQVROQTBlc2pmUk1mU09JNVlGcDZZSGtxNXowLVBTM1BRRFJscFVDZkNTMnFKWVhObXU5bzJqMERaRExOVkd6emhvMDFhZzNDM3VaWnpGQ2twc3F2YlYySXFuSVZKWVFxenE5YnVoM3lwZlMtSUlOaWY5OTc5ZC1wR3BXTWlaWEM1bi03aFlrUlBUMjRaV29mRw?oc=5",
-      "source": "The Trillium",
-      "date": "2026-08-07",
-      "type": "expenses",
-      "status": "reported"
-    },
-    {
-      "id": "auto-amarjot-sandhu-brampton-west-pc-mpp-amarjot-sandhu-billed-taxpa-2026-07-29",
-      "mppNames": [
-        "Amarjot Sandhu"
-      ],
-      "title": "Brampton West PC MPP Amarjot Sandhu billed taxpayers for Toronto hotel stays - rebelnews.com",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejNFTFJiQkpsNW9Zdnk3NlRuZWQtdDlmUnVIVFQ0YThjaGRkaHgxUmNmdWotcWNlOUFaWmE2QmRVM3k3bW1VOVZ5R3lBRmFWdDNIQS1Cc3NTX0JQS3RtR0ItT25CdWZVODNwaVE4eExNeEhDSm5ra0tUNk82RnRYZV9pUU5rTy1EeTcwYVloOFcxdUhPTlNjOHpmYU9GQ3dYM1k3cw?oc=5",
-      "source": "rebelnews.com",
-      "date": "2026-08-07",
-      "type": "expenses",
       "status": "reported"
     }
   ]

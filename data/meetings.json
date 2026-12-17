@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -34,7 +34,7 @@
       "name": "City of Hamilton",
       "type": "escribe",
       "ok": true,
-      "meetings": 17,
+      "meetings": 15,
       "calendarUrl": "https://pub-hamilton.escribemeetings.com",
       "note": ""
     },
@@ -43,7 +43,7 @@
       "name": "City of Vaughan",
       "type": "escribe",
       "ok": true,
-      "meetings": 20,
+      "meetings": 22,
       "calendarUrl": "https://pub-vaughan.escribemeetings.com",
       "note": ""
     },
@@ -52,7 +52,7 @@
       "name": "City of Markham",
       "type": "escribe",
       "ok": true,
-      "meetings": 7,
+      "meetings": 6,
       "calendarUrl": "https://pub-markham.escribemeetings.com",
       "note": ""
     },
@@ -97,7 +97,7 @@
       "name": "Town of Oakville",
       "type": "escribe",
       "ok": true,
-      "meetings": 20,
+      "meetings": 19,
       "calendarUrl": "https://pub-oakville.escribemeetings.com",
       "note": ""
     },
@@ -124,7 +124,7 @@
       "name": "Town of Newmarket",
       "type": "escribe",
       "ok": true,
-      "meetings": 1,
+      "meetings": 0,
       "calendarUrl": "https://pub-newmarket.escribemeetings.com",
       "note": ""
     },
@@ -169,7 +169,7 @@
       "name": "Region of Waterloo",
       "type": "escribe",
       "ok": true,
-      "meetings": 13,
+      "meetings": 11,
       "calendarUrl": "https://pub-regionofwaterloo.escribemeetings.com",
       "note": ""
     },
@@ -196,7 +196,7 @@
       "name": "City of Brantford",
       "type": "escribe",
       "ok": true,
-      "meetings": 21,
+      "meetings": 22,
       "calendarUrl": "https://pub-brantford.escribemeetings.com",
       "note": ""
     },
@@ -214,7 +214,7 @@
       "name": "City of Stratford",
       "type": "escribe",
       "ok": true,
-      "meetings": 10,
+      "meetings": 9,
       "calendarUrl": "https://pub-stratford.escribemeetings.com",
       "note": ""
     },
@@ -259,7 +259,7 @@
       "name": "Halton Region",
       "type": "halton",
       "ok": true,
-      "meetings": 6,
+      "meetings": 4,
       "calendarUrl": "https://www.halton.ca/the-region/regional-council-and-committees/calendars-and-schedules",
       "note": ""
     },
@@ -343,294 +343,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "hamilton-b27404b5-1f0b-43",
-      "municipality": "City of Hamilton",
-      "municipalityId": "hamilton",
-      "body": "Special Council Meeting",
-      "title": "Special Council Meeting",
-      "date": "2026-12-16",
-      "time": "9:30 AM",
-      "location": "Council Chambers",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=b27404b5-1f0b-437c-8823-6760641cf1cb",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=b27404b5-1f0b-437c-8823-6760641cf1cb"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "markham-a58433b6-da22-4d",
-      "municipality": "City of Markham",
-      "municipalityId": "markham",
-      "body": "Committee of Adjustment",
-      "title": "Committee of Adjustment",
-      "date": "2026-12-16",
-      "time": "7:00 PM",
-      "location": "Electronic Meeting",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=a58433b6-da22-4d28-bbc4-1d644f75691c",
-        "agenda": "https://pub-markham.escribemeetings.com/Meeting.aspx?Id=a58433b6-da22-4d28-bbc4-1d644f75691c"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "unknown",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "stratford-8c62b2c7-db31-4c",
-      "municipality": "City of Stratford",
-      "municipalityId": "stratford",
-      "body": "Committee of the Whole Open Session",
-      "title": "Committee of the Whole Open Session",
-      "date": "2026-12-16",
-      "time": "5:00 PM",
-      "location": "Council Chamber, City Hall",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-stratford.escribemeetings.com/Meeting.aspx?Id=8c62b2c7-db31-4ce7-93fc-b261c15af160",
-        "agenda": "https://pub-stratford.escribemeetings.com/Meeting.aspx?Id=8c62b2c7-db31-4ce7-93fc-b261c15af160"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4655",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "REGULAR MEETING OF REGIONAL COUNCIL 10-26",
-      "title": "REGULAR MEETING OF REGIONAL COUNCIL 10-26",
-      "date": "2026-12-16",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/REGULAR_MEETING_OF_REGIONAL_COUNCIL_10-26_4655_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4655",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/REGULAR_MEETING_OF_REGIONAL_COUNCIL_10-26_4655_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4655"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4669",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Additional Items - Council Meeting No. 10-26",
-      "title": "Additional Items - Council Meeting No. 10-26",
-      "date": "2026-12-16",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/Additional_Items_-_Council_Meeting_No._10-26_4669_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4669",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Documents/Downloadfile/Additional_Items_-_Council_Meeting_No._10-26_4669_Agenda_2026-12-16_9_30_00_AM.pdf?documentType=1&amp;meetingId=4669"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
-      "id": "regionofwaterloo-101bcf5e-12f1-42",
-      "municipality": "Region of Waterloo",
-      "municipalityId": "regionofwaterloo",
-      "body": "Council Meeting",
-      "title": "Council Meeting",
-      "date": "2026-12-16",
-      "time": "7:00 PM",
-      "location": "Council Chambers",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": true,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=101bcf5e-12f1-422e-8afc-6d5c0bf30862",
-        "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=101bcf5e-12f1-422e-8afc-6d5c0bf30862"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "regionofwaterloo-9ecd1b10-5ab0-4a",
-      "municipality": "Region of Waterloo",
-      "municipalityId": "regionofwaterloo",
-      "body": "Strategic Planning and Budget Committee",
-      "title": "Strategic Planning and Budget Committee",
-      "date": "2026-12-16",
-      "time": "1:00 PM",
-      "location": "Council Chambers",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": "May include a closed session — public items only."
-      },
-      "links": {
-        "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=9ecd1b10-5ab0-4a04-9a8c-d84f5af82db7",
-        "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=9ecd1b10-5ab0-4a04-9a8c-d84f5af82db7"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "newmarket-ae2b93d8-1d2b-48",
-      "municipality": "Town of Newmarket",
-      "municipalityId": "newmarket",
-      "body": "Committee of Adjustment",
-      "title": "Committee of Adjustment",
-      "date": "2026-12-16",
-      "time": "9:30 AM",
-      "location": "Electronic VIA ZOOM",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=ae2b93d8-1d2b-4851-917c-d30789fb1edb",
-        "agenda": "https://pub-newmarket.escribemeetings.com/Meeting.aspx?Id=ae2b93d8-1d2b-4851-917c-d30789fb1edb"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "unknown",
-      "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "oakville-755b023d-0500-41",
-      "municipality": "Town of Oakville",
-      "municipalityId": "oakville",
-      "body": "Council Information Packages",
-      "title": "Council Information Packages",
-      "date": "2026-12-16",
-      "time": "9:00 AM",
-      "location": "",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": false,
-        "deputations": false,
-        "registerBy": null,
-        "notes": "Correspondence package — not a sitting. Use it to brief the next council / planning meeting."
-      },
-      "links": {
-        "meeting": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=755b023d-0500-418c-beb1-5dba64acdafd",
-        "agenda": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=755b023d-0500-418c-beb1-5dba64acdafd"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "mississauga-6575fe47-c615-40",
@@ -6841,6 +6553,38 @@
       "curated": false
     },
     {
+      "id": "vaughan-7a3716c2-ad95-42",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Committee of the Whole (Working Session)",
+      "title": "Committee of the Whole (Working Session)",
+      "date": "2027-04-07",
+      "time": "1:00 PM",
+      "location": "Council Chamber",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=7a3716c2-ad95-4298-8847-108c35d23063",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=7a3716c2-ad95-4298-8847-108c35d23063"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "mississauga-8e25f85c-3e87-49",
       "municipality": "City of Mississauga",
       "municipalityId": "mississauga",
@@ -7097,6 +6841,38 @@
       "curated": false
     },
     {
+      "id": "vaughan-865b8742-2906-47",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Committee of the Whole (2)",
+      "title": "Committee of the Whole (2)",
+      "date": "2027-04-13",
+      "time": "1:00 PM",
+      "location": "Council Chamber",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=865b8742-2906-47af-b37b-44c9c717ba92",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=865b8742-2906-47af-b37b-44c9c717ba92"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "regionofwaterloo-7ae489fe-4779-47",
       "municipality": "Region of Waterloo",
       "municipalityId": "regionofwaterloo",
@@ -7193,6 +6969,38 @@
       "curated": false
     },
     {
+      "id": "brantford-9464fd4f-c0be-49",
+      "municipality": "City of Brantford",
+      "municipalityId": "brantford",
+      "body": "Planning Committee",
+      "title": "Planning Committee",
+      "date": "2027-04-15",
+      "time": "6:00 PM",
+      "location": "Council Chambers, Brantford City Hall",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=9464fd4f-c0be-49b5-8a29-2d2bfe706b05",
+        "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=9464fd4f-c0be-49b5-8a29-2d2bfe706b05"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "mississauga-c0b60b64-e2a2-41",
       "municipality": "City of Mississauga",
       "municipalityId": "mississauga",
@@ -7200,7 +7008,7 @@
       "title": "Committee of Adjustment",
       "date": "2027-04-15",
       "time": "1:00 PM",
-      "location": "300 City Centre Drive, Mississauga, Ontario, L5B 3C1",
+      "location": "Council Chambers, Civic Centre, 2nd Floor",
       "status": "upcoming",
       "cancelled": false,
       "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
@@ -7339,7 +7147,8 @@
       "origin": "From Richmond Hill’s July 8 motion and news coverage. Official York agendas live on the Region’s meeting portal.",
       "links": {
         "meeting": "https://yorkpublishing.escribemeetings.com/",
-        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports"
+        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports",
+        "source": "https://www.yorkregion.com/news/york-region-data-centres-may-soon-use-water-for-100k-people/article_378ba5b0-ba69-5cfa-87ce-85d5ea580eee.html"
       },
       "keywordsMatched": [
         "data centre"
@@ -7512,44 +7321,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "hamilton-1452ae41-a9bb-4a",
-      "municipality": "City of Hamilton",
-      "municipalityId": "hamilton",
-      "body": "Council",
-      "title": "Council",
-      "date": "2026-12-09",
-      "time": "9:30 AM",
-      "location": "Council Chambers",
-      "status": "past",
-      "cancelled": false,
-      "issue": "Correspondence respecting Artificial Intelligence Data Centres (Items 10.",
-      "why": "Data-centre proposals often hide in zoning, site plan, or 'employment land' items — show up before the vote if you want deputations on the record.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1452ae41-a9bb-4a33-8886-165a4139240b",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1452ae41-a9bb-4a33-8886-165a4139240b"
-      },
-      "keywordsMatched": [
-        "data centres"
-      ],
-      "snippets": [
-        "Correspondence respecting Artificial Intelligence Data Centres (Items 10."
-      ],
-      "relevant": true,
-      "matchKind": "exact",
-      "topics": {
-        "datacentre": "exact"
-      },
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "hamilton-bb0a97b5-b5ec-48",
