@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -7,7 +7,7 @@
       "name": "City of Ottawa",
       "type": "escribe",
       "ok": true,
-      "meetings": 0,
+      "meetings": 14,
       "calendarUrl": "https://pub-ottawa.escribemeetings.com",
       "note": ""
     },
@@ -16,7 +16,7 @@
       "name": "City of Mississauga",
       "type": "escribe",
       "ok": true,
-      "meetings": 33,
+      "meetings": 32,
       "calendarUrl": "https://pub-mississauga.escribemeetings.com",
       "note": ""
     },
@@ -34,7 +34,7 @@
       "name": "City of Hamilton",
       "type": "escribe",
       "ok": true,
-      "meetings": 15,
+      "meetings": 16,
       "calendarUrl": "https://pub-hamilton.escribemeetings.com",
       "note": ""
     },
@@ -43,7 +43,7 @@
       "name": "City of Vaughan",
       "type": "escribe",
       "ok": true,
-      "meetings": 22,
+      "meetings": 23,
       "calendarUrl": "https://pub-vaughan.escribemeetings.com",
       "note": ""
     },
@@ -88,7 +88,7 @@
       "name": "Town of Halton Hills",
       "type": "escribe",
       "ok": true,
-      "meetings": 0,
+      "meetings": 1,
       "calendarUrl": "https://pub-haltonhills.escribemeetings.com",
       "note": ""
     },
@@ -169,7 +169,7 @@
       "name": "Region of Waterloo",
       "type": "escribe",
       "ok": true,
-      "meetings": 11,
+      "meetings": 14,
       "calendarUrl": "https://pub-regionofwaterloo.escribemeetings.com",
       "note": ""
     },
@@ -196,7 +196,7 @@
       "name": "City of Brantford",
       "type": "escribe",
       "ok": true,
-      "meetings": 22,
+      "meetings": 23,
       "calendarUrl": "https://pub-brantford.escribemeetings.com",
       "note": ""
     },
@@ -205,7 +205,7 @@
       "name": "City of St. Thomas",
       "type": "escribe",
       "ok": true,
-      "meetings": 0,
+      "meetings": 1,
       "calendarUrl": "https://pub-stthomas.escribemeetings.com",
       "note": ""
     },
@@ -259,7 +259,7 @@
       "name": "Halton Region",
       "type": "halton",
       "ok": true,
-      "meetings": 4,
+      "meetings": 7,
       "calendarUrl": "https://www.halton.ca/the-region/regional-council-and-committees/calendars-and-schedules",
       "note": ""
     },
@@ -345,14 +345,14 @@
       "agendaStatus": "posted"
     },
     {
-      "id": "mississauga-6575fe47-c615-40",
-      "municipality": "City of Mississauga",
-      "municipalityId": "mississauga",
-      "body": "Committee of Adjustment",
-      "title": "Committee of Adjustment",
-      "date": "2026-12-17",
-      "time": "1:00 PM",
-      "location": "Council Chambers, Civic Centre, 2nd Floor",
+      "id": "hamilton-e4dbe56f-cfc5-46",
+      "municipality": "City of Hamilton",
+      "municipalityId": "hamilton",
+      "body": "Council&#39;s Weekly Correspondence Listing",
+      "title": "Council&#39;s Weekly Correspondence Listing",
+      "date": "2026-12-18",
+      "time": "12:00 PM",
+      "location": "Council Chambers",
       "status": "upcoming",
       "cancelled": false,
       "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
@@ -364,15 +364,47 @@
         "notes": ""
       },
       "links": {
-        "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=6575fe47-c615-4060-a1ab-72e0cdde7308",
-        "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=6575fe47-c615-4060-a1ab-72e0cdde7308"
+        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=e4dbe56f-cfc5-465b-b12c-e2aace19bb1e",
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=e4dbe56f-cfc5-465b-b12c-e2aace19bb1e"
       },
       "keywordsMatched": [],
       "snippets": [],
       "relevant": false,
       "matchKind": "",
       "topics": {},
-      "agendaStatus": "unknown",
+      "agendaStatus": "posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "stthomas-d7693bbb-0146-4c",
+      "municipality": "City of St. Thomas",
+      "municipalityId": "stthomas",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2026-12-21",
+      "time": "5:00 PM",
+      "location": "COUNCIL CHAMBERS/ZOOM",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": "May include a closed session — public items only."
+      },
+      "links": {
+        "meeting": "https://pub-stthomas.escribemeetings.com/Meeting.aspx?Id=d7693bbb-0146-4c4c-820b-3b9b4a44c9f8",
+        "agenda": "https://pub-stthomas.escribemeetings.com/Meeting.aspx?Id=d7693bbb-0146-4c4c-820b-3b9b4a44c9f8"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "posted",
       "source": "escribe",
       "curated": false
     },
@@ -953,6 +985,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-33f546d2-178a-4d",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Planning and Housing Committee",
+      "title": "Planning and Housing Committee",
+      "date": "2027-01-13",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=33f546d2-178a-4dea-bee4-d73da7fde44b",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=33f546d2-178a-4dea-bee4-d73da7fde44b"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "halton-region-halton-regional-",
       "municipality": "Halton Region",
       "municipalityId": "halton-region",
@@ -981,6 +1045,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "posted",
+      "source": "halton",
+      "curated": false
+    },
+    {
+      "id": "halton-region-4672",
+      "municipality": "Halton Region",
+      "municipalityId": "halton-region",
+      "body": "Budget Meeting of Regional Council 2027-02 (Agency Budget Presentations)",
+      "title": "Budget Meeting of Regional Council 2027-02 (Agency Budget Presentations)",
+      "date": "2027-01-13",
+      "time": "9:30 AM",
+      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4672&doctype=1",
+        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4672&doctype=1"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "halton",
       "curated": false
     },
@@ -1241,6 +1337,38 @@
       "curated": false
     },
     {
+      "id": "haltonhills-2667fde7-32b4-41",
+      "municipality": "Town of Halton Hills",
+      "municipalityId": "haltonhills",
+      "body": "Council",
+      "title": "Council",
+      "date": "2027-01-18",
+      "time": "3:00 PM",
+      "location": "Halton Hills Town Hall, Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-haltonhills.escribemeetings.com/Meeting.aspx?Id=2667fde7-32b4-4106-abb6-aff7a404090c",
+        "agenda": "https://pub-haltonhills.escribemeetings.com/Meeting.aspx?Id=2667fde7-32b4-4106-abb6-aff7a404090c"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "oakville-3307b55f-a079-45",
       "municipality": "Town of Oakville",
       "municipalityId": "oakville",
@@ -1439,7 +1567,7 @@
       "body": "Strategic Planning and Budget Committee",
       "title": "Strategic Planning and Budget Committee",
       "date": "2027-01-19",
-      "time": "9:00 AM",
+      "time": "11:00 AM",
       "location": "Council Chambers",
       "status": "upcoming",
       "cancelled": false,
@@ -1721,6 +1849,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-2e8366a9-5ed6-4b",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-01-20",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=2e8366a9-5ed6-4bea-b6af-19141d5ade27",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=2e8366a9-5ed6-4bea-b6af-19141d5ade27"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "vaughan-d7a85f2a-386b-4b",
       "municipality": "City of Vaughan",
       "municipalityId": "vaughan",
@@ -1781,6 +1941,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "posted",
+      "source": "halton",
+      "curated": false
+    },
+    {
+      "id": "halton-region-4673",
+      "municipality": "Halton Region",
+      "municipalityId": "halton-region",
+      "body": "Budget Meeting of Regional Council 2027-03",
+      "title": "Budget Meeting of Regional Council 2027-03",
+      "date": "2027-01-20",
+      "time": "9:30 AM",
+      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4673&doctype=1",
+        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4673&doctype=1"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "halton",
       "curated": false
     },
@@ -1941,6 +2133,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "unknown",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-98005ed6-875e-47",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Public Works and Infrastructure Committee",
+      "title": "Public Works and Infrastructure Committee",
+      "date": "2027-01-21",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=98005ed6-875e-47a5-b7b7-c41a3450027a",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=98005ed6-875e-47a5-b7b7-c41a3450027a"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "escribe",
       "curated": false
     },
@@ -2265,6 +2489,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-723d9872-c934-46",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-01-27",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=723d9872-c934-46cb-8324-0bb266be0d8e",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=723d9872-c934-46cb-8324-0bb266be0d8e"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "halton-region-halton-regional-",
       "municipality": "Halton Region",
       "municipalityId": "halton-region",
@@ -2294,6 +2550,70 @@
       "topics": {},
       "agendaStatus": "posted",
       "source": "halton",
+      "curated": false
+    },
+    {
+      "id": "halton-region-4674",
+      "municipality": "Halton Region",
+      "municipalityId": "halton-region",
+      "body": "REGULAR MEETING OF REGIONAL COUNCIL 2027-04",
+      "title": "REGULAR MEETING OF REGIONAL COUNCIL 2027-04",
+      "date": "2027-01-27",
+      "time": "9:30 AM",
+      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4674&doctype=1",
+        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4674&doctype=1"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "halton",
+      "curated": false
+    },
+    {
+      "id": "regionofwaterloo-b3acba3d-594b-4d",
+      "municipality": "Region of Waterloo",
+      "municipalityId": "regionofwaterloo",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-01-27",
+      "time": "7:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=b3acba3d-594b-4db7-ae0f-3336962ca9eb",
+        "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=b3acba3d-594b-4db7-ae0f-3336962ca9eb"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
       "curated": false
     },
     {
@@ -3513,6 +3833,38 @@
       "curated": false
     },
     {
+      "id": "brantford-6a5d3bbf-e410-45",
+      "municipality": "City of Brantford",
+      "municipalityId": "brantford",
+      "body": "Special Committee of the Whole",
+      "title": "Special Committee of the Whole",
+      "date": "2027-02-10",
+      "time": "4:00 PM",
+      "location": "Walter Gretzky Municipal Golf Course",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=6a5d3bbf-e410-457f-9de5-b95fd580addf",
+        "agenda": "https://pub-brantford.escribemeetings.com/Meeting.aspx?Id=6a5d3bbf-e410-457f-9de5-b95fd580addf"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "hamilton-269a729e-a508-4b",
       "municipality": "City of Hamilton",
       "municipalityId": "hamilton",
@@ -3566,6 +3918,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=bf7b6bec-4631-47c9-b374-77147e0d1ddd",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=bf7b6bec-4631-47c9-b374-77147e0d1ddd"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-e7f26bff-eae5-4b",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-02-10",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=e7f26bff-eae5-4b57-aa52-6066310d6267",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=e7f26bff-eae5-4b57-aa52-6066310d6267"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -3733,6 +4117,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "unknown",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-76d337fd-1c7a-4c",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Public Works and Infrastructure Committee",
+      "title": "Public Works and Infrastructure Committee",
+      "date": "2027-02-11",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=76d337fd-1c7a-4c72-b860-85d59168e0bc",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=76d337fd-1c7a-4c72-b860-85d59168e0bc"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "escribe",
       "curated": false
     },
@@ -3957,6 +4373,38 @@
       "matchKind": "",
       "topics": {},
       "agendaStatus": "unknown",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-a5224875-3584-4c",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Planning and Housing Committee",
+      "title": "Planning and Housing Committee",
+      "date": "2027-02-17",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=a5224875-3584-4cc8-a95a-75df6c780b16",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=a5224875-3584-4cc8-a95a-75df6c780b16"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
       "source": "escribe",
       "curated": false
     },
@@ -4505,6 +4953,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-685625b3-e4e2-41",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-02-24",
+      "time": "2:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=685625b3-e4e2-41e5-af22-6812ca7ef931",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=685625b3-e4e2-41e5-af22-6812ca7ef931"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "regionofwaterloo-08e25408-d007-46",
       "municipality": "Region of Waterloo",
       "municipalityId": "regionofwaterloo",
@@ -4526,6 +5006,38 @@
       "links": {
         "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=08e25408-d007-46db-b1da-5d0739a1948a",
         "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=08e25408-d007-46db-b1da-5d0739a1948a"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "regionofwaterloo-a7737e2d-33b4-40",
+      "municipality": "Region of Waterloo",
+      "municipalityId": "regionofwaterloo",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-02-24",
+      "time": "7:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=a7737e2d-33b4-40ac-a70f-8ae67efa8cec",
+        "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=a7737e2d-33b4-40ac-a70f-8ae67efa8cec"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -5017,6 +5529,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-c2b931ea-7268-46",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Planning and Housing Committee",
+      "title": "Planning and Housing Committee",
+      "date": "2027-03-03",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=c2b931ea-7268-4606-a9c5-94e8d3623720",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=c2b931ea-7268-4606-a9c5-94e8d3623720"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "vaughan-f24ee276-1f1e-45",
       "municipality": "City of Vaughan",
       "municipalityId": "vaughan",
@@ -5465,6 +6009,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-4a1ddd53-8ab3-42",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-03-10",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=4a1ddd53-8ab3-4206-973f-32d9cbeffb96",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=4a1ddd53-8ab3-4206-973f-32d9cbeffb96"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "brantford-e17cf4ea-af1e-43",
       "municipality": "City of Brantford",
       "municipalityId": "brantford",
@@ -5721,7 +6297,7 @@
       "curated": false
     },
     {
-      "id": "oakville-bbbc0422-3320-4a",
+      "id": "oakville-69585af5-cfa7-47",
       "municipality": "Town of Oakville",
       "municipalityId": "oakville",
       "body": "Council",
@@ -5740,8 +6316,8 @@
         "notes": ""
       },
       "links": {
-        "meeting": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=bbbc0422-3320-4aba-a6c1-033f97ce954d",
-        "agenda": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=bbbc0422-3320-4aba-a6c1-033f97ce954d"
+        "meeting": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=69585af5-cfa7-475c-ac55-fb91e0d9541e",
+        "agenda": "https://pub-oakville.escribemeetings.com/Meeting.aspx?Id=69585af5-cfa7-475c-ac55-fb91e0d9541e"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -5966,6 +6542,102 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=0f309240-a83b-4678-a028-05d19ba78779",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=0f309240-a83b-4678-a028-05d19ba78779"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-7635071e-82d3-49",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-03-24",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "regionofwaterloo-d3b332ee-17bc-41",
+      "municipality": "Region of Waterloo",
+      "municipalityId": "regionofwaterloo",
+      "body": "Council Meeting",
+      "title": "Council Meeting",
+      "date": "2027-03-24",
+      "time": "7:00 PM",
+      "location": "Council Chambers",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=d3b332ee-17bc-412b-aac2-b0578b4bac05",
+        "agenda": "https://pub-regionofwaterloo.escribemeetings.com/Meeting.aspx?Id=d3b332ee-17bc-412b-aac2-b0578b4bac05"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-387ab313-a6a3-4e",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Public Works and Infrastructure Committee",
+      "title": "Public Works and Infrastructure Committee",
+      "date": "2027-03-25",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=387ab313-a6a3-4e9d-b3e7-0d2585007019",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=387ab313-a6a3-4e9d-b3e7-0d2585007019"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -6553,6 +7225,38 @@
       "curated": false
     },
     {
+      "id": "ottawa-30a72ba0-df4f-40",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "Planning and Housing Committee",
+      "title": "Planning and Housing Committee",
+      "date": "2027-04-07",
+      "time": "9:30 AM",
+      "location": "Champlain Room, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=30a72ba0-df4f-4078-b058-8ce63d66790c",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=30a72ba0-df4f-4078-b058-8ce63d66790c"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "vaughan-7a3716c2-ad95-42",
       "municipality": "City of Vaughan",
       "municipalityId": "vaughan",
@@ -6873,6 +7577,38 @@
       "curated": false
     },
     {
+      "id": "vaughan-174f269b-0de3-4d",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Committee of the Whole (Closed Session) (Public)",
+      "title": "Committee of the Whole (Closed Session) (Public)",
+      "date": "2027-04-13",
+      "time": "5:00 PM",
+      "location": "Councillor's Boardroom",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=174f269b-0de3-4d68-9f98-ceb92e6cde66",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=174f269b-0de3-4d68-9f98-ceb92e6cde66"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "regionofwaterloo-7ae489fe-4779-47",
       "municipality": "Region of Waterloo",
       "municipalityId": "regionofwaterloo",
@@ -6926,6 +7662,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=e8afdd57-7478-4ce5-adff-b1558ce325bd",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=e8afdd57-7478-4ce5-adff-b1558ce325bd"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-09bdfb2b-2019-4c",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-04-14",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=09bdfb2b-2019-4c79-ad39-d2dcf457c7ef",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=09bdfb2b-2019-4c79-ad39-d2dcf457c7ef"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -7147,8 +7915,7 @@
       "origin": "From Richmond Hill’s July 8 motion and news coverage. Official York agendas live on the Region’s meeting portal.",
       "links": {
         "meeting": "https://yorkpublishing.escribemeetings.com/",
-        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports",
-        "source": "https://www.yorkregion.com/news/york-region-data-centres-may-soon-use-water-for-100k-people/article_378ba5b0-ba69-5cfa-87ce-85d5ea580eee.html"
+        "agenda": "https://www.york.ca/york-region/council-and-committee/agendas-minutes-and-reports"
       },
       "keywordsMatched": [
         "data centre"
