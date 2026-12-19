@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-david-piccini-watchdog-s-investigation-of-ford-government-s-sk-2026-12-17",
+      "mppNames": [
+        "David Piccini"
+      ],
+      "title": "Watchdog’s investigation of Ford government’s Skills Development Fund eclipses a year - Northern Ontario Business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVh1MkpNRVZvd2ZVNUpYQ1B5S0VSNUdrNklLRHh4ZVJOeDJRbUhhRFFmWjRQWDRIa202TFUyaEc5X2lwdjNDSkhkWmtSOGkxb0g2SDE5YkhlRnVxVkxpMTRzdWVpNG9IUlY5cjVXYzcwckNUcGJMT1FIZ2U2THp2RDFEam9hMlZTZWk2MV91bFlUVEE1Xy0wa0ZTRlc0OURWR2E1MnFEY01hVGZ2X3g5d21xSU1NaUpGbFB2aG5VYU9YbkRhb29uaHdPZi1ocjZnTlR5LVh3em9uS2pTWWc?oc=5",
+      "source": "Northern Ontario Business",
+      "date": "2026-12-17",
+      "type": "investigation",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-opp-hands-rcmp-probe-of-group-the-ford-governmen-2026-12-16",
       "mppNames": [
@@ -222,6 +235,19 @@
       "source": "- Investigative Journalism Bureau",
       "date": "2026-11-25",
       "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-stephen-lecce-new-liberal-leader-faces-criticism-from-premier--2026-11-23",
+      "mppNames": [
+        "Stephen Lecce"
+      ],
+      "title": "New Liberal leader faces criticism from premier on first day in Queen’s Park - CHCH",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQTZrWDFyblVUY2V3QkVpX2tKRDZJcGtWcTIydDQ4QkFWSXZ1QTVwUWVudVBfN1FvMG9ENFQ1NkJKM2psMVd2SnpzV3gwNVhvbk45a25lVEp4MmEwVTBabS1UcklocTdvUFE4a1pwUmlNSF9MUTRCOVlEaUhPRmtjLXh2X0IxTUdxX0VJMTJlM2I1OTNuM3MtbWxSNGZVWU1zUWxNUnc0aFVzdE0?oc=5",
+      "source": "CHCH",
+      "date": "2026-11-23",
+      "type": "news",
       "status": "reported"
     },
     {
@@ -656,7 +682,7 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUhHTGduQ0czdk1fN3JCQTlOZzUwT1VmTWpXcU5JTjgwU0lkWVZORHV1WWxCSGo3OUI2NVpkWDdtV2RCbHB6dDJGT2I1bmlNUXBnaUhjRy1xbTZkVmVKWEotb01qZi1aZURraWxCbnVCbGh6MlBSRmRucEd5S3pUQnpOU0k0Q2dDeVlnREZmSlpLak1SRDZPZkduRVNaektDV3VHNXR2NEthTU4wandKdFRMZUUxbWhPc0NFc3hlMHhIaWpvbl9ubU5QSEFFYzRILVRCMWN6bl9sQktOTVJydEZ4ZmJnZzBKaTJ3bVQ2OWI?oc=5",
       "source": "The Trillium",
-      "date": "2026-10-29",
+      "date": "2026-10-30",
       "type": "integrity",
       "status": "reported"
     },
@@ -1541,7 +1567,8 @@
     {
       "id": "auto-deepak-anand-they-have-no-respect-for-you-peel-mpps-at-the-ce-2026-08-14",
       "mppNames": [
-        "Deepak Anand"
+        "Deepak Anand",
+        "Sheref Sabawy"
       ],
       "title": "‘They have no respect for you’: Peel MPPs at the centre of PC expense scandal remain silent - thepointer.com",
       "summary": "",
@@ -1575,34 +1602,6 @@
       "source": "globalnews.ca",
       "date": "2026-08-13",
       "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-jill-dunlop-ontario-ministers-provide-wildfire-update-august-2026-08-11",
-      "mppNames": [
-        "Mike Harris",
-        "Greg Rickford",
-        "Jill Dunlop"
-      ],
-      "title": "Ontario Ministers Provide Wildfire Update – August 11, 2026 - CPAC",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFctVEQ0TDZucWdETlhuXzFwRXpOckhuZlBaT2FFRFFWeXlkOXktQmFEQWhGOFRSMlFFd3VzUDZNWjhVVVhsUDNvdHdmWms3R1BtN19NWklkQTBfcmlOeTBkNy1sUGFWVVRxRzUxWnpFRVlYdFJGa0FVVFBNU0JyM2lLSXF1TmJUUmstT1pHc1VNeFl1NnZUMEM0eV9hekc0Tk5aVUhFS2lmdHpScHo5a0lJOVRBdFoxN2tsZVhWZTFKRU1CYS1yaWJxUG5XdTdTVUFvVUstOXhncmc?oc=5",
-      "source": "CPAC",
-      "date": "2026-08-11",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-mike-harris-ford-government-won-t-commit-to-forest-fire-inqu-2026-08-08",
-      "mppNames": [
-        "Mike Harris"
-      ],
-      "title": "Ford government won’t commit to forest fire inquiry, as chiefs demand change - Kenora Miner & News",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdWVmYmdqZ0lGRlMwQU9aS3FuQU5hMjZ3NWc2Z204YVVfT2I0R0V6dDBNdzdrT3FhUWQ5WDY0UDVNVHVTZkp4aWR2R00yYWFOY2NhdGJUTTRiSzdLN2xMSmlCQXJaaXZRNHh4SWpoaXNEUnJPd01pdFNUX2ZQUEYxV19oeXM1M2RpdW9sM3dTVVFaa0NXYWJNMVdkcnlXRWVYTmFUVk1xMEp2OGlOSkNzaWdCT3JndTd5TTZtLXVUWjZZNXlfVzRkRFhXRmRzMzlDOWpkSHYwMEVNdHM1WDliNmRlNUhWMVhnNFJ5TVlwbDRHYmZ0dFVORjRkQWpramJyUnQwTExtWQ?oc=5",
-      "source": "Kenora Miner & News",
-      "date": "2026-08-08",
-      "type": "investigation",
       "status": "reported"
     }
   ]

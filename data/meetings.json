@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "note": "Auto-polled eScribe, CivicPlus, Halton, Toronto TMMIS open data, and Ajax schedules. Keyword hits (data centres and water privatization) are flagged relevant; other upcoming council/planning meetings are listed so organizers can scan agendas. Not every Ontario municipality is covered yet — see coverage[].",
   "coverage": [
     {
@@ -34,7 +34,7 @@
       "name": "City of Hamilton",
       "type": "escribe",
       "ok": true,
-      "meetings": 16,
+      "meetings": 14,
       "calendarUrl": "https://pub-hamilton.escribemeetings.com",
       "note": ""
     },
@@ -343,38 +343,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "hamilton-e4dbe56f-cfc5-46",
-      "municipality": "City of Hamilton",
-      "municipalityId": "hamilton",
-      "body": "Council&#39;s Weekly Correspondence Listing",
-      "title": "Council&#39;s Weekly Correspondence Listing",
-      "date": "2026-12-18",
-      "time": "12:00 PM",
-      "location": "Council Chambers",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=e4dbe56f-cfc5-465b-b12c-e2aace19bb1e",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=e4dbe56f-cfc5-465b-b12c-e2aace19bb1e"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "stthomas-d7693bbb-0146-4c",
@@ -2495,7 +2463,7 @@
       "body": "City Council",
       "title": "City Council",
       "date": "2027-01-27",
-      "time": "10:00 AM",
+      "time": "1:00 PM",
       "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
       "status": "upcoming",
       "cancelled": false,
@@ -4959,7 +4927,7 @@
       "body": "City Council",
       "title": "City Council",
       "date": "2027-02-24",
-      "time": "2:00 AM",
+      "time": "10:00 AM",
       "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
       "status": "upcoming",
       "cancelled": false,
@@ -6553,38 +6521,6 @@
       "curated": false
     },
     {
-      "id": "ottawa-7635071e-82d3-49",
-      "municipality": "City of Ottawa",
-      "municipalityId": "ottawa",
-      "body": "City Council",
-      "title": "City Council",
-      "date": "2027-03-24",
-      "time": "10:00 AM",
-      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207",
-        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "escribe",
-      "curated": false
-    },
-    {
       "id": "regionofwaterloo-d3b332ee-17bc-41",
       "municipality": "Region of Waterloo",
       "municipalityId": "regionofwaterloo",
@@ -6766,6 +6702,38 @@
       "links": {
         "meeting": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=6275e596-e7cb-4387-95bb-e26eb4d318f6",
         "agenda": "https://pub-mississauga.escribemeetings.com/Meeting.aspx?Id=6275e596-e7cb-4387-95bb-e26eb4d318f6"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "ottawa-7635071e-82d3-49",
+      "municipality": "City of Ottawa",
+      "municipalityId": "ottawa",
+      "body": "City Council",
+      "title": "City Council",
+      "date": "2027-03-31",
+      "time": "10:00 AM",
+      "location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207",
+        "agenda": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=7635071e-82d3-490b-8ba3-f759f33fe207"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -7883,8 +7851,7 @@
       "origin": "From June 24, 2026 City Council coverage. Official agenda is on Hamilton’s eScribe portal.",
       "links": {
         "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463",
-        "source": "https://www.thespec.com/news/council/data-centres-ai-moratorium-hamilton/article_96c11a59-1352-5560-a13d-7e3b63a6b02f.html"
+        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=1b45319f-221b-40ce-99e9-bb04769ab463"
       },
       "keywordsMatched": [
         "data centre",
@@ -8088,45 +8055,6 @@
       },
       "matchKind": "exact",
       "agendaStatus": "posted"
-    },
-    {
-      "id": "hamilton-bb0a97b5-b5ec-48",
-      "municipality": "City of Hamilton",
-      "municipalityId": "hamilton",
-      "body": "Council&#39;s Weekly Correspondence Listing",
-      "title": "Council&#39;s Weekly Correspondence Listing",
-      "date": "2026-12-11",
-      "time": "12:00 PM",
-      "location": "Council Chambers",
-      "status": "past",
-      "cancelled": false,
-      "issue": "Correspondence from the Association of Municipalities of Ontario Respecting Bill 148, Data Centres, AG Report, and More.",
-      "why": "Data-centre proposals often hide in zoning, site plan, or 'employment land' items — show up before the vote if you want deputations on the record.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=bb0a97b5-b5ec-4804-80c2-46a6b865f88b",
-        "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=bb0a97b5-b5ec-4804-80c2-46a6b865f88b"
-      },
-      "keywordsMatched": [
-        "data centres"
-      ],
-      "snippets": [
-        "Correspondence from the Association of Municipalities of Ontario Respecting Bill 148, Data Centres, AG Report, and More.",
-        "pdf Correspondence from the Association of Municipalities of Ontario Respecting Bill 148, Data Centres, AG Report, and More 3."
-      ],
-      "relevant": true,
-      "matchKind": "exact",
-      "topics": {
-        "datacentre": "exact"
-      },
-      "agendaStatus": "posted",
-      "source": "escribe",
-      "curated": false
     },
     {
       "id": "vaughan-5f578b86-1c7a-4b",
