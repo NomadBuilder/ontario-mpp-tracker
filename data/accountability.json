@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
     {
@@ -13,6 +13,19 @@
       "source": "Northern Ontario Business",
       "date": "2026-12-17",
       "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-laurie-scott-a-pc-mpp-helped-mr-x-with-mzos-and-got-his-help--2026-12-17",
+      "mppNames": [
+        "Laurie Scott"
+      ],
+      "title": "A PC MPP helped ‘Mr. X’ with MZOs — and got his help raising $10Ks: integrity commissioner report - MidlandToday.ca",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXpXRHZNNDlSWmc5cVdQbVZyX0h6ejdtdTVVYlRTRFRaZDBNOXIzMlc4Qm8zZ2RPdmdTekFlYVRRdklRUkE3Ulp6c1hoN2t4bnAzTzZlNG1FZHI5M0h1TUZjVjd3R2VicnlqcEg2ajdsbjFyZUhHdURlcUlLTkNZVFhjT3pBZzF4U21jOC0waVBmbHgzbFZqZmxUcVN6MkF3S2JjaEtOWXVRNk9hWnNhQ0hZaG8zZGhEaGotVWFVVXVoYk5xNnk3dmJxOXpubGNyWXZTd3l1NA?oc=5",
+      "source": "MidlandToday.ca",
+      "date": "2026-12-17",
+      "type": "integrity",
       "status": "reported"
     },
     {
@@ -634,6 +647,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-laurie-scott-haliburton-kawartha-brock-mpp-faces-allegations--2026-11-03",
+      "mppNames": [
+        "Laurie Scott"
+      ],
+      "title": "Haliburton/Kawartha/Brock MPP faces allegations of bribery by Ontario NDP leader Marit Styles - Frequency News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUERsRHQ4bE9EUVNoZHJKWlBmSXVlMnBKLXNuVWg2MEZmYUxxUkxoOWNmbGFRdldSSHhST0trZHlOLXQyWFVSUmtNZ2tHYXo1YmpaRHFlQUFvaGRaeC1CbGlYX1BHX3ZULVROQjdKYlRVLW1Sbl9yaWZPOFFvX080V0ZyU2FoT01MNjR4U1VCS2ppeWFaODA3TWtfZmltenhuMVVsSFBwaDdyOXFHejRyQk9lc0poem9EYTFUSmxieUFDSGRHNXM4?oc=5",
+      "source": "Frequency News",
+      "date": "2026-11-03",
+      "type": "news",
+      "status": "reported"
+    },
+    {
       "id": "auto-david-piccini-ndp-leader-calls-for-ethics-probe-involving-nort-2026-11-02",
       "mppNames": [
         "David Piccini"
@@ -671,19 +697,6 @@
       "source": "Northumberland News",
       "date": "2026-10-30",
       "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-laurie-scott-a-pc-mpp-helped-mr-x-with-mzos-and-got-his-help--2026-10-29",
-      "mppNames": [
-        "Laurie Scott"
-      ],
-      "title": "A PC MPP helped ‘Mr. X’ with MZOs — and got his help raising $10Ks: integrity commissioner report - The Trillium",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUhHTGduQ0czdk1fN3JCQTlOZzUwT1VmTWpXcU5JTjgwU0lkWVZORHV1WWxCSGo3OUI2NVpkWDdtV2RCbHB6dDJGT2I1bmlNUXBnaUhjRy1xbTZkVmVKWEotb01qZi1aZURraWxCbnVCbGh6MlBSRmRucEd5S3pUQnpOU0k0Q2dDeVlnREZmSlpLak1SRDZPZkduRVNaektDV3VHNXR2NEthTU4wandKdFRMZUUxbWhPc0NFc3hlMHhIaWpvbl9ubU5QSEFFYzRILVRCMWN6bl9sQktOTVJydEZ4ZmJnZzBKaTJ3bVQ2OWI?oc=5",
-      "source": "The Trillium",
-      "date": "2026-10-30",
-      "type": "integrity",
       "status": "reported"
     },
     {
@@ -1587,19 +1600,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkN2ZWZsSGJLZ3ZiTkY5Wm80SmRjcjFxeGJEY21vNmtkNWt6em1yY0NISWFuQTlxZlA5MDBJX1l4R3VfMG12RE5lSGc5UEF4UEtBeXpwVUl6UnRCMUlWWVplS2xJQlNPS2R1VXNtUjBnWUJwMkxOd2RnLXp1NXMwWFl6Tno5TXFIcl9hZUFHVUVHY0E1c0ozenVrTUxmRG9oTlhJRmpPZkswYUU?oc=5",
       "source": "Your Sunset Country",
-      "date": "2026-08-13",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-it-s-politics-premier-ford-responds-to-allegatio-2026-08-13",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "‘It’s politics’: Premier Ford responds to allegations of spying on Bonnie Crombie - globalnews.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON3dtQzVSbV9EdVR0VGRWdnZRVXVfcVY0ZXJNY1pGT3BHbkMtZmNNRnZrejI0T2dESjRaR3dYUjNyQVZHVlVva1dwQmNxNVVENmZYUExXUDdqUElSYTBqWHFncTJPTmY3aUdlMmltSVhKaXJNeUhaM3NOMERZMXFvaGQ4a1I5UDVRb0dJLTNITHpna2laYlV4SnZTTE8tNGhlU1FB?oc=5",
-      "source": "globalnews.ca",
       "date": "2026-08-13",
       "type": "news",
       "status": "reported"
