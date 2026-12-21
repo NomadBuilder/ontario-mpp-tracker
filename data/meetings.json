@@ -259,7 +259,7 @@
       "name": "Halton Region",
       "type": "halton",
       "ok": true,
-      "meetings": 7,
+      "meetings": 0,
       "calendarUrl": "https://www.halton.ca/the-region/regional-council-and-committees/calendars-and-schedules",
       "note": ""
     },
@@ -470,38 +470,6 @@
       "topics": {},
       "agendaStatus": "not_posted",
       "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4671",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Council Workshop (Budget) 2027-01",
-      "title": "Council Workshop (Budget) 2027-01",
-      "date": "2027-01-06",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4671&doctype=1",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4671&doctype=1"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
       "curated": false
     },
     {
@@ -982,70 +950,6 @@
       "topics": {},
       "agendaStatus": "not_posted",
       "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "halton-region-halton-regional-",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Halton Regional Council: Agency Budget Presentations – January 13, 2027",
-      "title": "Halton Regional Council: Agency Budget Presentations – January 13, 2027",
-      "date": "2027-01-13",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://www.halton.ca/the-region/events/2027/halton-regional-council-agency-budget-presentations-january-13,-2027",
-        "agenda": "https://www.halton.ca/the-region/events/2027/halton-regional-council-agency-budget-presentations-january-13,-2027"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4672",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Budget Meeting of Regional Council 2027-02 (Agency Budget Presentations)",
-      "title": "Budget Meeting of Regional Council 2027-02 (Agency Budget Presentations)",
-      "date": "2027-01-13",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4672&doctype=1",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4672&doctype=1"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
       "curated": false
     },
     {
@@ -1881,70 +1785,6 @@
       "curated": false
     },
     {
-      "id": "halton-region-halton-regional-",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Halton Regional Council: Budget Meeting – January 20, 2027",
-      "title": "Halton Regional Council: Budget Meeting – January 20, 2027",
-      "date": "2027-01-20",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://www.halton.ca/the-region/events/2027/halton-regional-council-budget-meeting-january-20,-2027",
-        "agenda": "https://www.halton.ca/the-region/events/2027/halton-regional-council-budget-meeting-january-20,-2027"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4673",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Budget Meeting of Regional Council 2027-03",
-      "title": "Budget Meeting of Regional Council 2027-03",
-      "date": "2027-01-20",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4673&doctype=1",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4673&doctype=1"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
       "id": "caledon-83737da8-5961-4c",
       "municipality": "Town of Caledon",
       "municipalityId": "caledon",
@@ -2486,70 +2326,6 @@
       "topics": {},
       "agendaStatus": "not_posted",
       "source": "escribe",
-      "curated": false
-    },
-    {
-      "id": "halton-region-halton-regional-",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "Halton Regional Council – January 27, 2027",
-      "title": "Halton Regional Council – January 27, 2027",
-      "date": "2027-01-27",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "Decision meeting on the calendar — open the agenda and scan for zoning, site plan, utilities, or industrial items.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://www.halton.ca/the-region/events/2027/halton-regional-council-january-27,-2027",
-        "agenda": "https://www.halton.ca/the-region/events/2027/halton-regional-council-january-27,-2027"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "posted",
-      "source": "halton",
-      "curated": false
-    },
-    {
-      "id": "halton-region-4674",
-      "municipality": "Halton Region",
-      "municipalityId": "halton-region",
-      "body": "REGULAR MEETING OF REGIONAL COUNCIL 2027-04",
-      "title": "REGULAR MEETING OF REGIONAL COUNCIL 2027-04",
-      "date": "2027-01-27",
-      "time": "9:30 AM",
-      "location": "Halton Regional Centre, 1151 Bronte Road, Oakville",
-      "status": "upcoming",
-      "cancelled": false,
-      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
-      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
-      "participate": {
-        "attend": true,
-        "deputations": null,
-        "registerBy": null,
-        "notes": ""
-      },
-      "links": {
-        "meeting": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4674&doctype=1",
-        "agenda": "https://edmweb.halton.ca/OnBaseAgendaOnline/Meetings/ViewMeeting?id=4674&doctype=1"
-      },
-      "keywordsMatched": [],
-      "snippets": [],
-      "relevant": false,
-      "matchKind": "",
-      "topics": {},
-      "agendaStatus": "not_posted",
-      "source": "halton",
       "curated": false
     },
     {
