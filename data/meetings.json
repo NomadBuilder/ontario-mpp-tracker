@@ -25,7 +25,7 @@
       "name": "City of Brampton",
       "type": "escribe",
       "ok": true,
-      "meetings": 12,
+      "meetings": 13,
       "calendarUrl": "https://pub-brampton.escribemeetings.com",
       "note": ""
     },
@@ -43,7 +43,7 @@
       "name": "City of Vaughan",
       "type": "escribe",
       "ok": true,
-      "meetings": 23,
+      "meetings": 25,
       "calendarUrl": "https://pub-vaughan.escribemeetings.com",
       "note": ""
     },
@@ -214,7 +214,7 @@
       "name": "City of Stratford",
       "type": "escribe",
       "ok": true,
-      "meetings": 9,
+      "meetings": 10,
       "calendarUrl": "https://pub-stratford.escribemeetings.com",
       "note": ""
     },
@@ -1728,7 +1728,7 @@
       "title": "Committee of the Whole (Working Session)",
       "date": "2027-01-20",
       "time": "1:00 PM",
-      "location": "Council Chamber",
+      "location": "Meeting Cancelled",
       "status": "upcoming",
       "cancelled": false,
       "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
@@ -1966,6 +1966,38 @@
       "links": {
         "meeting": "https://pub-peelregion.escribemeetings.com/Meeting.aspx?Id=829a3da1-7a95-46df-bec1-15f0e881bdf6",
         "agenda": "https://pub-peelregion.escribemeetings.com/Meeting.aspx?Id=829a3da1-7a95-46df-bec1-15f0e881bdf6"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "brampton-ff13edd7-4aa9-45",
+      "municipality": "City of Brampton",
+      "municipalityId": "brampton",
+      "body": "Council Workshop",
+      "title": "Council Workshop",
+      "date": "2027-01-25",
+      "time": "1:00 PM",
+      "location": "Hybrid Meeting - Virtual Option & In-Person in 4th Floor Boardroom – City Hall",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-brampton.escribemeetings.com/Meeting.aspx?Id=ff13edd7-4aa9-4542-872e-d5674dda2c25",
+        "agenda": "https://pub-brampton.escribemeetings.com/Meeting.aspx?Id=ff13edd7-4aa9-4542-872e-d5674dda2c25"
       },
       "keywordsMatched": [],
       "snippets": [],
@@ -3385,6 +3417,38 @@
       "curated": false
     },
     {
+      "id": "vaughan-81065b62-4f9c-45",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Special Committee of the Whole (Budget)",
+      "title": "Special Committee of the Whole (Budget)",
+      "date": "2027-02-09",
+      "time": "6:00 PM",
+      "location": "Council Chamber",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=81065b62-4f9c-457b-9bdc-28101174f0c8",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=81065b62-4f9c-457b-9bdc-28101174f0c8"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "vaughan-b68ce00d-b79c-49",
       "municipality": "City of Vaughan",
       "municipalityId": "vaughan",
@@ -4185,6 +4249,38 @@
       "curated": false
     },
     {
+      "id": "stratford-87384712-f237-4c",
+      "municipality": "City of Stratford",
+      "municipalityId": "stratford",
+      "body": "Committee of the Whole Open Session",
+      "title": "Committee of the Whole Open Session",
+      "date": "2027-02-18",
+      "time": "5:30 PM",
+      "location": "Various City-owned locations",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-stratford.escribemeetings.com/Meeting.aspx?Id=87384712-f237-4cd7-bb93-b55ef0b6513f",
+        "agenda": "https://pub-stratford.escribemeetings.com/Meeting.aspx?Id=87384712-f237-4cd7-bb93-b55ef0b6513f"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
       "id": "peel-region-2b4203fb-e071-49",
       "municipality": "Region of Peel",
       "municipalityId": "peel-region",
@@ -4526,6 +4622,38 @@
       "links": {
         "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=ec428635-c987-439d-af10-5aed2a9e6d10",
         "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=ec428635-c987-439d-af10-5aed2a9e6d10"
+      },
+      "keywordsMatched": [],
+      "snippets": [],
+      "relevant": false,
+      "matchKind": "",
+      "topics": {},
+      "agendaStatus": "not_posted",
+      "source": "escribe",
+      "curated": false
+    },
+    {
+      "id": "vaughan-7b72dcf2-dd71-45",
+      "municipality": "City of Vaughan",
+      "municipalityId": "vaughan",
+      "body": "Special Council (Budget)",
+      "title": "Special Council (Budget)",
+      "date": "2027-02-23",
+      "time": "2:00 PM",
+      "location": "Council Chamber",
+      "status": "upcoming",
+      "cancelled": false,
+      "issue": "This sitting is on the city’s calendar, but the clerk hasn’t published the agenda package yet — so we can’t scan for data centres or water privatization. Check back closer to the date.",
+      "why": "Public council / planning meetings are where zoning and servicing get decided — often with little notice.",
+      "participate": {
+        "attend": true,
+        "deputations": null,
+        "registerBy": null,
+        "notes": ""
+      },
+      "links": {
+        "meeting": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=7b72dcf2-dd71-456e-8832-a9833f1a7582",
+        "agenda": "https://pub-vaughan.escribemeetings.com/Meeting.aspx?Id=7b72dcf2-dd71-456e-8832-a9833f1a7582"
       },
       "keywordsMatched": [],
       "snippets": [],
