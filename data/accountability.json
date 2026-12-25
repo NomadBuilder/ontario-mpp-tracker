@@ -1,7 +1,33 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-doug-ford-trillium-s-top-26-opp-hands-rcmp-probe-of-group--2026-12-24",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Trillium’s Top 26: OPP hands RCMP probe of group the Ford government paid millions to - Northern Ontario Business",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3ZQX0JFZm9JUFdtUk5aeVZlSjk4TjNtYjJKbkZyMWhnSmc3cDUxYWxHTDFwMk80OXUwalhiZGxMVENoYlduZDFXNl94bGt4LUhILS05NHRaSkc1UHcyUjRKVm5VdnAzYzM5YUNSWWxmUUdQSUZwM3RPNTNDNTBGSExpY0JDejQ1a1NyNGxybnlEZXZiZ0U5M0dsYlBFUTJFZmlFMVZoc3BHbjVpSUUzemRMazhYQ3ZHNmptb1dGQjg3MUV1SGRQTFhTLUNRXzZKVHBtMmNVejZmcG1KeGc?oc=5",
+      "source": "Northern Ontario Business",
+      "date": "2026-12-24",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-paul-calandra-morning-update-ontario-s-diploma-integrity-the-g-2026-12-23",
+      "mppNames": [
+        "Paul Calandra"
+      ],
+      "title": "Morning Update: Ontario’s diploma integrity - The Globe and Mail",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVQ0aHR1WnI4NFpSZnlpYl9nM2VFdi1TN1ZiVE02T0hsY3NlNHRQRUJOSVNtNjZ2SUYxVm9UZWlaYThVR1ZEX090YXdPN3pTbmhlT3FvUjZydkhNb0dXVTJfWHdSSF9fMlJON0lZdkptMXgzYldwMUdoMGNPbUZUQm5wN3VOY05SZlJPTW9uZThhV28?oc=5",
+      "source": "The Globe and Mail",
+      "date": "2026-12-23",
+      "type": "news",
+      "status": "reported"
+    },
     {
       "id": "auto-david-piccini-watchdog-s-investigation-of-ford-government-s-sk-2026-12-17",
       "mppNames": [
@@ -26,19 +52,6 @@
       "source": "MidlandToday.ca",
       "date": "2026-12-17",
       "type": "integrity",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-opp-hands-rcmp-probe-of-group-the-ford-governmen-2026-12-16",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "OPP hands RCMP probe of group the Ford government paid millions to - Northern Ontario Business",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONG40cGRXU3hwRzE3dllQQ0d1WDFIX2h1aWFhTTJfMkhSQXBEeXM0RldEejBmck5QeHhCbjFwOXBGY043YTI5OERES1dEVzQ4R1hTc3hVek5ick0wQ0Zpal9KalRoOFczM0s4dDJUc3dBaDJtZFhWeGhTMkxwOUJyLXhtNkdHTzh6dllxNTVOOTAzTWdiUnlONlk0eGRBMTZNMU1qM200Zy1EUUI1dTl2ZVY1UWpUVDhyZU4wSGhZcHhpVE1jeThz?oc=5",
-      "source": "Northern Ontario Business",
-      "date": "2026-12-16",
-      "type": "investigation",
       "status": "reported"
     },
     {
@@ -1589,20 +1602,6 @@
       "source": "Toronto Star",
       "date": "2026-08-18",
       "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-stan-cho-martin-regg-cohn-stan-cho-booked-the-posh-toront-2026-08-16",
-      "mppNames": [
-        "Stan Cho",
-        "Doug Ford"
-      ],
-      "title": "Martin Regg Cohn: Stan Cho booked the posh Toronto hotel room. Now, Doug Ford owns the stay - Toronto Star",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNHg0R1pHSUdTMWZKNHRCZFRpTkNURkwwMVA0TFRkSWg1MFRUUzM5NEZpRDRNV0VQbmZNT1R6M21mZjB2N1hvY2NtOEpXRGlCN2FFeHBNeFdZdUd5REFrRUNNRVNSd2h5X2JWWEdINWdmbTdrVFRRSEI5Z0dONmNxeTV1ajcwSzFhcEUzMy05Z2pwUklrRVVjTzF4TmU0dWp3RWFqZ2dUSnR6anlFaWZOeTNXdUtLenk1bm5tYjV4aURYSnpLR1lRWllmenJkNTNlRVE3SQ?oc=5",
-      "source": "Toronto Star",
-      "date": "2026-08-16",
-      "type": "expenses",
       "status": "reported"
     }
   ]
