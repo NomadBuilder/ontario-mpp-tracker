@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
     {
@@ -195,6 +195,19 @@
       "source": "The Trillium",
       "date": "2026-12-03",
       "type": "integrity",
+      "status": "reported"
+    },
+    {
+      "id": "auto-doug-ford-matt-elliott-doug-ford-used-to-rage-against-gove-2026-08-17",
+      "mppNames": [
+        "Doug Ford"
+      ],
+      "title": "Matt Elliott: Doug Ford used to rage against government waste. Now he’s behind Ontario’s biggest spending scandal - Toronto Star",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQV0R6R2Jzb0FTX1hNU0FHYlFWbkxjYnpFelhWNzdmR3hxQ3EzSW1BcUdEeVRBblFFX1RoQmc2TGxzaEdFVXZoN2lya2loRWV6Z29YUDVmUlUwT2g0ZU91amJKQjBRS3JNV0lmNjlXSUJFWmUzSXN5d2wtUkJFS0tPOTRQQmI0WFkwRXoxQTFzWFZKNllqNFo5bF9TMkFua2Y5SmlVMDZuUTVDa3o1TFM2R0xtLVI3ZHQtcDQxaWdtZWlaQ2VzOTNQNnFxV3FiX2I2Zl9mdlRsamxxY0NtR3dQRU0tR1VQb1NPd0xkQllTMDdHNXZvNFNRME9QMC1PYTVaczB4a05GQlhQeWtURG82czFyN0FJbTA0VHRV?oc=5",
+      "source": "Toronto Star",
+      "date": "2026-12-03",
+      "type": "news",
       "status": "reported"
     },
     {
@@ -1547,19 +1560,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS1FCSng5X1N6c2RfNEd3YTFJc1lIa05HT1NEdkJZeGZIS3Azd3NlVV9PTXVPS09NREd3elB5aHhLemdSMUpSMmRuLUpWa1VxbUZDU0VmMEtHeWNzcW1EaHlJWTZxOTZMaGV4S0h2akpjNjJ2anhfMmJpY0c1amMya2VXcUhHZUl1ZFE?oc=5",
       "source": "cbc.ca",
-      "date": "2026-08-19",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-matt-elliott-doug-ford-used-to-rage-against-gove-2026-08-17",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Matt Elliott: Doug Ford used to rage against government waste. Now he’s behind Ontario’s biggest spending scandal - Toronto Star",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQV0R6R2Jzb0FTX1hNU0FHYlFWbkxjYnpFelhWNzdmR3hxQ3EzSW1BcUdEeVRBblFFX1RoQmc2TGxzaEdFVXZoN2lya2loRWV6Z29YUDVmUlUwT2g0ZU91amJKQjBRS3JNV0lmNjlXSUJFWmUzSXN5d2wtUkJFS0tPOTRQQmI0WFkwRXoxQTFzWFZKNllqNFo5bF9TMkFua2Y5SmlVMDZuUTVDa3o1TFM2R0xtLVI3ZHQtcDQxaWdtZWlaQ2VzOTNQNnFxV3FiX2I2Zl9mdlRsamxxY0NtR3dQRU0tR1VQb1NPd0xkQllTMDdHNXZvNFNRME9QMC1PYTVaczB4a05GQlhQeWtURG82czFyN0FJbTA0VHRV?oc=5",
-      "source": "Toronto Star",
       "date": "2026-08-19",
       "type": "news",
       "status": "reported"
