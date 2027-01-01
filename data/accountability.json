@@ -1,7 +1,20 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "note": "Deduped by article URL — one card per story, with all associated MPPs merged. Auto-refreshed from Google News RSS (accountability-signal filter). Hand-written summaries marked curated are preserved on merge.",
   "items": [
+    {
+      "id": "auto-laurie-scott-trillium-s-top-26-a-pc-mpp-helped-mr-x-with-mzos-2027-01-01",
+      "mppNames": [
+        "Laurie Scott"
+      ],
+      "title": "Trillium’s Top 26: A PC MPP helped ‘Mr. X’ with MZOs — and got his help raising $10Ks: integrity commissioner report - SooToday.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOXzkyWVN3YWZOZ01WYy1FUy10Ykl5Rml5NTctTTUxMG5rNUxpb3Z2T3BrRmVUOXB3LWlSWDljSVRDMWl2aHVYNXV1QXkyUjBxZmJ3Q3I3VVRLZWR3Z3AzelNZd2dqeDhmNXBJUHlCOVB1XzR2bURkekRCbFhhMnI5S1R0MjJWU3lDWndFN3JCWVpPYW5uUG01OFE1RWt3UWI0RjhvS2dQdmUyb2I4bmU3alpGVjYzNWtCN05wM0FhYlZlc1pDZGFYN2JtbGxJakgzMDBxQXNPc0VxZnBuRzJlSVlHVGxHa2h4dUE?oc=5",
+      "source": "SooToday.com",
+      "date": "2027-01-01",
+      "type": "integrity",
+      "status": "reported"
+    },
     {
       "id": "auto-doug-ford-doug-ford-backed-a-huge-naval-shipbuilding-bid-n-2026-12-27",
       "mppNames": [
@@ -52,19 +65,6 @@
       "source": "Northern Ontario Business",
       "date": "2026-12-18",
       "type": "investigation",
-      "status": "reported"
-    },
-    {
-      "id": "auto-laurie-scott-a-pc-mpp-helped-mr-x-with-mzos-and-got-his-help--2026-12-17",
-      "mppNames": [
-        "Laurie Scott"
-      ],
-      "title": "A PC MPP helped ‘Mr. X’ with MZOs — and got his help raising $10Ks: integrity commissioner report - MidlandToday.ca",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUXpXRHZNNDlSWmc5cVdQbVZyX0h6ejdtdTVVYlRTRFRaZDBNOXIzMlc4Qm8zZ2RPdmdTekFlYVRRdklRUkE3Ulp6c1hoN2t4bnAzTzZlNG1FZHI5M0h1TUZjVjd3R2VicnlqcEg2ajdsbjFyZUhHdURlcUlLTkNZVFhjT3pBZzF4U21jOC0waVBmbHgzbFZqZmxUcVN6MkF3S2JjaEtOWXVRNk9hWnNhQ0hZaG8zZGhEaGotVWFVVXVoYk5xNnk3dmJxOXpubGNyWXZTd3l1NA?oc=5",
-      "source": "MidlandToday.ca",
-      "date": "2026-12-17",
-      "type": "integrity",
       "status": "reported"
     },
     {
@@ -211,6 +211,19 @@
       "status": "reported"
     },
     {
+      "id": "auto-rob-flack-province-touts-record-municipal-funding-amid-gta-2026-12-03",
+      "mppNames": [
+        "Rob Flack"
+      ],
+      "title": "Province touts record municipal funding amid GTA regions’ complaint of yearly $1.4B shortfall of 905 social services - YorkRegion.com",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSFltZ2dfUUlxVVJvcFlscGlwZXVkTXRVTUNSbnhvVnBtbDdHb19Ed3VwVHpMZ0VucnN4MGFGRVFPWGtOWlRwaE92V09YeGNYcVAzeTVOdUxJREo1RlNFQzJkYWdJeFNGa3RIZGgtTHo3QmozX2hFWG5MXzgwdFJhZG5sa282TXFQd2JxWmJ2WUVpVWVuSDFWN19sTW1XUHlPcVE2MjVyVEVTOVV4NzZpWDJ5Qll1OU9GVGx5YzVjTjhwaktDRTZ3MkV4amxoOHp2d0E?oc=5",
+      "source": "YorkRegion.com",
+      "date": "2026-12-03",
+      "type": "news",
+      "status": "reported"
+    },
+    {
       "id": "auto-doug-ford-secret-spacex-settlement-to-be-investigated-by-o-2026-12-02",
       "mppNames": [
         "Doug Ford"
@@ -219,6 +232,19 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlVuRkhnU2NNQjNNWHRkWmdUQ2NQbnJnYThXcXVxbEZ6ZENaVGQyVUtjU3oxVzFGVlRKckpuSUdXRFdHVXdRRTh4RFZvWnJmM0tZclByRGdNSXRpNHZyemZDOUliNklWWUV5eTVlSXNoQ2VCLUpTbU1paUF3bHJEbklkM1lTOUswRnJnZGtYbWh2Mkdi?oc=5",
       "source": "CBC",
+      "date": "2026-12-02",
+      "type": "investigation",
+      "status": "reported"
+    },
+    {
+      "id": "auto-stephen-lecce-ontario-s-a-g-to-probe-province-s-secret-spacex--2026-12-02",
+      "mppNames": [
+        "Stephen Lecce"
+      ],
+      "title": "Ontario’s A-G to probe province’s secret SpaceX settlement over cancelled Starlink contract - The Globe and Mail",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWk51aFFTLVFieWhVYnNiRDRyX1ZLdmxGaXB3c2RhbThhc2hvVGVuYmJSaW9vNmZVRk1fLVhic3ItZ1Vva1pwcWpOUFdHRExLSUQ5NkJfd3VJM3BVdWZoY2V6VjRpV0J1RmJJc3k3a3pSeEFWa3JiQlZfR3I5TTg0bGZId1JZMHRHc081V1ZYSS1oUFhFTWZSQVFSMkgzOE9LR3lJVEZ5VGFqVGs?oc=5",
+      "source": "The Globe and Mail",
       "date": "2026-12-02",
       "type": "investigation",
       "status": "reported"
@@ -1574,33 +1600,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGdTZE82cFRxR2FnT1hTRkF4ZkJYRDNvWUI4eEpiNjZTdWhYOFZDcHFNVzhwZ3ZHc1B0TVZ0VXNMMFZCQ0VCeVV4bVVPV184cWlob0doWkRlQkNMbDFMdUVfbUxLbHJERndjWjFZMG1POWdYYms1WXpSVW9GeVUzRGMyNlhfVHRWemlVM0JPcW5MZzhMd0ZEMHljTG05Umowa1JFWmpJS1cxWEpKMWRhVHQ2SEFEalVxZHc5d2hYOGdSNkFBdl9YV1AtaU90SWRZQ0FzUjRaZjZYLVc4TnYxOHZhX1pzUQ?oc=5",
       "source": "The Niagara Independent",
       "date": "2026-08-19",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-chandra-pasma-pasma-calandra-wasting-taxpayer-dollars-on-attac-2026-08-18",
-      "mppNames": [
-        "Chandra Pasma",
-        "Paul Calandra"
-      ],
-      "title": "PASMA: Calandra wasting taxpayer dollars on attacks rather than fixing education - Ontario NDP",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTJoWElURk5nb3Q5RmswTnRvTG9uNVl2SnRzVW5zX1VuTWlDLVhlRGNLUzBDWjdpSVgwb0d6dW1uRmNfM2pQNmRTNXBVVVZCMjBKMGNmbEZ2OHI5aFNMd1JPS3BVRExZbHhPTGU2ZFZKdi10N3ZhR2lzanh3Ulphb1ZRV25GU0E4Mk1CU2ZhN3hIZE5LeUp1cGZGTUNfNDVabjhpag?oc=5",
-      "source": "Ontario NDP",
-      "date": "2026-08-18",
-      "type": "news",
-      "status": "reported"
-    },
-    {
-      "id": "auto-doug-ford-doug-ford-calls-for-purchase-of-60-water-bombers-2026-08-18",
-      "mppNames": [
-        "Doug Ford"
-      ],
-      "title": "Doug Ford calls for purchase of 60 water bombers as part of national wildfire strategy - The Globe and Mail",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGtLQTZFT1NBeWY4NU90Z1Fld3I0QTJVR05PbUw0SEg5UndUcmtKX255aHZ1ZTN4RnJwY1NubHl1bGRiRGljSkRrNTBmSnlSWks3ZDFiOXZEUGpJTXN3YWNQTmlEbGFmZjYwSVNSelpSdUpfcFkzWTNDY0otT21xa3FWMVcxX3pTS204NnBvcktIemVxbVhmOUpnU0pPNHM?oc=5",
-      "source": "The Globe and Mail",
-      "date": "2026-08-18",
       "type": "news",
       "status": "reported"
     }
